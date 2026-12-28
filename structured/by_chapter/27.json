@@ -1,0 +1,413 @@
+{
+  "chapter": {
+    "chapter_num": 27,
+    "code": "27",
+    "title": "第二十七章 影响骨代谢及骨质疏松的药物",
+    "short_title": "影响骨代谢及骨质疏松的药物",
+    "page": 109,
+    "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+    "line_count": 83,
+    "kp_count": 6,
+    "question_count": 9,
+    "answered_count": 9,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 3,
+      "fill_blank": 4,
+      "essay": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch27-kp-001",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "section_path": [
+        "内容提要",
+        "一、骨吸收抑制药物"
+      ],
+      "heading": "依替膦酸二钠",
+      "content": "1. 依替膦酸二钠 与骨有很强的亲和性,选择性吸附在骨基质表面,被破骨细胞摄入后产生抑制骨吸收的作用。临床主要用于治疗原发性和各种继发性骨质疏松症。不良反应:①消化道反应:腹部不适、恶心、呕吐、腹泻、口炎、咽喉灼热感、食管炎等;②骨矿化受损:骨痛、骨软化,甚至骨折。出现皮肤瘙痒、皮疹等过敏症状或发生骨折时应停药。",
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch27-kp-002",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "section_path": [
+        "内容提要",
+        "一、骨吸收抑制药物"
+      ],
+      "heading": "雌激素类",
+      "content": "2. 雌激素类 能有效预防绝经后骨丢失,增加骨质,保持骨量,减缓骨质疏松的进程,对骨的各个部位有保护作用,减少骨折发生率。临床用于防治原发性Ⅰ型骨质疏松症的首选药,此法称为激素替代疗法;也可用于预防或延缓未到自然绝经期而切除卵巢的妇女发生骨质疏松症。不良反应为大剂量服用引起子宫内膜增生,长期使用增加乳腺癌、子宫内膜癌、深静脉血栓形成及肺栓塞的发生率。",
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch27-kp-003",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "section_path": [
+        "内容提要",
+        "一、骨吸收抑制药物"
+      ],
+      "heading": "降钙素激动降钙素受体",
+      "content": "3. 降钙素激动降钙素受体 作用于骨骼、肾脏和肠道，使血钙降低；抑制前列腺素合成和增强β-内啡肽作用；可抑制胃壁细胞分泌胃酸。临床应用：①停经后骨质疏松症：能有效抑制骨质疏松症的骨吸收亢进，适用于不能接受雌激素治疗或骨痛明显的骨质疏松患者；②变形性骨炎：可缓解骨痛，改善骨畸形；③高钙血症和高钙血症危象；④其他：骨生成缺陷症、高磷酸血症及甲状腺髓样癌的早期诊断。不良反应为恶心、呕吐、腹泻、面部潮红和手部麻刺感等，大剂量可出现继发性甲状腺功能低下。",
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch27-kp-004",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "section_path": [
+        "内容提要",
+        "二、骨形成促进药"
+      ],
+      "heading": "甲状旁腺激素",
+      "content": "1. 甲状旁腺激素 通过两种 G 蛋白偶联受体 PTH-1 和 PTH-2，作用于骨骼、肾脏、胃肠道等，使血钙浓度增加，磷酸盐浓度降低。临床应用：①男性骨质疏松症和绝经期后妇女骨质疏松症；②假性和原发性甲状旁腺功能减退症的鉴别诊断。不良反应：大剂量可引起骨溶解，增加骨质疏松性骨折的危险；过量可导致血钙浓度过高，引起肾脏和血管骨化；也可引起过敏反应，用药前应做皮试。",
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch27-kp-005",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "section_path": [
+        "内容提要",
+        "二、骨形成促进药"
+      ],
+      "heading": "雄激素及同化激素类",
+      "content": "2. 雄激素及同化激素类 促进成骨细胞的产生，抑制骨吸收，从而增加骨量和骨密度。适用于由于衰老、运动减少、服用糖皮质激素导致的骨质疏松。主要不良反应为肝脏毒性、男性化和血清脂蛋白异常等。",
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch27-kp-006",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "section_path": [
+        "内容提要",
+        "三、骨矿化促进药物"
+      ],
+      "heading": "骨矿化促进药物",
+      "content": "钙是骨质矿化的主要原料。钙剂是治疗骨质疏松症的基础药物，常与维生素D等药物联用增强疗效。钙剂过量可引起高钙血症、高钙尿症。",
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch27-sc-001",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "治疗绝经期后妇女骨质疏松症宜选用（）",
+      "options": {
+        "A": "依替膦酸二钠",
+        "B": "尼尔雌醇",
+        "C": "降钙素",
+        "D": "苯丙酸诺龙",
+        "E": "甲状旁腺激素"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "雌激素类药能有效预防绝经后骨丢失，适用于原发性Ⅰ型骨质疏松症的防治。",
+      "related_kp_ids": [
+        "ch27-kp-004",
+        "ch27-kp-001",
+        "ch27-kp-003"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        29,
+        30
+      ],
+      "answer_source_lines": [
+        63,
+        63
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-sc-002",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "苯丙酸诺龙治疗骨质疏松症的主要作用机制是（）",
+      "options": {
+        "A": "促进降钙素分泌",
+        "B": "激动甲状旁腺激素受体",
+        "C": "促进成骨细胞产生",
+        "D": "具有雌激素样作用",
+        "E": "增加血钙浓度"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "苯丙酸诺龙能通过促进成骨细胞产生，抑制骨吸收，从而增加骨量和骨密度。",
+      "related_kp_ids": [
+        "ch27-kp-004",
+        "ch27-kp-003",
+        "ch27-kp-002"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        32,
+        36
+      ],
+      "answer_source_lines": [
+        65,
+        65
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-sc-003",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "具有镇痛作用，可缓解骨痛的药物是（）",
+      "options": {
+        "A": "骨化三醇",
+        "B": "尼尔雌醇",
+        "C": "降钙素",
+        "D": "苯丙酸诺龙",
+        "E": "依普黄酮"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "降钙素能抑制前列腺素合成和增强 $\\beta$ -内啡肽作用，具有镇痛作用，能缓解或减轻骨痛、腰背和四肢疼痛。",
+      "related_kp_ids": [
+        "ch27-kp-003"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        38,
+        39
+      ],
+      "answer_source_lines": [
+        67,
+        67
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-fb-001",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "防治原发性Ⅰ型骨质疏松症的首选药是____，称为____疗法。",
+      "options": null,
+      "shared_options": null,
+      "answer": "雌激素 激素替代",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch27-kp-002",
+        "ch27-kp-004",
+        "ch27-kp-001"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        43,
+        43
+      ],
+      "answer_source_lines": [
+        71,
+        71
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-fb-002",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "老年性骨质疏松症常联合使用的药物是____、和____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "钙剂 维生素 D 双膦酸盐",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch27-kp-001",
+        "ch27-kp-002",
+        "ch27-kp-003"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "answer_source_lines": [
+        73,
+        73
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-fb-003",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "绝经期后骨质疏松症常联合使用的药物是 ____、____ 和 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "钙剂 维生素 D 雌激素或雌激素受体调节剂",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch27-kp-002",
+        "ch27-kp-004",
+        "ch27-kp-003"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "answer_source_lines": [
+        75,
+        75
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-fb-004",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "维生素 D 转化成 ____ 后才能发挥激素作用，主要是升高血浆 ____ 水平，以促进骨的 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "钙三醇 钙磷 钙化",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch27-kp-002",
+        "ch27-kp-005",
+        "ch27-kp-006"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "answer_source_lines": [
+        77,
+        77
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-es-001",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "双膦酸盐作为骨吸收抑制剂的药理作用和机制是什么？",
+      "options": null,
+      "shared_options": null,
+      "answer": "双膦酸盐抑制破骨细胞对骨的吸收，与骨有很强的亲和性，选择性吸附在骨基质表面，防止钙盐“逸出”。该类药物对成骨细胞亦有抑制作用，可抑制骨形成和骨矿化。作用机制：①直接抑制破骨细胞形成和骨吸收作用；②与钙的亲和力较高而被骨选择性摄取；③对水解反应稳定，能长期滞留在骨内；④间歇使用能诱发持续的骨质增长，逆转骨质疏松症。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch27-kp-001"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        53,
+        53
+      ],
+      "answer_source_lines": [
+        81,
+        81
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch27-es-002",
+      "chapter_num": 27,
+      "chapter_title": "第二十七章 影响骨代谢及骨质疏松的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "雌激素食治骨质疏松症的作用机制和临床应用是什么？",
+      "options": null,
+      "shared_options": null,
+      "answer": "雌激素防治骨质疏松症的作用机制: ①通过钙代谢激素调节系统, 增加血中 1, 25-(OH) $_{2}$ D $_{3}$ 水平, 促进降钙素的分泌, 从而增加肠钙的吸收, 抑制骨钙到血液中的转移; ②抑制 PTH 调节的骨吸收作用; ③作用于成骨细胞和破骨细胞的雌激素受体, 并促进破骨细胞凋亡, 从而直接影响骨重建, 有效防止骨质的丢失。临床应用: 雌激素为防治原发性 I 型骨质疏松症的首选药, 此法称为激素替代疗法。用于 50 岁以前存在原发性卵巢功能衰竭、在绝经期出现骨质稀少或骨质疏松的妇女, 以及有骨质疏松症家族史和心血管疾病家族史的患者。也可用于预防或延缓未到自然绝经期而切除卵巢的妇女发生骨质疏松症。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch27-kp-002",
+        "ch27-kp-004",
+        "ch27-kp-003"
+      ],
+      "source_file": "chapters/27_第二十七章_影响骨代谢及骨质疏松的药物.md",
+      "source_lines": [
+        55,
+        55
+      ],
+      "answer_source_lines": [
+        83,
+        83
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

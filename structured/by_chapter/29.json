@@ -1,0 +1,812 @@
+{
+  "chapter": {
+    "chapter_num": 29,
+    "code": "29",
+    "title": "第二十九章 作用于呼吸系统的药物",
+    "short_title": "作用于呼吸系统的药物",
+    "page": 113,
+    "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+    "line_count": 147,
+    "kp_count": 18,
+    "question_count": 13,
+    "answered_count": 13,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 12,
+      "essay": 1
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch29-kp-001",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "作用于呼吸系统药物包括止咳、祛痰、平喘药物三大类",
+      "content": "作用于呼吸系统药物包括止咳、祛痰、平喘药物三大类，而平喘药物为本章药物的重点内容。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-002",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "一、平喘药"
+      ],
+      "heading": "平喘药",
+      "content": "常用的平喘药有三类：支气管扩张药、抗炎性平喘药、抗过敏平喘药。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-003",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）支气管扩张药"
+      ],
+      "heading": "肾上腺素受体激动药",
+      "content": "1. 肾上腺素受体激动药 肾上腺素因作用时间短，激动 $\\alpha$ 、 $\\beta$ 受体，心血管不良反应多，有耐受性，已不常用，只用于急性发作。麻黄碱作用缓慢、温和持久，口服有效，用于轻症治疗或预防发作。异丙肾上腺素作用强大，但心脏不良反应强，主要用于控制急性发作。选择性 $\\beta_{2}$ 肾上腺素受体激动药包括沙丁胺醇、特布他林（博利康尼）、克仑特罗、福莫特罗和沙美特罗等，主要用于慢性哮喘和慢性阻塞性肺病。心脏不良反应一般较轻，但大剂量仍可出现。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-004",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）支气管扩张药"
+      ],
+      "heading": "茶碱类",
+      "content": "2. 茶碱类 常用其复盐，如氨茶碱和胆茶碱。作用机制是高浓度抑制磷酸二酯酶；阻断腺苷受体；增加内源性儿茶酚胺的释放；干扰气道平滑肌的钙离子转运。药理作用特点：口服或静脉给药均有效，但刺激性大；松弛支气管平滑肌；兴奋中枢神经系统和心肌，也松弛其他平滑肌；较低浓度即有免疫调节和抗炎作用，亦有一定的利尿作用。临床主要用于慢性哮喘的维持治疗，防止急性发作；另外还用于慢性阻塞性肺病和中枢性睡眠呼吸暂停综合征；还可以用于心源性哮喘。不良反应：安全范围窄，刺激性大，治疗量见胃肠道反应、中枢兴奋，大剂量见心律失常、血压下降，惊厥。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-005",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）支气管扩张药"
+      ],
+      "heading": "抗胆碱药",
+      "content": "3. 抗胆碱药 异丙托溴铵（异丙托品）通过阻断 M 胆碱受体，松弛支气管，用于轻症治疗或预防发作。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-006",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）抗炎性平喘药"
+      ],
+      "heading": "（二）抗炎性平喘药",
+      "content": "糖皮质激素如二丙酸倍氯米松、布地奈德等。平喘原理是抗炎、抗过敏、降低气道高反应性、改善肺功能等。给药方式为：①全身给药：包括口服和注射，不良反应多，少用；②吸入给药：如超声雾化吸入，局部作用强，全身不良反应少见，目前最常用。不良反应：吸入时见声音嘶哑、口咽部念珠菌感染。\n适应证：其他药物无效的严重哮喘发作；哮喘持续状态；吸入用于哮喘长期控症，预防发作。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        21,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-007",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（三）抗过敏平喘药"
+      ],
+      "heading": "色甘酸钠",
+      "content": "1. 色甘酸钠 抑制肥大细胞脱颗粒释放过敏和致炎物质；为非脂溶性物质，口服吸收少，临床应用雾化吸入；作用缓慢，不宜用于哮喘急性发作期的治疗，且对已发作的无效，主要用于预防哮喘的发作，也用于其他过敏性疾病。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-008",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（三）抗过敏平喘药"
+      ],
+      "heading": "酮替芬",
+      "content": "2. 酮替芬 除了具有色苷酸二钠的作用外，还有强大的 $H_{1}$ 受体阻断作用，预防并逆转 $\\beta_{2}$ 受体的向下调节，加强 $\\beta_{2}$ 激动药的平喘作用。临床上可单用或与茶碱类、 $\\beta_{2}$ 受体激动药合用来防治轻、中度哮喘。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-009",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "二、镇咳药"
+      ],
+      "heading": "镇咳药",
+      "content": "咳嗽反射是一个完整的反射弧，因此，根据作用部位的不同，镇咳药可分为中枢性和外周性两大类。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        33,
+        33
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-010",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）中枢性镇咳药"
+      ],
+      "heading": "可待因",
+      "content": "1. 可待因 属阿片生物碱类，有镇咳、镇痛作用。镇咳剂量不抑制呼吸，成瘾性较吗啡小，但仍应控制，主要用于剧烈的无痰干咳。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        37,
+        37
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-011",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）中枢性镇咳药"
+      ],
+      "heading": "右美沙芬",
+      "content": "2. 右美沙芬 为非成瘾性中枢镇咳药，中毒量有呼吸抑制作用。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        39,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-012",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）中枢性镇咳药"
+      ],
+      "heading": "喷托维林",
+      "content": "3. 喷托维林 选择性抑制咳嗽中枢,并有阿托品样作用和局麻样作用,适用于上呼吸道感染引起的急性咳嗽。青光眼患者禁用。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        41,
+        41
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-013",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）外周性镇咳药"
+      ],
+      "heading": "苯丙哌林",
+      "content": "1. 苯丙哌林 兼有中枢和外周双重镇咳作用，强于可待因，可用于各种原因引起的刺激性干咳。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-014",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）外周性镇咳药"
+      ],
+      "heading": "苯佐那酯",
+      "content": "2. 苯佐那酯 为局麻药丁卡因的衍生物,有较强的局部麻醉作用,主要用于干咳、阵咳和支气管镜等检查前预防咳嗽。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-015",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "三、祛痰药"
+      ],
+      "heading": "祛痰药",
+      "content": "能使痰液变稀易于咳出的药物称祛痰药，还可间接起到镇咳、平喘作用。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        51,
+        51
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-016",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "三、祛痰药"
+      ],
+      "heading": "氯化铵",
+      "content": "1. 氯化铵 口服刺激胃黏膜,反射性引起呼\n吸道腺体分泌，使痰液变稀，易于咳出。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        53,
+        55
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-017",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "三、祛痰药"
+      ],
+      "heading": "乙酰半胱氨酸",
+      "content": "2. 乙酰半胱氨酸 可使黏痰中的二硫键断裂从而降低痰的黏滞性，易于咳出。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch29-kp-018",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "section_path": [
+        "内容提要",
+        "三、祛痰药"
+      ],
+      "heading": "溴己新",
+      "content": "3. 溴己新 裂解黏痰中的黏多糖，使痰液变稀。",
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        59,
+        59
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch29-sc-001",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "对哮喘急性发作无效的药物是（）",
+      "options": {
+        "A": "沙丁胺醇",
+        "B": "氨茶碱",
+        "C": "异丙肾上腺素",
+        "D": "肾上腺素",
+        "E": "色甘酸钠"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "色甘酸钠平喘作用起效缓慢，不宜用于哮喘急性发作期的治疗，临床上主要用于预防哮喘的发作。",
+      "related_kp_ids": [
+        "ch29-kp-007",
+        "ch29-kp-003",
+        "ch29-kp-004"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        67,
+        70
+      ],
+      "answer_source_lines": [
+        122,
+        122
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-002",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "支气管哮喘急性发作应选用（）",
+      "options": {
+        "A": "麻黄碱",
+        "B": "色甘酸钠",
+        "C": "异丙基阿托品",
+        "D": "普萘洛尔",
+        "E": "沙丁胺醇"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "沙丁胺醇可选择性激动 $\\beta_{2}$ 受体，舒张支气管平滑肌，并具有抑制组胺等过敏介质释放的作用，用于控制支气管哮喘急性发作，舌下或喷雾给药，疗效快而强。",
+      "related_kp_ids": [
+        "ch29-kp-007",
+        "ch29-kp-003",
+        "ch29-kp-004"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        72,
+        73
+      ],
+      "answer_source_lines": [
+        124,
+        124
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-003",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "选择性对 $\\beta_{2}$ 受体有较强激动作用的平喘药是（）",
+      "options": {
+        "A": "异丙肾上腺素",
+        "B": "肾上腺素",
+        "C": "麻黄碱",
+        "D": "沙丁胺醇",
+        "E": "色甘酸钠"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "异丙肾上腺素对 $\\beta_{1}$ 、 $\\beta_{2}$ 受体没有选择性，肾上腺素和麻黄碱可同时激动 $\\alpha$ 、 $\\beta$ 受体，色甘酸钠是抗过敏性平喘药，沙丁胺醇对 $\\beta_{2}$ 受体的选择性较高。",
+      "related_kp_ids": [
+        "ch29-kp-003",
+        "ch29-kp-007",
+        "ch29-kp-002"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        75,
+        76
+      ],
+      "answer_source_lines": [
+        126,
+        126
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-004",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "伴有心律失常的支气管哮喘发作应首选（）",
+      "options": {
+        "A": "麻黄碱",
+        "B": "克伦特罗",
+        "C": "异丙肾上腺素",
+        "D": "肾上腺素",
+        "E": "氨茶碱"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "克伦特罗在抗哮喘的作用方面比麻黄碱、异丙肾上腺素、肾上腺素强，而对心脏 $\\beta_{1}$ 受体的作用弱。氨茶碱也可引起明显的心律失常。",
+      "related_kp_ids": [
+        "ch29-kp-003",
+        "ch29-kp-004",
+        "ch29-kp-005"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        78,
+        79
+      ],
+      "answer_source_lines": [
+        128,
+        128
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-005",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "可诱发或加重支气管哮喘的药物是（）",
+      "options": {
+        "A": "$\\alpha$ 受体激动药",
+        "B": "$\\alpha$ 受体阻断药",
+        "C": "$\\beta$ 受体激动药",
+        "D": "$\\beta$ 受体阻断药",
+        "E": "以上都不能"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "$\\beta$ 受体阻断药可使支气管平滑肌收缩，呼吸道阻力增加，诱发或加重哮喘。",
+      "related_kp_ids": [
+        "ch29-kp-003",
+        "ch29-kp-008",
+        "ch29-kp-004"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        81,
+        84
+      ],
+      "answer_source_lines": [
+        130,
+        130
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-006",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "氨茶碱的平喘作用原理是（）",
+      "options": {
+        "A": "抑制前列腺素合成酶",
+        "B": "抑制腺苷酸环化酶",
+        "C": "抑制磷酸二酯酶",
+        "D": "抑制过氧化氢酶",
+        "E": "兴奋腺苷受体"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "氨茶碱的平喘原理较复杂，抑制磷酸二酯酶、阻断腺苷受体、增加内源性儿茶酚胺释放、干扰气道平滑肌的钙离子转运、免疫调节和抗炎作用、增加膈肌收缩力、促进纤毛运动。其中以第一方面为主。",
+      "related_kp_ids": [
+        "ch29-kp-004",
+        "ch29-kp-008",
+        "ch29-kp-003"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        86,
+        89
+      ],
+      "answer_source_lines": [
+        132,
+        132
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-007",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "预防过敏性哮喘发作的平喘药是（）",
+      "options": {
+        "A": "沙丁胺醇",
+        "B": "特布他林",
+        "C": "色甘酸钠",
+        "D": "氨茶碱",
+        "E": "异丙肾上腺"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "色苷酸二钠对速发型过敏反应具有明显的抑制作用，其平喘作用起效缓慢，临床上主要用于预防哮喘的发作。",
+      "related_kp_ids": [
+        "ch29-kp-007",
+        "ch29-kp-003",
+        "ch29-kp-002"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        91,
+        93
+      ],
+      "answer_source_lines": [
+        134,
+        134
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-008",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "抑制咳嗽中枢并兼有外周性镇咳作用的是（）",
+      "options": {
+        "A": "苯佐那酯",
+        "B": "喷托维林",
+        "C": "氯哌斯丁",
+        "D": "吗啡",
+        "E": "可待因"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "苯佐那酯只有外周镇咳作用，吗啡、可待因和氯哌斯丁只抑制咳嗽中枢，喷托维林除对咳嗽中枢有直接抑制作用外，还可轻度抑制支气管内感受器和传入神经末梢，兼有外周性镇咳作用。",
+      "related_kp_ids": [
+        "ch29-kp-012",
+        "ch29-kp-014",
+        "ch29-kp-010"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        95,
+        96
+      ],
+      "answer_source_lines": [
+        136,
+        136
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-009",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "因黏痰阻塞气道所致的呼吸困难,应选用的药物是( )",
+      "options": {
+        "A": "可待因",
+        "B": "喷托维林",
+        "C": "乙酰半胱氨酸",
+        "D": "氯化铵",
+        "E": "吗啡"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "氯化铵为黏液分泌促进药，对黏稠痰无效，溴己新和乙酰半胱氨酸为黏痰溶解药，能降低痰液黏稠度使痰液变稀，便于吸引排痰。",
+      "related_kp_ids": [
+        "ch29-kp-017",
+        "ch29-kp-012",
+        "ch29-kp-010"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        98,
+        100
+      ],
+      "answer_source_lines": [
+        138,
+        138
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-010",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "治疗病因未明的哮喘突然发作应选用( )",
+      "options": {
+        "A": "肾上腺素",
+        "B": "异丙肾上腺素",
+        "C": "沙丁氨醇",
+        "D": "色甘酸钠",
+        "E": "氨茶碱"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "肾上腺素、异丙肾上腺素和沙丁氨醇用于肺源性哮喘，不宜用于心源性哮喘，色甘酸钠只能预防哮喘发作，氨茶碱对心源性和肺源性哮喘均有效。",
+      "related_kp_ids": [
+        "ch29-kp-007",
+        "ch29-kp-003",
+        "ch29-kp-004"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        102,
+        105
+      ],
+      "answer_source_lines": [
+        139,
+        139
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-011",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "具有抗支气管哮喘和心源性哮喘双重作用的药物是（）",
+      "options": {
+        "A": "肾上腺素",
+        "B": "异丙肾上腺素",
+        "C": "氨茶碱",
+        "D": "麻黄碱",
+        "E": "沙丁胺醇"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "氨茶碱可松弛支气管平滑肌，改善哮喘症状，又有兴奋心肌和利尿作用，有助于改善心力衰竭症状。",
+      "related_kp_ids": [
+        "ch29-kp-003",
+        "ch29-kp-004",
+        "ch29-kp-002"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        107,
+        108
+      ],
+      "answer_source_lines": [
+        141,
+        141
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-sc-012",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "不能控制哮喘发作症状的药物是（）",
+      "options": {
+        "A": "地塞米松",
+        "B": "色甘酸钠",
+        "C": "氨茶碱",
+        "D": "异丙肾上腺素",
+        "E": "沙丁胺醇"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "色甘酸钠抑制肥大细胞脱颗粒，释放过敏和致炎物质，只能预防哮喘发作，对控症无效。",
+      "related_kp_ids": [
+        "ch29-kp-003",
+        "ch29-kp-007",
+        "ch29-kp-004"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        110,
+        112
+      ],
+      "answer_source_lines": [
+        143,
+        143
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch29-es-001",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述支气管哮喘的治疗药物分类。",
+      "options": null,
+      "shared_options": null,
+      "answer": "常用的治疗支气管哮喘的药物有三类：支气管扩张药、抗炎性平喘药、抗过敏平喘药。目前常用的支气管扩张药：肾上腺素受体激动药包括非选择性或选择性的 $\\beta_{2}$ 肾上腺素受体激动药。茶碱类如氨茶碱和胆茶碱。抗胆碱药如异丙托溴铵。抗炎性平喘药包括糖皮质激素类和抗白三烯药物。抗过敏平喘药如色苷酸二钠、酮替酚等。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch29-kp-004",
+        "ch29-kp-007"
+      ],
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        116,
+        116
+      ],
+      "answer_source_lines": [
+        147,
+        147
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_id": "ch29-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        116,
+        116
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "简述支气管哮喘的治疗药物分类。"
+    }
+  ]
+}

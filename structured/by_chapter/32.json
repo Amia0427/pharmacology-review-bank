@@ -1,0 +1,712 @@
+{
+  "chapter": {
+    "chapter_num": 32,
+    "code": "32",
+    "title": "第三十二章 抗菌药物概论",
+    "short_title": "抗菌药物概论",
+    "page": 126,
+    "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+    "line_count": 121,
+    "kp_count": 26,
+    "question_count": 7,
+    "answered_count": 7,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 3,
+      "fill_blank": 3,
+      "essay": 1
+    },
+    "notes": "line 3: normalized header '# 内容提要' -> '## 内容提要'"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch32-kp-001",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "化学治疗是对病原微生物、寄生虫、恶性肿瘤所致疾病",
+      "content": "化学治疗是对病原微生物、寄生虫、恶性肿瘤所致疾病的治疗。抗菌药物包括抗微生物药（抗菌药物、抗真菌药和抗病毒药等）、抗寄生虫药和抗肿瘤药。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-002",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "抗菌药",
+      "content": "1. 抗菌药 对细菌有抑制或杀灭作用的药物。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-003",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "抗生素",
+      "content": "2. 抗生素 由各种微生物产生可杀灭或抑制其他微生物的物质。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-004",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "抑菌药",
+      "content": "3. 抑菌药 仅抑制病原菌生长繁殖而无杀灭作用的药物。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-005",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "杀菌药",
+      "content": "4. 杀菌药 不仅抑制病原菌的生长繁殖,而且具有杀灭作用的药物。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-006",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "抗菌谱",
+      "content": "5. 抗菌谱 抗菌药物的抗菌范围,又分为窄谱抗菌药和广谱抗菌药。前者仅对某种或某一属细菌有效,后者不仅对革兰氏阳性菌、革兰氏阴性菌,且对衣原体、支原体、立克次体等也有抑制作用。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-007",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "最低抑菌浓度（MIC）指在体外试验中能抑制培养基",
+      "content": "6. 最低抑菌浓度（MIC）指在体外试验中能抑制培养基内病原菌生长的最低浓度。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-008",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "最低杀菌浓度（MBC）指能杀灭培养基内",
+      "content": "7. 最低杀菌浓度（MBC）指能杀灭培养基内 99.9% 细菌的最低浓度。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-009",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "耐药性",
+      "content": "8. 耐药性 指病原菌对抗菌药物敏感性下降甚至消失的现象。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-010",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "化疗指数（CI）是评价化学治疗药物有效性和安全性",
+      "content": "9. 化疗指数（CI）是评价化学治疗药物有效性和安全性的重要指标。以实验动物的半数致死量与治疗病原体感染动物的半数有效量之比值，即 $LD_{50}/ED_{50}$ 表示，也可用 $LD_{5}/ED_{95}$ 表示。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-011",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "抗生素后效应（PAE）",
+      "content": "10. 抗生素后效应（PAE） 抗菌药物作用于细菌一定时间后撤药，血药浓度低于 MIC 时，细菌生长仍受抑制的效应。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-012",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "一、常用术语"
+      ],
+      "heading": "首次接触效应",
+      "content": "11. 首次接触效应 细菌首次接触抗菌药物敏感，而再次接触敏感性降低。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-013",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "二、抗菌药物的作用机制"
+      ],
+      "heading": "抑制细菌胞壁的合成",
+      "content": "1. 抑制细菌胞壁的合成 肽聚糖是细菌细胞壁的主要成分, 抗菌药物可通过抑制肽聚糖合成的不同环节发挥抗菌作用。①万古霉素阻止N-乙酰葡萄糖胺-N-乙酰胞壁酸-十肽聚合物在胞质膜上合成; ②β内酰胺类则作用于胞质膜上的\nPBPS（青霉素结合蛋白），抑制转肽酶、阻止N-乙酰葡萄糖胺和N-乙酰胞壁酸-十肽聚合物的交叉联结，阻碍细菌细胞壁黏肽的合成。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        33,
+        35
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-014",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "二、抗菌药物的作用机制"
+      ],
+      "heading": "影响胞质膜的通透性",
+      "content": "2. 影响胞质膜的通透性 有些抗菌药可影响胞质膜功能，如多黏菌素类抗生素可与细菌胞质膜中的磷脂结合，使膜功能受损；多烯类抗生素则与真菌胞质膜上的固醇类物质结合，形成孔道，从而使胞质膜通透性增加，菌体内重要成分外漏，导致细菌死亡。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        37,
+        37
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-015",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "二、抗菌药物的作用机制"
+      ],
+      "heading": "抑制细菌蛋白质的合成",
+      "content": "3. 抑制细菌蛋白质的合成 氨基苷类抗生素可影响蛋白质合成的全过程，起到杀菌作用；四环素类可与核糖体30s亚基结合，大环内酯类、氯霉素和林可霉素可与50s亚基结合，抑制细菌蛋白质合成。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        39,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-016",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "二、抗菌药物的作用机制"
+      ],
+      "heading": "影响细菌叶酸代谢",
+      "content": "4. 影响细菌叶酸代谢 磺胺类抗菌药与甲氧苄啶可分别通过抑制二氢叶酸合成酶和二氢叶酸还原酶妨碍细菌叶酸代谢，继而导致核苷酸合成受阻，发挥抑菌作用。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        41,
+        41
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-017",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "二、抗菌药物的作用机制"
+      ],
+      "heading": "抑制细菌核酸的合成",
+      "content": "5. 抑制细菌核酸的合成 喹诺酮类可通过抑制 DNA 回旋酶或者拓扑异构酶Ⅳ使 DNA 复制受阻；利福平可通过抑制 DNA 依赖性 RNA 多聚酶使 mRNA 转录受阻。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        43,
+        43
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-018",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "三、细菌的耐药性"
+      ],
+      "heading": "细菌产生灭活抗菌药物的酶，包括",
+      "content": "1. 细菌产生灭活抗菌药物的酶，包括：①水解酶，如 $\\beta$ -内酰胺酶可使青霉素类和头孢菌素类抗生素的 $\\beta$ -内酰胺环水解而灭活；②钝化酶，如乙酰转移酶、磷酸转移酶等。氨基糖苷类抗生素被上述酶钝化后不易与细菌核糖体结合。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-019",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "三、细菌的耐药性"
+      ],
+      "heading": "降低细菌胞质膜通透性,导致药物进入菌体减少而产生",
+      "content": "2. 降低细菌胞质膜通透性,导致药物进入菌体减少而产生耐药性。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-020",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "三、细菌的耐药性"
+      ],
+      "heading": "细菌体内抗菌药原始靶位结构、产生新的靶蛋白或增加",
+      "content": "3. 细菌体内抗菌药原始靶位结构、产生新的靶蛋白或增加靶蛋白数量等方式产生耐药性。如链霉素在 30s 亚基上的作用靶位 P10 蛋白质的构象变化，青霉素作用靶位 PBPS 的改变，均可使药物不易与之结合而产生耐药。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        51,
+        51
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-021",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "三、细菌的耐药性"
+      ],
+      "heading": "主动外排系统功能增强。",
+      "content": "4. 主动外排系统功能增强。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        53,
+        53
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-022",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "三、细菌的耐药性"
+      ],
+      "heading": "细菌代谢途径的改变,如细菌对磺胺类药物的耐药与细",
+      "content": "5. 细菌代谢途径的改变,如细菌对磺胺类药物的耐药与细菌合成更多具有拮抗作用的底物PABA或直接摄取外源性叶酸有关。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        55,
+        55
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-023",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "三、细菌的耐药性"
+      ],
+      "heading": "黏液型铜绿假单胞菌可通过产生生物膜而引起耐药性的",
+      "content": "6. 黏液型铜绿假单胞菌可通过产生生物膜而引起耐药性的产生。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-024",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "四、抗菌药物的合理应用"
+      ],
+      "heading": "抗菌药临床应用的基本原则",
+      "content": "1. 抗菌药临床应用的基本原则 尽早确定病原菌；病毒性感染和发热原因不明者不宜用抗菌药；抗菌药剂量要适当，疗程应足够；皮肤黏膜等局部感染尽量避免局部应用抗菌药；抗菌药预防应用和联合应用。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        61,
+        61
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-025",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "四、抗菌药物的合理应用"
+      ],
+      "heading": "抗菌药的联合应用",
+      "content": "2. 抗菌药的联合应用 应注意抗菌药联合应用的明确指征。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        63,
+        63
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch32-kp-026",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "section_path": [
+        "内容提要",
+        "四、抗菌药物的合理应用"
+      ],
+      "heading": "肝肾功能障碍患者抗菌药的合理应用。",
+      "content": "3. 肝肾功能障碍患者抗菌药的合理应用。",
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        65,
+        65
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch32-sc-001",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "CI 值最大的抗菌药物是（）",
+      "options": {
+        "A": "erythromycin",
+        "B": "penicillin G",
+        "C": "氯霉素",
+        "D": "庆大霉素",
+        "E": "tetracycline"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "CI 指化疗指数，是衡量化疗药物安全性的指标之一，比值越大表明毒性越小。上述药物中 CI 值最大即毒性最小的药物是青霉素 G。",
+      "related_kp_ids": [
+        "ch32-kp-002",
+        "ch32-kp-018",
+        "ch32-kp-020"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        73,
+        75
+      ],
+      "answer_source_lines": [
+        103,
+        105
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch32-sc-002",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "化学治疗不包括（）",
+      "options": {
+        "A": "抗肿瘤",
+        "B": "抗细菌感染",
+        "C": "抗风湿病",
+        "D": "抗寄生虫",
+        "E": "抗病毒感染"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "化学治疗通常是指对病原微生物（细菌、病毒、真菌等）、寄生虫、恶性肿瘤所致疾病的治疗。",
+      "related_kp_ids": [
+        "ch32-kp-001",
+        "ch32-kp-010",
+        "ch32-kp-013"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        77,
+        79
+      ],
+      "answer_source_lines": [
+        107,
+        107
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch32-sc-003",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "一般而言,以何种部位为靶器官的抗菌药的不良反应最小( )",
+      "options": {
+        "A": "细胞膜",
+        "B": "细胞壁",
+        "C": "细胞核酸",
+        "D": "细胞蛋白",
+        "E": "叶酸"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "以细胞壁为靶器官的抗菌药物的不良反应最小，因为人属于哺乳动物，细胞没有细胞壁。",
+      "related_kp_ids": [
+        "ch32-kp-002",
+        "ch32-kp-020",
+        "ch32-kp-025"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        81,
+        83
+      ],
+      "answer_source_lines": [
+        109,
+        109
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch32-fb-001",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "抗生素后效应是指 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抗生素作用于细菌一定时间撤药后，血药浓度已低于 MIC 时，细菌生长仍持续受到抑制",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch32-kp-011",
+        "ch32-kp-003",
+        "ch32-kp-012"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        87,
+        87
+      ],
+      "answer_source_lines": [
+        113,
+        113
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch32-fb-002",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "MIC 是指 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "MIC 为最低抑菌浓度, 指在体外试验中能抑制培养基内病原菌生长的最低浓度",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch32-kp-007"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        89,
+        89
+      ],
+      "answer_source_lines": [
+        115,
+        115
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch32-fb-003",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "CI 是指 ____，其意义是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "CI 指化疗指数,实验动物的半数致死量与治疗病原体感染动物的半数有效量之比值,即 $LD_{50}/ED_{50}$ 表示,也可用 $LD_{5}/ED_{95}$ 等表示;评价化学治疗药物安全性和有效性",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch32-kp-010"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        91,
+        91
+      ],
+      "answer_source_lines": [
+        117,
+        117
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch32-es-001",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "请简述细菌对抗菌药物产生耐药性的机制。",
+      "options": null,
+      "shared_options": null,
+      "answer": "①细菌产生灭活抗菌药物的酶。如β-内酰胺酶可使青霉素类和头孢菌素类抗生素的β-内酰胺环水解而灭活；如钝化酶可使氨基糖苷类抗生素钝化后不易与细菌核糖体结合，从而引起耐药性。②降低细菌胞质膜通透性。细菌与抗菌药物多次接触后，菌株发生突变，使胞质膜上的通道蛋白合成减少或丢失，导致药物进入菌体减少而产生耐药性。③细菌体内抗菌药原始靶位结构改变。细菌可通过改变靶位结构、产生新的靶蛋白和增加靶蛋白数量等方式产生耐药性。如链霉素在30s亚基上的作用靶位P10蛋白质的构象变化，青霉素作用靶位PBPS的改变，均可使药物不易与之结合而产生耐药。④主动流出系统功能增强。某些细菌具有转运子、附加蛋白和外膜蛋白构成的三联主动外排系统，对多种药物均能借此系统将药物排出体外，因此这些细菌具有多种耐药的特性。⑤细菌代谢途径的改变。如细菌对磺胺类药物的耐药与细菌合成更多具有拮抗作用的底物PABA或直接摄取外源性叶酸有关。⑥黏液型铜绿假单胞菌可通过产生生物膜两引起耐药性的产生。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch32-kp-009",
+        "ch32-kp-002",
+        "ch32-kp-020"
+      ],
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        95,
+        95
+      ],
+      "answer_source_lines": [
+        121,
+        121
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_id": "ch32-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        95,
+        95
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "请简述细菌对抗菌药物产生耐药性的机制。"
+    }
+  ]
+}

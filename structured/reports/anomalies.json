@@ -1,0 +1,435 @@
+{
+  "summary": {
+    "chapter_count": 43,
+    "kp_count": 508,
+    "question_count": 1188,
+    "answered_count": 1188,
+    "needs_review_count": 24,
+    "unmatched_answer_count": 1,
+    "dedup_removed_count": 260,
+    "total_anomaly_entries": 25
+  },
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 3,
+      "chapter_title": "第三章 药物代谢动力学",
+      "question_id": "ch03-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/03_第三章_药物代谢动力学.md",
+      "source_lines": [
+        638,
+        638
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "比较药物被动转运和主动转运的特点。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_id": "ch04-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        57,
+        62
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "联合应用两种以上药物的目的在于（）"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_id": "ch04-fb-001",
+      "question_type": "fill_blank",
+      "number": 1,
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        66,
+        66
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "影响药物效应的药物方面的因素有____、____、____。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_id": "ch04-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        71,
+        71
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "影响药物效应的机体方面因素有哪些？"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 5,
+      "chapter_title": "第五章 传出神经系统药理概论",
+      "question_id": "ch05-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/05_第五章_传出神经系统药理概论.md",
+      "source_lines": [
+        73,
+        73
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "$\\beta_{2}$ 受体主要分布于（）"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 5,
+      "chapter_title": "第五章 传出神经系统药理概论",
+      "question_id": "ch05-jg-001",
+      "question_type": "judge",
+      "number": 1,
+      "source_file": "chapters/05_第五章_传出神经系统药理概论.md",
+      "source_lines": [
+        83,
+        83
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "内源性去甲肾上腺素主要通过神经末梢再摄取而消除。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 5,
+      "chapter_title": "第五章 传出神经系统药理概论",
+      "question_id": "ch05-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/05_第五章_传出神经系统药理概论.md",
+      "source_lines": [
+        87,
+        87
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "举例说明传出神经系统药物的作用方式。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_id": "ch08-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        109,
+        109
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "中枢神经递质有哪些？分别有什么特点？"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_id": "ch11-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        113,
+        116
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "苯妥英钠的不良反应包括（）"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 13,
+      "chapter_title": "第十三章 镇痛药",
+      "question_id": "ch13-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/13_第十三章_镇痛药.md",
+      "source_lines": [
+        253,
+        256
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "吗啡和哌替啶抢救急性心源性哮喘的原理是( )"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 13,
+      "chapter_title": "第十三章 镇痛药",
+      "question_id": "ch13-jg-001",
+      "question_type": "judge",
+      "number": 1,
+      "source_file": "chapters/13_第十三章_镇痛药.md",
+      "source_lines": [
+        278,
+        278
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "吗啡禁用于支气管哮喘患者。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_id": "ch17-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        153,
+        157
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "可乐定的药理作用包括（）"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 18,
+      "chapter_title": "第十八章 调血脂药与抗动脉粥样硬化药",
+      "question_id": "ch18-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/18_第十八章_调血脂药与抗动脉粥样硬化药.md",
+      "source_lines": [
+        83,
+        83
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "举例说明调血脂药物的主要类型。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 19,
+      "chapter_title": "第十九章 抗心绞痛药",
+      "question_id": "ch19-jg-001",
+      "question_type": "judge",
+      "number": 1,
+      "source_file": "chapters/19_第十九章_抗心绞痛药.md",
+      "source_lines": [
+        160,
+        160
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "硝酸甘油可用于各种心绞痛的防治。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 20,
+      "chapter_title": "第二十章 抗心律失常药",
+      "question_id": "ch20-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/20_第二十章_抗心律失常药.md",
+      "source_lines": [
+        142,
+        144
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "对阵发性室上性心动过速治疗有效的药物是( )"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 21,
+      "chapter_title": "第二十一章 治疗充血性心力衰竭的药物",
+      "question_id": "ch21-jg-001",
+      "question_type": "judge",
+      "number": 1,
+      "source_file": "chapters/21_第二十一章_治疗充血性心力衰竭的药物.md",
+      "source_lines": [
+        297,
+        297
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "强心苷类临床应用时应常规补充氯化钾。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_id": "ch23-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        161,
+        162
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "糖皮质激素长期使用应注意（）"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_id": "ch25-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        83,
+        85
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "下列那些药物应用应注意粒细胞减少或缺乏( )"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_id": "ch28-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        74,
+        74
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "常用的免疫抑制药和免疫调节药有哪些？"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 29,
+      "chapter_title": "第二十九章 作用于呼吸系统的药物",
+      "question_id": "ch29-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/29_第二十九章_作用于呼吸系统的药物.md",
+      "source_lines": [
+        116,
+        116
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "简述支气管哮喘的治疗药物分类。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 32,
+      "chapter_title": "第三十二章 抗菌药物概论",
+      "question_id": "ch32-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/32_第三十二章_抗菌药物概论.md",
+      "source_lines": [
+        95,
+        95
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "请简述细菌对抗菌药物产生耐药性的机制。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_id": "ch40-fb-001",
+      "question_type": "fill_blank",
+      "number": 1,
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        69,
+        69
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "两性霉素 B 适用于 真菌治疗。"
+    },
+    {
+      "kind": "unmatched_answer",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "number": 14,
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        378,
+        378
+      ],
+      "answer_preview": "C。解析见第 11 题。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_id": "ch41-jg-001",
+      "question_type": "judge",
+      "number": 1,
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        247,
+        248
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "青蒿素可用于耐药恶性疟疾和脑型疟疾治疗。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 43,
+      "chapter_title": "第四十三章 常见中毒及其解毒药",
+      "question_id": "ch43-tm-001",
+      "question_type": "term",
+      "number": 1,
+      "source_file": "chapters/43_第四十三章_常见中毒及其解毒药.md",
+      "source_lines": [
+        73,
+        73
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "金属中毒解毒药"
+    }
+  ]
+}

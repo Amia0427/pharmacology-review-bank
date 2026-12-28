@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="warm" data-font-size="md" data-line-height="comfortable">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F2E9">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="药理复习">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="药理学本科期末护眼沉浸式精讲阅读、智能悬浮知识点与题库刷题系统">
+  <title>药理学 · 典籍护眼复习系统</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icons/icon.svg">
+
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('pharm_review_v1');
+        if (!raw) return;
+        var parsed = JSON.parse(raw);
+        var s = (parsed && parsed.settings) ? parsed.settings : parsed;
+        if (!s || typeof s !== 'object') return;
+        var root = document.documentElement;
+        var theme = (s.theme === 'warm' || s.theme === 'sage' || s.theme === 'night') ? s.theme : 'warm';
+        var fontSize = (s.fontSize === 'sm' || s.fontSize === 'md' || s.fontSize === 'lg' || s.fontSize === 'xl') ? s.fontSize : 'md';
+        var lineHeight = (s.lineHeight === 'compact' || s.lineHeight === 'comfortable' || s.lineHeight === 'relaxed') ? s.lineHeight : 'comfortable';
+        root.setAttribute('data-theme', theme);
+        root.setAttribute('data-font-size', fontSize);
+        root.setAttribute('data-line-height', lineHeight);
+        var colors = { warm: '#F6F2E9', sage: '#EBF1EC', night: '#141817' };
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', colors[theme] || '#F6F2E9');
+      } catch (e) {
+        // Ignore storage read errors in restricted contexts
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/reader.css">
+  <link rel="stylesheet" href="./assets/css/floating.css">
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <!-- Tablet Rail / Desktop Sidebar -->
+    <aside id="app-sidebar" class="app-sidebar" aria-label="主侧栏导航">
+      <a href="#/home" class="sidebar-brand" aria-label="返回药理学典籍首页">
+        <span class="brand-crest" aria-hidden="true">
+          <img src="./assets/icons/icon.svg" alt="" width="34" height="34">
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">药理学典籍</span>
+          <span class="brand-sub">精讲 · 题库 · 速查</span>
+        </span>
+      </a>
+
+      <nav class="sidebar-nav" aria-label="功能导航">
+        <a href="#/home" class="nav-item" data-nav="home" title="首页总览">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5.5 9.5V20a1 1 0 0 0 1 1h4v-6h3v6h4a1 1 0 0 0 1-1V9.5" />
+            </svg>
+          </span>
+          <span class="nav-label">首页总览</span>
+          <span class="rail-label">总览</span>
+        </a>
+
+        <a href="#/chapters" class="nav-item" data-nav="chapters" title="章节精讲">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17.5H6.5A2.5 2.5 0 0 0 4 23V5.5z" />
+              <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17.5h5.5A2.5 2.5 0 0 1 20 23V5.5z" />
+            </svg>
+          </span>
+          <span class="nav-label">章节精讲</span>
+          <span class="rail-label">精讲</span>
+        </a>
+
+        <a href="#/quiz" class="nav-item" data-nav="quiz" title="题库刷题">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="3.5" width="16" height="17" rx="2.5" />
+              <path d="M8.5 9.5l2 2 4.5-4.5" />
+              <path d="M8.5 15.5h7" />
+            </svg>
+          </span>
+          <span class="nav-label">题库刷题</span>
+          <span class="rail-label">刷题</span>
+        </a>
+
+        <a href="#/compendiums" class="nav-item" data-nav="compendiums" title="速查汇编">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l8 4.5-8 4.5-8-4.5L12 3z" />
+              <path d="M4 12l8 4.5 8-4.5" />
+              <path d="M4 16.5L12 21l8-4.5" />
+            </svg>
+          </span>
+          <span class="nav-label">速查汇编</span>
+          <span class="rail-label">速查</span>
+        </a>
+
+        <a href="#/notebook" class="nav-item" data-nav="notebook" title="错题收藏">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 3.5h11a1.5 1.5 0 0 1 1.5 1.5v16l-7-4-7 4V5a1.5 1.5 0 0 1 1.5-1.5z" />
+            </svg>
+          </span>
+          <span class="nav-label">错题收藏</span>
+          <span class="rail-label">错题</span>
+          <span id="sidebar-wrong-badge" class="nav-badge" hidden>0</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" id="btn-open-search" class="sidebar-action-btn" aria-label="全局搜索" title="全局搜索 (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.8-3.8" />
+          </svg>
+          <span class="sidebar-action-label">全局检索</span>
+          <kbd class="kbd-hint">⌘K</kbd>
+        </button>
+
+        <button type="button" id="btn-quick-theme" class="sidebar-action-btn" aria-label="切换护眼主题" title="快速切换护眼主题">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
+          </svg>
+          <span class="sidebar-action-label">护眼主题</span>
+        </button>
+
+        <button type="button" id="btn-open-settings" class="sidebar-action-btn" aria-label="排版与设置" title="排版与数据备份">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+          </svg>
+          <span class="sidebar-action-label">排版设置</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="app-workspace">
+      <header id="app-topbar" class="app-topbar">
+        <div class="topbar-left">
+          <button type="button" id="topbar-back" class="icon-btn topbar-back" aria-label="返回" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+          <div class="topbar-heading">
+            <h1 id="topbar-title" class="topbar-title">药理学复习总览</h1>
+            <p id="topbar-meta" class="topbar-meta">43 章大纲精讲 · 580 道精选试题</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" id="btn-topbar-search" class="icon-btn" aria-label="全局搜索" title="全局搜索 (Ctrl+K)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.8-3.8" />
+            </svg>
+          </button>
+          <button type="button" id="btn-topbar-theme" class="icon-btn" aria-label="切换护眼主题" title="切换护眼主题">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.5" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
+            </svg>
+          </button>
+          <button type="button" id="btn-topbar-settings" class="icon-btn" aria-label="排版与设置" title="排版与设置">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 7h10M18 7h2M4 17h4M12 17h8" />
+              <circle cx="16" cy="7" r="2" />
+              <circle cx="10" cy="17" r="2" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="app-stage">
+        <main id="app-main" class="app-main" role="main" tabindex="-1">
+          <div class="loading-state" aria-busy="true">
+            <div class="spinner" aria-hidden="true"></div>
+            <p class="loading-text">正在翻阅药理学典籍…</p>
+          </div>
+        </main>
+        <aside id="kp-dock-slot" class="kp-dock-slot" aria-label="知识点停靠面板"></aside>
+      </div>
+    </div>
+
+    <!-- Mobile Frosted-Glass Bottom Navigation -->
+    <nav id="app-bottom-nav" class="app-bottom-nav" aria-label="主导航">
+      <a href="#/home" class="bottom-nav-item" data-nav="home">
+        <span class="bottom-nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5" />
+            <path d="M5.5 9.5V20a1 1 0 0 0 1 1h4v-6h3v6h4a1 1 0 0 0 1-1V9.5" />
+          </svg>
+        </span>
+        <span class="bottom-nav-label">总览</span>
+      </a>
+
+      <a href="#/chapters" class="bottom-nav-item" data-nav="chapters">
+        <span class="bottom-nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17.5H6.5A2.5 2.5 0 0 0 4 23V5.5z" />
+            <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17.5h5.5A2.5 2.5 0 0 1 20 23V5.5z" />
+          </svg>
+        </span>
+        <span class="bottom-nav-label">精讲</span>
+      </a>
+
+      <a href="#/quiz" class="bottom-nav-item" data-nav="quiz">
+        <span class="bottom-nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3.5" width="16" height="17" rx="2.5" />
+            <path d="M8.5 9.5l2 2 4.5-4.5" />
+            <path d="M8.5 15.5h7" />
+          </svg>
+        </span>
+        <span class="bottom-nav-label">刷题</span>
+      </a>
+
+      <a href="#/compendiums" class="bottom-nav-item" data-nav="compendiums">
+        <span class="bottom-nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l8 4.5-8 4.5-8-4.5L12 3z" />
+            <path d="M4 12l8 4.5 8-4.5" />
+            <path d="M4 16.5L12 21l8-4.5" />
+          </svg>
+        </span>
+        <span class="bottom-nav-label">速查</span>
+      </a>
+
+      <a href="#/notebook" class="bottom-nav-item" data-nav="notebook">
+        <span class="bottom-nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.5 3.5h11a1.5 1.5 0 0 1 1.5 1.5v16l-7-4-7 4V5a1.5 1.5 0 0 1 1.5-1.5z" />
+          </svg>
+          <span id="nav-wrong-badge" class="nav-badge" hidden>0</span>
+        </span>
+        <span class="bottom-nav-label">错题</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Overlay Roots -->
+  <div id="floating-kp-root"></div>
+  <div id="search-modal-root"></div>
+  <div id="settings-drawer-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

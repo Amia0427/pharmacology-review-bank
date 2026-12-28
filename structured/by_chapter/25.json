@@ -1,0 +1,722 @@
+{
+  "chapter": {
+    "chapter_num": 25,
+    "code": "25",
+    "title": "第二十五章 甲状腺激素及抗甲状腺药",
+    "short_title": "甲状腺激素及抗甲状腺药",
+    "page": 104,
+    "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+    "line_count": 133,
+    "kp_count": 8,
+    "question_count": 16,
+    "answered_count": 16,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 10,
+      "multiple_choice": 1,
+      "fill_blank": 3,
+      "essay": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch25-kp-001",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "一、甲状腺激素"
+      ],
+      "heading": "甲状腺激素的代谢和分泌调节",
+      "content": "1. 甲状腺激素的代谢和分泌调节 甲状腺激素有 $\\mathrm{T}_{3}$ 、 $\\mathrm{T}_{4}$ 两种。甲状腺以碘为原料，经摄碘、氧化和酪氨酸碘化、碘化酪氨酸偶联而生成 $\\mathrm{T}_{3}$ 及 $\\mathrm{T}_{4}$ ，碘氧化和酪氨酸碘化、碘化酪氨酸偶联过程均需要过氧化酶催化。甲状腺激素的释放在甲状腺球蛋白水解酶的催化下进行。甲状腺激素的合成与释放受血中甲状腺激素水平的负反馈调节，甲状腺激素水平对 TSH 和 TRH 均存在负反馈调节。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-002",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "一、甲状腺激素"
+      ],
+      "heading": "体内过程",
+      "content": "2. 体内过程 口服易吸收， $T_{3}$ 的生物利用度大于 $T_{4}$ ; $T_{3}$ 的血浆蛋白结合率为 99.5%, $T_{4}$ 为 99.95%; $T_{4}$ 的半衰期明显长于 $T_{3}$ ; $T_{4}$ 要转化为 $T_{3}$ 才能发挥作用。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-003",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "一、甲状腺激素"
+      ],
+      "heading": "药理作用",
+      "content": "3. 药理作用 ①维持生长发育：主要促进脑和长骨的生长发育。②促进代谢：增加耗氧，促进产热，提高基础代谢率。③心血管与神经系统：兴奋心脏，增强血管对CA类的敏感性，兴奋中枢。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-004",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "一、甲状腺激素"
+      ],
+      "heading": "临床应用",
+      "content": "4. 临床应用 呆小病；黏液性水肿；单纯性甲状腺肿。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-005",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "二、抗甲状腺药"
+      ],
+      "heading": "硫脲类",
+      "content": "1. 硫脲类 硫氧嘧啶类包括甲硫氧嘧啶、丙硫氧嘧啶；咪唑类包括甲巯咪唑、卡比马唑。药理作用与机制：①抑制甲状腺激素的合成：抑制过氧化物酶，对已合成的甲状腺激素无作用；②免疫抑制作用：轻度抑制甲状腺免疫球蛋白的生成；③丙硫氧嘧啶抑制外周组织的 $T_{4}$ 转化为 $T_{3}$ 。临床应用：①内科甲亢常规治疗，疗程1～2年，半数可愈；②甲亢术前准备：术前用本类药后可使腺体功能接近正常，利于手术，减少出血，但需在术前2周配伍大量碘应用；③甲状腺危象的治疗：以大剂量碘同时辅以硫脲类。不良反应：①过敏反应最常见，如皮肤瘙痒、药疹等；②消化道反应；③粒细胞缺乏症：最严重，定期查血常规；④甲状腺肿和甲状腺功能减退：妊娠时不用或慎用，哺乳期妇女不用。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-006",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "二、抗甲状腺药"
+      ],
+      "heading": "碘和碘化物",
+      "content": "2. 碘和碘化物 小剂量碘可促进甲状腺激素合成与分泌，用于治疗单纯性甲状腺肿。大剂量碘直接抑制甲状腺激素释放而产生抗甲状腺作用，配伍硫脲类用作甲亢术前准备和治疗甲状腺危象。不良反应：碘过敏反应；连续用药超过\n2 周诱发甲亢和甲状腺肿大。碘化物可透过胎盘屏障，也可进入乳汁，而影响胎儿和婴儿。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        19,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-007",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "二、抗甲状腺药"
+      ],
+      "heading": "放射性碘",
+      "content": "3. 放射性碘 ${}^{131}$ I 口服或静脉注射后基本上被甲状腺摄取，放出β射线(99%)和γ射线(1%)。β射线可破坏增生的腺体组织，由于射程短(<2mm)，故对周围正常组织无明显影响。明显减少甲状腺激素的合成与释放。临床用于不宜手术或术后复发或对硫脲类无效或过敏的甲亢治疗；由于γ射线也可被甲状腺摄取，故 ${}^{131}$ I 也可用于甲状腺功能的鉴别诊断。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch25-kp-008",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "section_path": [
+        "内容提要",
+        "二、抗甲状腺药"
+      ],
+      "heading": "$\\beta$",
+      "content": "4. $\\beta$ 受体阻断药 通过阻断 $\\beta$ 受体而抑制心脏兴奋性，降低基础代谢率，也能抑制 $\\mathrm{T}_{4}$ 在外周组织中脱碘变为 $\\mathrm{T}_{3}$ 。临床主要用于对其他疗法无效的甲亢或与硫脲类配伍应用。",
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch25-sc-001",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "丙硫氧嘧啶最严重的不良反应是（）",
+      "options": {
+        "A": "粒细胞减少",
+        "B": "药热、皮疹",
+        "C": "胃肠道反应",
+        "D": "关节痛、淋巴结肿大",
+        "E": "喉头水肿、窒息"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "丙硫氧嘧啶的不良反应有过敏反应、消化道反应、粒细胞缺乏症、甲状腺肿及甲状腺功能减退，其中以粒细胞缺乏最为严重。",
+      "related_kp_ids": [
+        "ch25-kp-005"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        33,
+        36
+      ],
+      "answer_source_lines": [
+        106,
+        106
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-002",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "下列何药能抑制外周 $T_{4}$ 转化成 $T_{3}$ ( )",
+      "options": {
+        "A": "甲硫氧嘧啶",
+        "B": "丙硫氧嘧啶",
+        "C": "甲巯咪唑",
+        "D": "卡比马唑",
+        "E": "大剂量碘"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "丙硫氧嘧啶治疗甲亢的药理作用包括抑制甲状腺素的合成、免疫抑制作用、抑制抑制外周 $T_{4}$ 转化成 $T_{3}$ 。",
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        38,
+        39
+      ],
+      "answer_source_lines": [
+        108,
+        108
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-003",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "甲亢术前准备正确给药应是（）",
+      "options": {
+        "A": "先给碘化物，术前两周再给硫脲类",
+        "B": "先给硫脲类，术前2周再给碘化物",
+        "C": "只给硫脲类",
+        "D": "只给碘化物",
+        "E": "两者都不给"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "甲亢术前先服硫脲类药物使甲状腺功能恢复或接近正常，由于用硫脲类后 TSH 分泌增多，使腺体增生，组织脆而充血，须在手术前 2 周加服大剂量的碘剂使甲状腺组织退化，血管减少，腺体变小变韧，利于手术进行及减少出血。",
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-007"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        41,
+        45
+      ],
+      "answer_source_lines": [
+        110,
+        110
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-004",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "有关丙硫氧嘧啶不正确的是（）",
+      "options": {
+        "A": "甲亢内科治疗",
+        "B": "甲亢术前准备",
+        "C": "甲状腺危象",
+        "D": "阻断外周 $T_{3}$ 变成 $T_{4}$",
+        "E": "可引起粒细胞减少"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "丙硫氧嘧啶治疗甲亢的药理作用包括抑制甲状腺素的合成、免疫抑制作用、抑制抑制外周 $T_{4}$ 转化成 $T_{3}$ 。",
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-001"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        47,
+        49
+      ],
+      "answer_source_lines": [
+        111,
+        111
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-005",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "大剂量碘剂可用于（）",
+      "options": {
+        "A": "黏液性水肿",
+        "B": "地方性甲状腺肿",
+        "C": "克汀病",
+        "D": "甲状腺危象",
+        "E": "甲亢的内科治疗"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "大剂量碘用于甲亢术前准备、甲亢危象的治疗。",
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-004"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        51,
+        52
+      ],
+      "answer_source_lines": [
+        112,
+        112
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-006",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "诱发甲状腺功能亢进的药物是（）",
+      "options": {
+        "A": "$^{131}$ I",
+        "B": "甲硫氧嘧啶",
+        "C": "丙硫氧嘧啶",
+        "D": "碘化物",
+        "E": "普萘洛尔"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "碘化物的不良反应包括一般的不良反应（咽喉不适、呼吸道刺激等）、过敏反应、诱发甲状腺功能紊乱（甲亢、甲状腺功能减退和甲状腺肿）。",
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-001"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        54,
+        56
+      ],
+      "answer_source_lines": [
+        113,
+        113
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-007",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "丙硫氧嘧啶的作用叙述错误的是（）",
+      "options": {
+        "A": "抑制过氧化物酶，阻止酪氨酸碘化及偶联",
+        "B": "抑制外周 $\\mathrm{T}_{4}$ 向 $\\mathrm{T}_{3}$ 转化",
+        "C": "具有免疫抑制作用",
+        "D": "可抑制甲状腺腺体增生",
+        "E": "可用于甲状腺的内科治疗"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "服硫脲类后 TSH 分泌增多，使腺体增生，组织脆而充血。",
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-001",
+        "ch25-kp-006"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        58,
+        64
+      ],
+      "answer_source_lines": [
+        114,
+        114
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-008",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "甲硫氧嘧啶的作用机制为抑制（）",
+      "options": {
+        "A": "过氧化物酶",
+        "B": "甲状腺球蛋白水解酶",
+        "C": "磷酸二酯酶",
+        "D": "碱性磷酸酶",
+        "E": "胆碱酯酶"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "甲硫氧嘧啶的作用机制是抑制甲状腺过氧化物酶，从而抑制甲状腺素的合成。",
+      "related_kp_ids": [
+        "ch25-kp-001",
+        "ch25-kp-005",
+        "ch25-kp-006"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        66,
+        69
+      ],
+      "answer_source_lines": [
+        115,
+        115
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-009",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "大剂量碘能干扰的酶是（）",
+      "options": {
+        "A": "过氧化酶",
+        "B": "甲状腺球蛋白水解酶",
+        "C": "磷酸二酯酶",
+        "D": "碱性磷酸酶",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "大剂量的碘抑制甲状腺球蛋白水解酶使 $T_{3}$ 、 $T_{4}$ 不能和甲状腺球蛋白解离。",
+      "related_kp_ids": [
+        "ch25-kp-001",
+        "ch25-kp-005",
+        "ch25-kp-006"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        71,
+        74
+      ],
+      "answer_source_lines": [
+        116,
+        116
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-sc-010",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "卡比马唑的作用原理为抑制（）",
+      "options": {
+        "A": "过氧化酶",
+        "B": "甲状腺球蛋白水解酶",
+        "C": "磷酸二酯酶",
+        "D": "碱性磷酸酶",
+        "E": "还原酶"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "卡比马唑的作用机制是抑制甲状腺过氧化物酶，从而抑制甲状腺素的合成。",
+      "related_kp_ids": [
+        "ch25-kp-001",
+        "ch25-kp-005"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        76,
+        79
+      ],
+      "answer_source_lines": [
+        117,
+        117
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-mc-001",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "下列那些药物应用应注意粒细胞减少或缺乏( )",
+      "options": {
+        "A": "甲巯咪唑",
+        "B": "氯磺丙脲",
+        "C": "卡马西平",
+        "D": "保泰松",
+        "E": "西咪替丁"
+      },
+      "shared_options": null,
+      "answer": "ABCDE",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch25-kp-005"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        83,
+        85
+      ],
+      "answer_source_lines": [
+        121,
+        121
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch25-fb-001",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "甲巯咪唑作用机制是抑制 ____ 酶, 大剂量碘抗甲状腺危象机制是抑制 ____ 酶。",
+      "options": null,
+      "shared_options": null,
+      "answer": "过氧化物 甲状腺球蛋白水解",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-001"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        89,
+        89
+      ],
+      "answer_source_lines": [
+        125,
+        125
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-fb-002",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "丙硫氧嘧啶的作用机制是____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抑制过氧化物酶 抑制外周 $\\mathrm{T}_{4}$ 转化成 $\\mathrm{T}_{3}$ 免疫抑制",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch25-kp-005"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        91,
+        91
+      ],
+      "answer_source_lines": [
+        126,
+        126
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-fb-003",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "甲状腺危象选用 ____ 和 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "丙硫氧嘧啶 大剂量碘",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch25-kp-001",
+        "ch25-kp-005",
+        "ch25-kp-006"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        92,
+        92
+      ],
+      "answer_source_lines": [
+        127,
+        127
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-es-001",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述丙硫氧嘧啶和大剂量碘合用治疗甲亢危象的药理依据。",
+      "options": null,
+      "shared_options": null,
+      "answer": "丙硫氧嘧啶可以通过抑制过氧化物酶、抑制外周 $T_{4}$ 转化成 $T_{3}$ 、免疫抑制的作用治疗甲亢，其起作用的时间慢但是持久。大剂量的碘抑制甲状腺球蛋白水解酶使 $T_{3}$ 、 $T_{4}$ 不能和甲状腺球蛋白解离从而在短时间内起到减少甲状腺素的释放的作用，但是其减少甲状腺素的释放的作用在用药 2 周后逐渐减弱。丙硫氧嘧啶和大剂量碘合用治疗甲亢危象可以很快控制甲状腺素的释放同时也可以持久维持治疗作用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-003"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        96,
+        96
+      ],
+      "answer_source_lines": [
+        131,
+        131
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch25-es-002",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述丙硫氧嘧啶和大剂量碘合用于甲亢手术准备用药的药理依据。",
+      "options": null,
+      "shared_options": null,
+      "answer": "丙硫氧嘧啶通过抑制过氧化物酶、抑制外周 $T_{4}$ 转化成 $T_{3}$ 、免疫抑制的作用使患者甲状腺功能恢复或接近正常，但是服丙硫氧嘧啶后 TSH 分泌增多，使腺体增生，组织脆而充血从而不利于手术进行，在手术前两周加服大剂量的碘剂可使甲状腺组织退化，血管减少，腺体变小变韧，利于手术进行及减少出血。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch25-kp-005",
+        "ch25-kp-006",
+        "ch25-kp-003"
+      ],
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        98,
+        98
+      ],
+      "answer_source_lines": [
+        133,
+        133
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 25,
+      "chapter_title": "第二十五章 甲状腺激素及抗甲状腺药",
+      "question_id": "ch25-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/25_第二十五章_甲状腺激素及抗甲状腺药.md",
+      "source_lines": [
+        83,
+        85
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "下列那些药物应用应注意粒细胞减少或缺乏( )"
+    }
+  ]
+}

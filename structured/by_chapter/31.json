@@ -1,0 +1,1475 @@
+{
+  "chapter": {
+    "chapter_num": 31,
+    "code": "31",
+    "title": "第三十一章 作用于血液及造血器官的药物",
+    "short_title": "作用于血液及造血器官的药物",
+    "page": 121,
+    "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+    "line_count": 262,
+    "kp_count": 23,
+    "question_count": 30,
+    "answered_count": 30,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 24,
+      "multiple_choice": 2,
+      "fill_blank": 2,
+      "essay": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch31-kp-001",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "一、抗凝血药"
+      ],
+      "heading": "肝素",
+      "content": "1. 肝素 结构特点为带大量负电荷，呈强酸性。作用及机制：①抗凝作用：强化和激活抗凝血酶Ⅲ（ATⅢ）活性，促进凝血因子Ⅱa、Ⅸa、Xa、XIa、XIIa的灭活。②抗血小板作用：减少黏附性和聚集性。③其他：降脂、抗炎等，需大剂量。特点：①口服无效，须静脉、皮下给药；②体内、体外均有效；③作用迅速强大；④分子链长短影响抗凝活性，分子链越长，对Ⅱa灭活作用越强，抗凝活性越强。临床应用于血栓栓塞性疾病；DIC早期；体外抗凝。不良反应：①自发性出血：停药，可用鱼精蛋白解救。②一过性血小板减少。③其他：如骨质疏松、过敏、早产等。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-002",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "一、抗凝血药"
+      ],
+      "heading": "低分子量肝素",
+      "content": "2. 低分子量肝素 特点为抗 Xa > II a，出血发生率 < 肝素；与血浆蛋白亲和力低； $t_{1/2}$ 长，给药次数少；较少与 PF 结合；促进 t-PA 释放，抗栓作用强；较少引起骨质疏松。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-003",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "一、抗凝血药"
+      ],
+      "heading": "水蛭素",
+      "content": "3. 水蛭素 为强效、特异的凝血酶抑制剂。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-004",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "一、抗凝血药"
+      ],
+      "heading": "香豆素类（口服抗凝药）",
+      "content": "4. 香豆素类（口服抗凝药） 常见华法林、双香豆、醋硝香豆素（新抗凝）等。作用机制：拮抗维生素K，从而影响维生素K依赖凝血因子Ⅱa、Ⅶa、Ⅸa、Xa的合成。作用特点：①口服有效；②体内有效、体外无效；③起效慢，作用时间长；④血浆蛋白结合率高。临床应用于血管栓塞性疾病和术后血栓形成，其显效慢，多与肝素并用（序贯疗法）。不良反应及防治：①自发性出血：严密观察并测定凝血酶原时间。轻度出血可减量或停药；中度或重度出血给予维生素K；严重的自发性出血应立即输注新鲜血、血浆、凝血酶原复合物。②胎儿畸形及致死性的胎儿出血。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-005",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "二、抗血小板药"
+      ],
+      "heading": "阿司匹林",
+      "content": "1. 阿司匹林 环氧酶抑制剂, 小剂量时抑制血小板中的环氧酶, 使 $TXA_{2}$ 合成减少, 但不抑制血管内皮中的环氧酶, 故不影响 $PGI_{2}$ 的合成, 因此产生抗血小板、扩血管的作用。但大剂量时亦可抑制 $PGI_{2}$ 的合成, 故增大剂量, 抗血小板作用减弱, 不良反应增加。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-006",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "二、抗血小板药"
+      ],
+      "heading": "噻氯匹定",
+      "content": "2. 噻氯匹定 生理性诱导剂如 ADP、花生四烯酸、胶原等可使血小板膜糖蛋白 GPⅡb/Ⅲa 受体与纤维蛋白原的结合，进一步活化血小板，引起内源性 ADP 的大量释放，加速血小板聚集和血栓形成。噻氯匹定拮抗 ADP 受体 P2Y12，可抑制血小板膜糖蛋白 GPⅡb/Ⅲa 受体的变构与纤维蛋白原识别位点的暴露，从而抑制血小板与纤维蛋白原的结合而产生抗血小板聚集作用。临床可用于不能耐受阿司匹林的患者。约 1% 患者在用药前 3 个月内可出现骨髓抑制，主要表现为粒细胞减少，故用药前 3 个月内注意查血常规。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-007",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "二、抗血小板药"
+      ],
+      "heading": "双嘧达莫",
+      "content": "3. 双嘧达莫 抑制磷酸二酯酶,也可抑制腺苷摄取,进而激活腺苷酸环化酶,使 cAMP 浓度升高,发挥抗血小板作用。与华法林合用防止心脏瓣膜置换术后血栓形成。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-008",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "二、抗血小板药"
+      ],
+      "heading": "血小板膜糖蛋白",
+      "content": "4. 血小板膜糖蛋白 GPⅡb/Ⅲa 受体拮抗药阿昔单抗竞争性阻断血小板膜糖蛋白 GPⅡb/Ⅲa 受体。主要用于急性心梗和不稳定型心绞痛的治疗。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-009",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "三、纤维蛋白溶解药"
+      ],
+      "heading": "纤维蛋白溶解药",
+      "content": "纤维蛋白溶解药能使纤溶酶原断裂成纤溶酶而促进纤溶，溶解血栓，也称溶栓药，用于治疗急性血栓栓塞性疾病，如急性心肌梗死、脑梗死的溶栓治疗。但对陈旧血栓无效。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-010",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "三、纤维蛋白溶解药"
+      ],
+      "heading": "链激酶",
+      "content": "1. 链激酶 作用机制为与纤溶酶原结合形成 SK-纤溶酶原复合物，促使纤溶酶原转变成纤溶酶，溶解血栓。不良反应：①过敏反应；②自发性出血，防治措施为出血性疾病，2 周内做过手术，外伤史、消化道溃疡及严重高血压及脑出血者禁用；静脉注射氨甲苯酸。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-011",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "三、纤维蛋白溶解药"
+      ],
+      "heading": "尿激酶",
+      "content": "2. 尿激酶 直接激活纤溶酶原转变成纤溶酶。无抗原性，过敏反应发生率＜链激酶，出血发生率与链激酶相当。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-012",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "三、纤维蛋白溶解药"
+      ],
+      "heading": "组织型纤溶酶原激活物",
+      "content": "3. 组织型纤溶酶原激活物 对血栓部位有选择性，出血发生率相对较少。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        33,
+        33
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-013",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "三、纤维蛋白溶解药"
+      ],
+      "heading": "阿尼普酶（茴酰化纤溶酶原链激酶激活剂复合物）",
+      "content": "4. 阿尼普酶（茴酰化纤溶酶原链激酶激活剂复合物） 茴酰化保护活性部位，脱茴酰生效，故该药起效慢，作用时间长，可一次静脉注射给药。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        35,
+        35
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-014",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "四、促凝血药"
+      ],
+      "heading": "维生素",
+      "content": "1. 维生素 K 作为羧化酶的辅酶参与凝血因子Ⅱa、Ⅶa、Ⅸa、Xa的合成。临床用于维生素 K 缺乏所致出血，其中维生素 $K_{3}$ 对新生儿、早产儿及 G-6-PD 缺乏者不宜应用，否则可致溶血。不良反应：①胃肠道反应：恶心、呕吐等，维生素 $K_{3}$ 、维生素 $K_{4}$ 多见。②溶血性贫血：可致新生儿、早产儿溶血性贫血，高胆红素血症及黄疸，维生素 $K_{3}$ 、维生素 $K_{4}$ 多见。③其他：面部潮红、呼吸困难、胸痛等。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        39,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-015",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "四、促凝血药"
+      ],
+      "heading": "抗纤维蛋白溶解剂",
+      "content": "2. 抗纤维蛋白溶解剂 药物包括氨甲苯酸、氨甲环酸。作用机制为对抗纤溶酶原激活因子；高浓度抑制纤溶酶活性。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        41,
+        41
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-016",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "五、抗贫血药"
+      ],
+      "heading": "铁剂",
+      "content": "1. 铁剂 常用药物为硫酸亚铁、枸橼酸铁铵、右旋糖酐铁。影响铁吸收的因素：①促进因素：胃酸、维生素C、果糖、半胱氨酸等；②阻碍因素：高磷、高钙、鞣酸（可使铁沉淀）、四环素（与铁络合）。临床应用：用于缺铁性贫血，原则为补铁和对因治疗。①失铁过多：如月经过多，溃疡、痔疮、子宫肌瘤等。②需铁量增加：妊娠妇女、生长发育阶段儿童及青少年。③吸收障碍：如营养不良、萎缩性胃炎、慢性腹泻等。不良反应：①胃肠道反应：恶心、呕吐、上腹部不适、腹泻等（ $\\mathrm{Fe}^{3+}$ 多见）。便秘、黑便（ $\\mathrm{Fe}^{2+}$ 多见）。②急性中毒：坏死性肠炎、血性腹泻甚至休克等，急救用磷酸盐或碳酸盐洗胃，并以去铁胺结合残存的铁。③其他：局部刺激症状、过敏症状。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-017",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "五、抗贫血药"
+      ],
+      "heading": "叶酸",
+      "content": "2. 叶酸 叶酸首先被还原和甲基化成 5-甲基四氢叶酸，然后进入细胞内作为甲基供给体使维生素 $\\mathrm{B}_{12}$ 转成甲基 $\\mathrm{B}_{12}$ ，自身变为四氢叶酸，作为一碳单位的载体，参与多种生化代谢。当叶酸及维生素 $\\mathrm{B}_{12}$ 缺乏时，则出现代谢障碍，其中，最明显的是 dTMP 合成受阻，导致 DNA 合成障碍，细胞有丝分裂减少，出现巨幼细胞贫血。维生素 $\\mathrm{B}_{12}$ 缺乏会影响正常神经髓鞘脂质合成，出现神经症状。维生素 $\\mathrm{B}_{12}$ 的吸收需内因子的参与，故萎缩性胃炎所致内因子缺乏可影响其吸收，引起恶性贫血，须注射维生素 $\\mathrm{B}_{12}$ 。临床应用：①巨幼细胞贫血：叶酸需要量增加所致（治疗叶酸为主，维生素 $\\mathrm{B}_{12}$ 为辅）；四氢叶酸合成障碍所致（治疗须用亚叶酸钙）。②恶性贫血：改善血常规，不能改善神经症状（治疗以维生素 $\\mathrm{B}_{12}$ 为主，叶酸为辅）。③预防神经管畸形：怀孕前后服叶酸预防。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-018",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "五、抗贫血药"
+      ],
+      "heading": "维生素",
+      "content": "3. 维生素 $B_{12}$ 药理作用 ①使5-甲基四氢叶酸转变为四氢叶酸，参与叶酸循环再利用，促进细胞发育成熟。②维持有鞘神经纤维功能：作为甲基丙二酰辅酶 A 变位酶的辅因子,促使甲基丙二酰辅酶 A 转变为琥珀酰辅酶 A。临床应用:①恶性贫血和巨幼细胞贫血;②作为神经系统疾病的辅助治疗。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-019",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "六、造血生长因子"
+      ],
+      "heading": "红细胞生成素",
+      "content": "1. 红细胞生成素 是由肾脏近曲小管管周细胞产生的糖蛋白，肝脏也能少量合成，可与红系干细胞表面的受体相结合，引起细胞内磷酸化及浓度增加，使其增生和成熟，并促使网织细胞从骨髓中释出。临床用于慢性肾病引起的贫血、严重再生障碍性贫血或骨髓发育不良患者。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        53,
+        53
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-020",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "六、造血生长因子"
+      ],
+      "heading": "粒细胞集落刺激因子（G-CSF）非格司亭为血管内",
+      "content": "2. 粒细胞集落刺激因子（G-CSF）非格司亭为血管内皮细胞、单核细胞和成纤维细胞合成的糖蛋白。主要刺激粒细胞集落形成单位，能促进中性粒细胞成熟；刺激成熟的粒细胞从骨髓释出；增强中性粒细胞趋化及吞噬功能。对巨噬细胞、巨核细胞影响很小。用于自体骨髓移植及肿瘤化疗后严重中性粒细胞缺乏症，对先天性中性粒细胞缺乏症也有效。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        55,
+        55
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-021",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "六、造血生长因子"
+      ],
+      "heading": "粒细胞/巨噬细胞集落刺激因子（GM-CSF）",
+      "content": "3. 粒细胞/巨噬细胞集落刺激因子（GM-CSF） 沙格司亭作用于多向干细胞和多向祖细胞等细胞分化较原始部位。用于骨髓移植、肿瘤化疗、某些骨髓造血不良、再生障碍性贫血或艾滋病有关粒细胞缺乏症。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-022",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "六、造血生长因子"
+      ],
+      "heading": "促血小板生成药物",
+      "content": "4. 促血小板生成药物 TPO、IL-11、艾曲泊帕等。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        59,
+        59
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch31-kp-023",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "section_path": [
+        "内容提要",
+        "七、血容量扩充剂——右旋糖酐"
+      ],
+      "heading": "血容量扩充剂——右旋糖酐",
+      "content": "右旋糖酐包括中、低、小分子量右旋糖酐，可扩充血容，维持血压；抑制血小板和红细胞聚集，降低血液黏滞性，改善微循环。临床应用于低血容量性休克、血栓形成性疾病。",
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        63,
+        63
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch31-sc-001",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "有关抗贫血药铁剂不正确的描述是（）",
+      "options": {
+        "A": "$Fe^{2+}$ 易于吸收",
+        "B": "铁剂和维生素 C 一同服用易于吸收",
+        "C": "鞣酸不利于铁剂的吸收",
+        "D": "铁剂和牛奶同服有利于铁的吸收",
+        "E": "四环素可影响铁剂的吸收"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "牛奶中含有大量的钙与铁结合使铁沉淀，妨碍其吸收。",
+      "related_kp_ids": [
+        "ch31-kp-016",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        71,
+        76
+      ],
+      "answer_source_lines": [
+        205,
+        205
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-002",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "可用于使用甲氨蝶呤过量引起的巨幼细胞贫血治疗的是（）",
+      "options": {
+        "A": "补充绿色植物",
+        "B": "维生素 $\\mathrm{B}_{12}$",
+        "C": "铁剂",
+        "D": "叶酸",
+        "E": "亚叶酸钙"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "甲氨蝶呤抑制二氢叶酸还原酶，使四氢叶酸合成受阻，故需用亚叶酸钙治疗。",
+      "related_kp_ids": [
+        "ch31-kp-017",
+        "ch31-kp-018",
+        "ch31-kp-016"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        78,
+        80
+      ],
+      "answer_source_lines": [
+        206,
+        206
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-003",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "关于华法林的特点正确的是（）",
+      "options": {
+        "A": "口服无效",
+        "B": "起效快",
+        "C": "作用持续时间长",
+        "D": "体内外均抗凝",
+        "E": "溶解已经形成的血栓"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "华法林口服 1～3 天达到高峰，作用维持时间为 3～4 天。停药后作用仍可维持数天。",
+      "related_kp_ids": [
+        "ch31-kp-004",
+        "ch31-kp-001",
+        "ch31-kp-009"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        82,
+        85
+      ],
+      "answer_source_lines": [
+        207,
+        207
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-004",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "下列组合中最有利于铁剂吸收的是（）",
+      "options": {
+        "A": "维生素 $B_{1}$ + 枸橼酸铁铵",
+        "B": "维生素 C+ 硫酸亚铁",
+        "C": "碳酸钙+硫酸亚铁",
+        "D": "氢氧化铝+富马酸亚铁",
+        "E": "四环素+硫酸亚铁"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "维生素 C 有助于三价铁还原为容易吸收的二价铁。",
+      "related_kp_ids": [
+        "ch31-kp-016",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        87,
+        92
+      ],
+      "answer_source_lines": [
+        208,
+        208
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-005",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "妨碍铁剂吸收的物质是（）",
+      "options": {
+        "A": "果糖",
+        "B": "鞣酸",
+        "C": "稀盐酸",
+        "D": "半胱氨酸",
+        "E": "维生素 C"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "鞣酸与铁结合使铁沉淀，妨碍其吸收。",
+      "related_kp_ids": [
+        "ch31-kp-016",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        94,
+        96
+      ],
+      "answer_source_lines": [
+        209,
+        209
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-006",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "肝素体内抗凝最常用的给药途径为（）",
+      "options": {
+        "A": "口服",
+        "B": "肌内注射",
+        "C": "皮下注射",
+        "D": "静脉注射",
+        "E": "舌下含服"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "肝素为带大量阴电荷的大分子化合物，不易通过生物膜，故口服和舌下含服无效；由于肌内注射和皮下注射会引起血管破裂而出血，故肝素的给药方式只能为静脉注射。",
+      "related_kp_ids": [
+        "ch31-kp-001",
+        "ch31-kp-004",
+        "ch31-kp-002"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        98,
+        99
+      ],
+      "answer_source_lines": [
+        210,
+        210
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-007",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "治疗巨幼细胞贫血首选（）",
+      "options": {
+        "A": "硫酸亚铁",
+        "B": "叶酸",
+        "C": "维生素 $B_{12}$",
+        "D": "叶酸 + 维生素 $B_{12}$",
+        "E": "亚叶酸钙"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "治疗巨幼细胞贫血以叶酸为主，辅以维生素 B $_{12}$ 效果良好。",
+      "related_kp_ids": [
+        "ch31-kp-017",
+        "ch31-kp-018",
+        "ch31-kp-014"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        101,
+        102
+      ],
+      "answer_source_lines": [
+        211,
+        211
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-008",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "临床用于改善恶性贫血患者神经症状的方法是（）",
+      "options": {
+        "A": "口服维生素 B $_{12}$",
+        "B": "口服葡萄糖酸亚铁",
+        "C": "注射维生素 B $_{12}$",
+        "D": "口服叶酸",
+        "E": "注射右旋糖酐铁"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "维生素 B $_{12}$ 吸收需要内因子参与。恶性贫血是由于胃黏膜萎缩致内因子缺乏，口服维生素 $B_{12}$ 不能吸收；口服叶酸只能纠正血常规改变，其神经症状必须经注射给予维生素 $B_{12}$ 才能改善。",
+      "related_kp_ids": [
+        "ch31-kp-017",
+        "ch31-kp-018",
+        "ch31-kp-014"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        104,
+        107
+      ],
+      "answer_source_lines": [
+        212,
+        212
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-009",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "甲苯磺丁脲与双香豆素合用可增加出血倾向的原因是（）",
+      "options": {
+        "A": "降低双香豆素的代谢",
+        "B": "降低双香豆素的排泄",
+        "C": "竞争与血浆蛋白结合",
+        "D": "增加双香豆素的吸收",
+        "E": "抑制肝药酶"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "香豆素与血浆蛋白结合率高的药物合用会使血中游离香豆素增多，抗凝作用增强。",
+      "related_kp_ids": [
+        "ch31-kp-004",
+        "ch31-kp-002",
+        "ch31-kp-008"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        109,
+        114
+      ],
+      "answer_source_lines": [
+        214,
+        214
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-010",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "胰腺手术后出血时可选用（）",
+      "options": {
+        "A": "维生素 K",
+        "B": "鱼精蛋白",
+        "C": "氨甲苯酸",
+        "D": "硫酸亚铁",
+        "E": "右旋糖酐铁"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "氨甲苯酸为纤维蛋白溶解抑制药，主要用于纤溶酶过度活化、纤溶亢进所致的出血，如肝、肺、胰、前列腺等术后所致的出血及产后出血。",
+      "related_kp_ids": [
+        "ch31-kp-014",
+        "ch31-kp-018",
+        "ch31-kp-016"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        116,
+        118
+      ],
+      "answer_source_lines": [
+        216,
+        216
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-011",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "肝素的抗凝机制是（）",
+      "options": {
+        "A": "络合血液中的钙离子",
+        "B": "抑制凝血因子的形成",
+        "C": "抑制纤溶酶的活性",
+        "D": "增强抗凝血酶Ⅲ的作用",
+        "E": "以上都不是"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "肝素的抗凝机制是增强抗凝血酶Ⅲ对Ⅱa、IXa、Xa、XIa、XIIa灭活。",
+      "related_kp_ids": [
+        "ch31-kp-001",
+        "ch31-kp-004",
+        "ch31-kp-013"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        120,
+        124
+      ],
+      "answer_source_lines": [
+        218,
+        218
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-012",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "可用维生素 $K_{1}$ 对抗的药物过量中毒是 ( )",
+      "options": {
+        "A": "肝素",
+        "B": "枸橼酸钠",
+        "C": "华法林",
+        "D": "氨甲苯酸",
+        "E": "链激酶"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "香豆素过量所引起的自发性出血可用静脉滴注维生素 $K_{1}$ 或输新鲜血浆或血液抢救。",
+      "related_kp_ids": [
+        "ch31-kp-010",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        126,
+        127
+      ],
+      "answer_source_lines": [
+        220,
+        220
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-013",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "对低分子量肝素的叙述，错误的是（）",
+      "options": {
+        "A": "抗Xa因子活性强",
+        "B": "对Ⅱa因子影响较小",
+        "C": "出血副作用小",
+        "D": "抗血栓作用较肝素弱",
+        "E": "用于外科手术后深静脉血栓"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "低分子量的肝素具有选择性抗Xa的作用，其作用为普通肝素的1.5～4.0倍，选择性地抗Xa的作用可使抗血栓作用和致出血作用分离，保持了肝素抗血栓作用而降低了出血危险。",
+      "related_kp_ids": [
+        "ch31-kp-002",
+        "ch31-kp-001",
+        "ch31-kp-004"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        129,
+        131
+      ],
+      "answer_source_lines": [
+        222,
+        222
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-014",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "尿激酶过量引起自发性出血的解救药物是（）",
+      "options": {
+        "A": "静脉注射氨甲苯酸",
+        "B": "肌内注射维生素 $K_{1}$",
+        "C": "静脉注射硫酸鱼精蛋白",
+        "D": "肌内注射右旋糖酐铁",
+        "E": "肌内注射维生素 $B_{12}$"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "尿激酶过量引起自发性出血可静脉注射纤维蛋白溶解抑制药如氨甲苯酸、氨甲环酸等抢救。",
+      "related_kp_ids": [
+        "ch31-kp-010",
+        "ch31-kp-011",
+        "ch31-kp-014"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        133,
+        136
+      ],
+      "answer_source_lines": [
+        224,
+        224
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-015",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "对链激酶过量引起的出血，应选择的拮抗药物是（）",
+      "options": {
+        "A": "维生素 K",
+        "B": "肝素",
+        "C": "鱼精蛋白",
+        "D": "华法林",
+        "E": "氨甲苯酸"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "链激酶是纤维蛋白溶解药过量引起的出血，可用纤维蛋白溶解抑制药氨甲苯酸和氨甲环酸对抗。",
+      "related_kp_ids": [
+        "ch31-kp-010",
+        "ch31-kp-001",
+        "ch31-kp-014"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        138,
+        140
+      ],
+      "answer_source_lines": [
+        226,
+        226
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-016",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "华法林过量所致自发性出血的解救药物是（）",
+      "options": {
+        "A": "氨甲苯酸",
+        "B": "维生素 $K_{1}$",
+        "C": "硫酸鱼精蛋白",
+        "D": "右旋糖酐铁",
+        "E": "维生素 $B_{12}$"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "香豆素过量所引起的自发性出血可用静脉滴注维生素 $K_{1}$ 或输新鲜血浆或血液抢救。",
+      "related_kp_ids": [
+        "ch31-kp-014",
+        "ch31-kp-018",
+        "ch31-kp-004"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        142,
+        144
+      ],
+      "answer_source_lines": [
+        228,
+        228
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-017",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "肝素过量时应选用的拮抗药物是（）",
+      "options": {
+        "A": "维生素 K",
+        "B": "华法林",
+        "C": "鱼精蛋白",
+        "D": "氨甲苯酸",
+        "E": "枸橼酸钠"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "鱼精蛋白是强碱性蛋白质，带有正电荷，与肝素结合成稳定的复合物而使肝素失活，故可用于肝素过量时的解救。",
+      "related_kp_ids": [
+        "ch31-kp-001",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        146,
+        148
+      ],
+      "answer_source_lines": [
+        230,
+        230
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-018",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 18,
+      "stem": "香豆素类药物的抗凝作用机制是（）",
+      "options": {
+        "A": "妨碍肝脏合成Ⅱ、Ⅶ、Ⅸ、X凝血因子",
+        "B": "耗竭体内的凝血因子",
+        "C": "激活血浆中的 ATⅢ",
+        "D": "激活纤溶酶原",
+        "E": "抑制凝血酶原转变成凝血酶"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "香豆素类药物的抗凝作用机制是抑制维生素K在肝脏由环氧化物转换为氢醌型，从而妨碍肝脏合成Ⅱ、Ⅶ、Ⅸ、X凝血因子。",
+      "related_kp_ids": [
+        "ch31-kp-004",
+        "ch31-kp-012",
+        "ch31-kp-013"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        150,
+        154
+      ],
+      "answer_source_lines": [
+        232,
+        232
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-019",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 19,
+      "stem": "与铁剂同服可降低铁的吸收的是（）",
+      "options": {
+        "A": "维生素 C",
+        "B": "蜂糖",
+        "C": "半胱氨酸",
+        "D": "四环素",
+        "E": "青霉素"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "四环素与铁形成络合物妨碍铁的吸收。",
+      "related_kp_ids": [
+        "ch31-kp-016",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        156,
+        158
+      ],
+      "answer_source_lines": [
+        234,
+        234
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-020",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 20,
+      "stem": "口服铁剂最常见的不良反应是（）",
+      "options": {
+        "A": "过敏反应",
+        "B": "便秘",
+        "C": "皮疹",
+        "D": "头痛",
+        "E": "心律失常"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "口服铁剂不良反应主要表现为恶心呕吐、腹泻，长期使用会导致便秘。",
+      "related_kp_ids": [
+        "ch31-kp-016",
+        "ch31-kp-004",
+        "ch31-kp-001"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        160,
+        162
+      ],
+      "answer_source_lines": [
+        236,
+        236
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-021",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 21,
+      "stem": "与华法林同用可降低其抗凝作用的药物是（）",
+      "options": {
+        "A": "阿司匹林",
+        "B": "苯妥英钠",
+        "C": "四环素",
+        "D": "安妥明（祛脂乙酯）",
+        "E": "维生素 C"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "苯妥英钠会诱导肝药酶活性增强，加速华法林代谢，降低其抗凝作用。",
+      "related_kp_ids": [
+        "ch31-kp-005",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        164,
+        165
+      ],
+      "answer_source_lines": [
+        238,
+        238
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-022",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 22,
+      "stem": "给葡萄糖-6-磷酸脱氢酶缺乏症患者使用维生素 $\\mathrm{K}_{3}$ 可诱发（ ）",
+      "options": {
+        "A": "急性溶血性贫血",
+        "B": "肾功能损害",
+        "C": "消化道出血",
+        "D": "胆结石",
+        "E": "脑血栓"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "葡萄糖-6-磷酸脱氢酶缺乏症患者因红细胞缺乏保护，而易被维生素 $K_{3}$ 破坏引起急性溶血性贫血。",
+      "related_kp_ids": [
+        "ch31-kp-014",
+        "ch31-kp-018",
+        "ch31-kp-016"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        167,
+        167
+      ],
+      "answer_source_lines": [
+        240,
+        240
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-023",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 23,
+      "stem": "治疗恶性贫血首选（）",
+      "options": {
+        "A": "硫酸亚铁",
+        "B": "叶酸",
+        "C": "维生素 $B_{12}$",
+        "D": "维生素 $B_{12}$ +叶酸",
+        "E": "亚叶酸钙"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "恶性贫血是维生素 $B_{12}$ 缺乏所致，叶酸仅能纠正异常血常规，而不能改善神经损害症状，故治疗时应以维生素 $B_{12}$ 为主，叶酸为辅。",
+      "related_kp_ids": [
+        "ch31-kp-017",
+        "ch31-kp-018",
+        "ch31-kp-014"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        169,
+        170
+      ],
+      "answer_source_lines": [
+        242,
+        242
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-sc-024",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 24,
+      "stem": "主要用于中性粒细胞缺少症的药物是（）",
+      "options": {
+        "A": "铁剂",
+        "B": "叶酸",
+        "C": "重组红细胞生成素",
+        "D": "非格司亭",
+        "E": "Vit B $_{6}$"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "非格司亭是粒细胞集落刺激因子（G-CSF），能刺激粒细胞集落形成单位，促进中性粒细胞成熟，刺激成熟的粒细胞从骨髓释出，增强粒细胞趋化及吞噬功能，用于中性粒细胞缺乏症。",
+      "related_kp_ids": [
+        "ch31-kp-019",
+        "ch31-kp-020",
+        "ch31-kp-017"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        172,
+        173
+      ],
+      "answer_source_lines": [
+        244,
+        244
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-mc-001",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "华法林的抗凝特点有（）",
+      "options": {
+        "A": "口服有效",
+        "B": "体内外均有抗凝作用",
+        "C": "妨碍凝血因子Ⅱ、Ⅶ、Ⅸ、X合成",
+        "D": "抗凝作用慢而持久",
+        "E": "过量用维生素 K 抢救"
+      },
+      "shared_options": null,
+      "answer": "ACDE",
+      "explanation": "华法林只能口服给药，只有体内抗凝，体外抗凝无效，其抗凝机制是抑制维生素K在肝脏由环氧化物转换为氢醌型，从而妨碍肝脏合成Ⅱ、Ⅶ、Ⅸ、X凝血因子，华法林口服其抗凝作用1～3天达到高峰，作用维持时间为3～4天。停药后作用仍可维持数天，香豆素过量所引起的自发性出血可用静脉滴注维生素 $K_{1}$ 或输新鲜血浆或血液抢救。",
+      "related_kp_ids": [
+        "ch31-kp-004",
+        "ch31-kp-014",
+        "ch31-kp-018"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        177,
+        180
+      ],
+      "answer_source_lines": [
+        248,
+        248
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-mc-002",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 2,
+      "stem": "肝素的抗凝血特点有（）",
+      "options": {
+        "A": "口服无效",
+        "B": "体内外均有抗凝作用",
+        "C": "激活或增强抗凝血酶Ⅲ的作用",
+        "D": "主要涉及Ⅱa、Ⅸa、Xa、XIa、XIIa灭活",
+        "E": "过量用鱼精蛋白抢救"
+      },
+      "shared_options": null,
+      "answer": "ABCDE",
+      "explanation": "肝素为带大量阴电荷的大分子化合物，不易通过生物膜，故口服无效，肝素体内外均可发挥抗凝作用，肝素的抗凝机制是增强抗凝血酶Ⅲ对Ⅱa、Ⅸa、Xa、Xla、XIIa灭活，过量引起的自发性出血用鱼精蛋白抢救。",
+      "related_kp_ids": [
+        "ch31-kp-001",
+        "ch31-kp-004",
+        "ch31-kp-002"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        182,
+        186
+      ],
+      "answer_source_lines": [
+        250,
+        250
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-fb-001",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "硫酸鱼精蛋白可用于____过量抢救,而维生素K可用于____过量所引起的自发性出血。",
+      "options": null,
+      "shared_options": null,
+      "answer": "肝素过量引起的自发性出血 香豆素",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch31-kp-014",
+        "ch31-kp-018",
+        "ch31-kp-001"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        190,
+        190
+      ],
+      "answer_source_lines": [
+        254,
+        254
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-fb-002",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "肝素的抗凝血作用是加速____对凝血因子Ⅱa、Ⅸa、Xa、Xla、XIIa的灭活，进而抑制凝血过程，其过量所致自发性出血可用____对抗。华法林过量出血用____对抗，链激酶过量可用____对抗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抗凝血酶Ⅲ 硫酸鱼精蛋白 静脉滴注维生素 $K_{1}$ 氨甲苯酸",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch31-kp-001",
+        "ch31-kp-010",
+        "ch31-kp-004"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        191,
+        191
+      ],
+      "answer_source_lines": [
+        256,
+        256
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-es-001",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "试述肝素和双香豆素的异同。",
+      "options": null,
+      "shared_options": null,
+      "answer": "肝素抗凝作用迅速、强大，作用时间短，静脉注射后立即起效；肝素在体内、体外均可抗凝；肝素只能静脉给药；肝素的作用机制是加速抗凝血酶Ⅲ对凝血因子Ⅱa、Ⅸa、Xa、Xla、Xlla的灭活，进而抑制凝血过程；肝素过量所致自发性出血可用硫酸鱼精蛋白对抗。香豆素抗凝作用缓慢但持久；香豆素只能体内抗凝，体外无效；香豆素给药方式为口服给药；香豆素抗凝机制为抑制维生素K在肝脏由环氧化物转换为氢醌型，从而妨碍肝脏合成Ⅱ、Ⅶ、Ⅸ、X凝血因子；香豆素过量所引起的自发性出血可用静脉滴注维生素K $_{1}$ 或输新鲜血浆或血液抢救。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch31-kp-001",
+        "ch31-kp-004",
+        "ch31-kp-002"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        195,
+        195
+      ],
+      "answer_source_lines": [
+        260,
+        260
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch31-es-002",
+      "chapter_num": 31,
+      "chapter_title": "第三十一章 作用于血液及造血器官的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "举例说明两种与血浆蛋白结合率高的药物合用的结果及应用注意。",
+      "options": null,
+      "shared_options": null,
+      "answer": "保泰松和华法林的血浆蛋白结合率都高，两者合用可能会使血浆中游离华法令浓度升高，抗凝作用增强，引起出血。应用时应注意血浆蛋白结合率高的药物一起使用时，注意调整剂量。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch31-kp-004",
+        "ch31-kp-002",
+        "ch31-kp-006"
+      ],
+      "source_file": "chapters/31_第三十一章_作用于血液及造血器官的药物.md",
+      "source_lines": [
+        197,
+        197
+      ],
+      "answer_source_lines": [
+        262,
+        262
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

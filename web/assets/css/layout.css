@@ -1,0 +1,573 @@
+/* ==========================================================================
+   layout.css — Responsive Ergonomic Shell (Mobile / Tablet Rail / Desktop)
+   Includes Docked Split-Screen Layout (#app-shell.kp-docked on >= 900px)
+   ========================================================================== */
+
+.app-shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar / Navigation Rail (Hidden on mobile, 76px Rail on tablet, 236px on desktop)
+   -------------------------------------------------------------------------- */
+
+.app-sidebar {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Workspace Column
+   -------------------------------------------------------------------------- */
+
+.app-workspace {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+/* Topbar */
+.app-topbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-topbar);
+  height: calc(var(--topbar-h) + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) 14px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(16px) saturate(1.25);
+  backdrop-filter: blur(16px) saturate(1.25);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--dur-med) var(--ease-out),
+              border-color var(--dur-med) var(--ease-out);
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.topbar-heading {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.topbar-title {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-meta {
+  font-size: 11.5px;
+  line-height: 1.25;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+/* Stage: Main Content + Optional Docked KP Slot */
+.app-stage {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: block;
+  position: relative;
+}
+
+.app-main {
+  min-width: 0;
+  width: 100%;
+  max-width: var(--stage-max);
+  margin: 0 auto;
+  padding: 16px 14px calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px) + 32px);
+  outline: none;
+}
+
+/* Extra bottom clearance on mobile when quiz thumb bar is active */
+.app-main.has-thumb-bar {
+  padding-bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px) + 96px);
+}
+
+.kp-dock-slot {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Mobile Bottom Frosted-Glass TabBar (< 768px)
+   -------------------------------------------------------------------------- */
+
+.app-bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--z-nav);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: stretch;
+  min-height: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px));
+  padding: 5px 6px calc(5px + env(safe-area-inset-bottom, 0px));
+  background: var(--glass-heavy);
+  -webkit-backdrop-filter: blur(20px) saturate(1.3);
+  backdrop-filter: blur(20px) saturate(1.3);
+  border-top: 1px solid var(--border-subtle);
+  box-shadow: 0 -6px 24px rgba(37, 34, 30, 0.06);
+}
+
+.bottom-nav-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 48px;
+  border-radius: var(--r-md);
+  color: var(--text-tertiary);
+  transition: color var(--dur-fast) var(--ease-out),
+              background-color var(--dur-fast) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out);
+  user-select: none;
+}
+
+.bottom-nav-item:active {
+  transform: scale(0.95);
+}
+
+.bottom-nav-icon {
+  position: relative;
+  width: 28px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--r-pill);
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.bottom-nav-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.bottom-nav-label {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+}
+
+.bottom-nav-item.is-active,
+.bottom-nav-item[aria-current="page"] {
+  color: var(--accent);
+}
+
+.bottom-nav-item.is-active .bottom-nav-icon,
+.bottom-nav-item[aria-current="page"] .bottom-nav-icon {
+  width: 44px;
+  background: var(--accent-soft);
+}
+
+.bottom-nav-item.is-active .bottom-nav-label,
+.bottom-nav-item[aria-current="page"] .bottom-nav-label {
+  font-weight: 600;
+}
+
+/* Nav Badge (Wrong Count) */
+.nav-badge {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: var(--r-pill);
+  background: var(--trap);
+  color: #FFFDF8;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 17px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 1px 4px rgba(184, 90, 58, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   Tablet Navigation Rail (768px ~ 1199px)
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 768px) {
+  .app-bottom-nav {
+    display: none;
+  }
+
+  .app-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: var(--z-nav);
+    width: var(--rail-w);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 8px 16px;
+    background: var(--bg-surface);
+    border-right: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-xs);
+    transition: width var(--dur-med) var(--ease-out),
+                background-color var(--dur-med) var(--ease-out);
+  }
+
+  .sidebar-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 4px;
+    margin-bottom: 18px;
+    border-radius: var(--r-md);
+    transition: transform var(--dur-fast) var(--ease-out);
+  }
+
+  .sidebar-brand:hover {
+    transform: translateY(-1px);
+  }
+
+  .brand-crest {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+  }
+
+  .brand-crest img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .brand-text {
+    display: none;
+  }
+
+  .sidebar-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 auto;
+  }
+
+  .nav-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 54px;
+    padding: 8px 4px;
+    border-radius: var(--r-md);
+    color: var(--text-secondary);
+    transition: background-color var(--dur-fast) var(--ease-out),
+                color var(--dur-fast) var(--ease-out);
+  }
+
+  .nav-item:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+  }
+
+  .nav-item.is-active,
+  .nav-item[aria-current="page"] {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .nav-icon {
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .nav-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .nav-label {
+    display: none;
+  }
+
+  .rail-label {
+    display: block;
+    font-size: 11px;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+  }
+
+  .nav-item .nav-badge {
+    top: 6px;
+    right: 8px;
+  }
+
+  .sidebar-footer {
+    width: 100%;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .sidebar-action-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--r-sm);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+    transition: background-color var(--dur-fast) var(--ease-out),
+                color var(--dur-fast) var(--ease-out);
+  }
+
+  .sidebar-action-btn svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+  }
+
+  .sidebar-action-btn:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+  }
+
+  .sidebar-action-label,
+  .sidebar-action-btn .kbd-hint {
+    display: none;
+  }
+
+  .app-workspace {
+    margin-left: var(--rail-w);
+  }
+
+  .app-topbar {
+    padding: 0 24px;
+  }
+
+  .topbar-title {
+    font-size: 18px;
+  }
+
+  .app-main {
+    padding: 24px 28px 56px;
+  }
+
+  .app-main.has-thumb-bar {
+    padding-bottom: 104px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Docked Side-by-Side Split Layout (>= 900px)
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 900px) {
+  .app-shell.kp-docked {
+    --dock-w: 368px;
+  }
+
+  .app-shell.kp-docked .app-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--dock-w);
+    align-items: start;
+  }
+
+  .app-shell.kp-docked .app-main {
+    max-width: 100%;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .app-shell.kp-docked .kp-dock-slot {
+    display: block;
+    position: sticky;
+    top: var(--topbar-h);
+    height: calc(100dvh - var(--topbar-h));
+    background: var(--bg-surface);
+    border-left: 1px solid var(--border-subtle);
+    overflow: hidden;
+    z-index: var(--z-sticky);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Desktop Full Sidebar (>= 1200px)
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 1200px) {
+  .app-shell.kp-docked {
+    --dock-w: 410px;
+  }
+
+  .app-sidebar {
+    width: var(--sidebar-w);
+    align-items: stretch;
+    padding: 20px 14px 18px;
+  }
+
+  .sidebar-brand {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 11px;
+    padding: 6px 8px;
+    margin-bottom: 20px;
+  }
+
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+  }
+
+  .brand-title {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--text-primary);
+  }
+
+  .brand-sub {
+    font-size: 11px;
+    color: var(--text-tertiary);
+    letter-spacing: 0.04em;
+  }
+
+  .nav-item {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 12px;
+    min-height: 46px;
+    padding: 10px 14px;
+  }
+
+  .nav-item.is-active::before,
+  .nav-item[aria-current="page"]::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    border-radius: 0 3px 3px 0;
+    background: var(--accent);
+  }
+
+  .nav-label {
+    display: inline;
+    font-size: 14.5px;
+    letter-spacing: 0.015em;
+  }
+
+  .rail-label {
+    display: none;
+  }
+
+  .nav-item .nav-badge {
+    position: static;
+    margin-left: auto;
+  }
+
+  .sidebar-footer {
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .sidebar-action-btn {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .sidebar-action-label {
+    display: inline;
+    font-size: 13.5px;
+  }
+
+  .sidebar-action-btn .kbd-hint {
+    display: inline-flex;
+    margin-left: auto;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-tertiary);
+    background: var(--bg-muted);
+    border: 1px solid var(--border-subtle);
+    border-radius: 5px;
+    padding: 1px 6px;
+    line-height: 1.4;
+  }
+
+  .app-workspace {
+    margin-left: var(--sidebar-w);
+  }
+
+  .app-topbar {
+    padding: 0 32px;
+  }
+
+  .app-main {
+    padding: 28px 36px 64px;
+  }
+}
+
+/* Page Width Rhythm Helpers */
+.page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.page-narrow {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}

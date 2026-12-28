@@ -1,0 +1,416 @@
+{
+  "chapter": {
+    "chapter_num": 22,
+    "code": "22",
+    "title": "第二十二章 影响自体活性物质的药物",
+    "short_title": "影响自体活性物质的药物",
+    "page": 95,
+    "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+    "line_count": 85,
+    "kp_count": 7,
+    "question_count": 8,
+    "answered_count": 8,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 6,
+      "fill_blank": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch22-kp-001",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "此部分重点掌握组胺受体阻断药",
+      "content": "此部分重点掌握组胺受体阻断药。\n组胺系内源性物质，在肥大细胞中和嗜碱性粒细胞中合成、贮存，在多种刺激下释放，与受体结合后激活受体产生多种效应。内源性组胺与变态反应及溃疡病有密切关系，本身无大的药用价值。\n组胺受体可分为 $H_{1}$ 、 $H_{2}$ 、 $H_{3}$ 和 $H_{4}$ 四种受体亚型。激活 $H_{1}$ 受体可引起血管扩张，支气管平滑肌收缩，对其他平滑肌有种属差异。激活 $H_{2}$ 受体主要刺激胃腺分泌胃酸和胃蛋白酶，另外，血管扩张也和 $H_{2}$ 受体兴奋有关。 $H_{3}$ 受体在组胺合成分泌中起负反馈调节作用。 $H_{4}$ 受体主要与白细胞的趋化有关。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        5,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch22-kp-002",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要",
+        "一、 $H_{1}$ 受体阻断药：苯海拉明、异丙嗪、曲吡那敏等"
+      ],
+      "heading": "药理作用",
+      "content": "1. 药理作用 ①抗外周组胺 $\\mathrm{H}_{1}$ 受体效应：如可松弛平滑肌，收缩扩张的血管。②中枢作用：镇静、嗜睡、抗晕、镇吐等，以苯海拉明、异丙嗪作用最强，苯茚胺则略有中枢兴奋作用。第二代 $\\mathrm{H}_{1}$ 受体阻断药如特非那定几乎无中枢抑制作用。③其他：抗乙酰胆碱、局麻样作用和奎尼丁样作用。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch22-kp-003",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要",
+        "一、 $H_{1}$ 受体阻断药：苯海拉明、异丙嗪、曲吡那敏等"
+      ],
+      "heading": "临床应用",
+      "content": "2. 临床应用 ①变态反应性疾病: 对皮肤黏膜变态反应效果良好, 但对支气管哮喘及过敏性休克几乎无效。②晕动病及呕吐: 以苯海拉明、异丙嗪常用。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch22-kp-004",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要",
+        "一、 $H_{1}$ 受体阻断药：苯海拉明、异丙嗪、曲吡那敏等"
+      ],
+      "heading": "不良反应",
+      "content": "3. 不良反应 镇静、嗜睡、乏力等。美克洛嗪可致畸。特非那定可产生心脏毒性。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch22-kp-005",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要",
+        "二、 $H_{2}$ 受体阻断药：西咪替丁、雷尼替丁、尼扎替丁、法莫替丁、乙溴替丁"
+      ],
+      "heading": "药理作用",
+      "content": "1. 药理作用 竞争性阻断 $H_{2}$ 受体，抑制组胺及其他原因引起的胃酸分泌。其中，法莫替丁作用最强。乙溴替丁除抑制胃酸分泌作用为西咪替丁的 10 倍外，亦可刺激上皮细胞增生，促进溃疡愈合，还可增加和改善胃黏液分泌质量，对治疗有烟、酒嗜好的溃疡病患者疗效优于雷尼替丁。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch22-kp-006",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要",
+        "二、 $H_{2}$ 受体阻断药：西咪替丁、雷尼替丁、尼扎替丁、法莫替丁、乙溴替丁"
+      ],
+      "heading": "临床应用",
+      "content": "2. 临床应用 消化性溃疡；卓-艾综合征；\n反流性食管炎。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        23,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch22-kp-007",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "section_path": [
+        "内容提要",
+        "二、 $H_{2}$ 受体阻断药：西咪替丁、雷尼替丁、尼扎替丁、法莫替丁、乙溴替丁"
+      ],
+      "heading": "不良反应",
+      "content": "3. 不良反应 西咪替丁不良反应相对较多，如长期服用，可抑制二氢睾酮与受体结合，造成男性性功能障碍；可抑制细胞色素 P-450 肝药酶活性，雷尼替丁这一作用弱，法莫替丁、尼扎替丁无影响。雷尼替丁、法莫替丁、尼扎替丁长期使用耐受良好。",
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch22-sc-001",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "下列药物中镇吐作用最强的是（）",
+      "options": {
+        "A": "苯海拉明",
+        "B": "氯苯那敏",
+        "C": "阿司咪唑",
+        "D": "曲吡那敏",
+        "E": "特非那定"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "苯海拉明具有阿托品样抗胆碱作用，止吐 和防晕作用较强。",
+      "related_kp_ids": [
+        "ch22-kp-002",
+        "ch22-kp-003",
+        "ch22-kp-004"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        35,
+        36
+      ],
+      "answer_source_lines": [
+        67,
+        69
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-sc-002",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "下列药物中中枢抑制作用最强的是（）",
+      "options": {
+        "A": "氯苯那敏",
+        "B": "异丙嗪",
+        "C": "阿司咪唑",
+        "D": "特非那定",
+        "E": "曲吡那敏"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "抗组胺药物都有不同程度的中枢抑制作用，尤以第一代药物苯海拉明、异丙嗪为甚。",
+      "related_kp_ids": [
+        "ch22-kp-002",
+        "ch22-kp-004"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        38,
+        39
+      ],
+      "answer_source_lines": [
+        71,
+        71
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-sc-003",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "下列药物中抗晕动病作用最强的是（）",
+      "options": {
+        "A": "苯海拉明",
+        "B": "氯苯那敏",
+        "C": "阿司咪唑",
+        "D": "阿伐斯汀",
+        "E": "咪唑斯汀"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "苯海拉明具有阿托品样抗胆碱作用，止吐和防晕作用较强。",
+      "related_kp_ids": [
+        "ch22-kp-002",
+        "ch22-kp-003"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        41,
+        42
+      ],
+      "answer_source_lines": [
+        73,
+        73
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-sc-004",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "西咪替丁抑制胃酸分泌的机制是（）",
+      "options": {
+        "A": "阻断 $M_{1}$ 受体",
+        "B": "阻断 $H_{1}$ 受体",
+        "C": "阻断 $H_{2}$ 受体",
+        "D": "促进 $PGE_{2}$ 合成"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "西咪替丁通过阻断壁细胞上的 $H_{2}$ 受体，抑制胃酸分泌。",
+      "related_kp_ids": [
+        "ch22-kp-005",
+        "ch22-kp-001",
+        "ch22-kp-007"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        44,
+        45
+      ],
+      "answer_source_lines": [
+        75,
+        75
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-sc-005",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "对皮肤黏膜过敏宜选用（）",
+      "options": {
+        "A": "麻黄碱",
+        "B": "苯海拉明",
+        "C": "地西泮",
+        "D": "泼尼松",
+        "E": "肾上腺素"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "苯海拉明为 $H_{1}$ 受体阻断药，为皮肤黏膜变态反应性疾病的首选药。",
+      "related_kp_ids": [
+        "ch22-kp-003",
+        "ch22-kp-002"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        47,
+        48
+      ],
+      "answer_source_lines": [
+        77,
+        77
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-sc-006",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "$H_{1}$ 受体阻断药治疗最有效的疾病是（）",
+      "options": {
+        "A": "过敏性休克",
+        "B": "支气管哮喘",
+        "C": "过敏性皮疹",
+        "D": "风湿热",
+        "E": "过敏性结肠炎"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "H $_{1}$ 受体阻断药对皮肤黏膜变态反应性疾病疗效较好，可作为首选药物，对昆虫咬伤所致皮肤瘙痒和水肿有良效，对支气管哮喘效果差，对过敏性休克差。",
+      "related_kp_ids": [
+        "ch22-kp-001",
+        "ch22-kp-003",
+        "ch22-kp-002"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        50,
+        53
+      ],
+      "answer_source_lines": [
+        79,
+        79
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-fb-001",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "西咪替丁是____受体阻断药，临床上主要用于治疗____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "$H_{2}$ 消化性溃疡",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch22-kp-001",
+        "ch22-kp-005",
+        "ch22-kp-002"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "answer_source_lines": [
+        83,
+        83
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch22-fb-002",
+      "chapter_num": 22,
+      "chapter_title": "第二十二章 影响自体活性物质的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "$H_{1}$ 受体阻断药如 ____ 和 ____ 用于皮肤黏膜变态反应效果较好。",
+      "options": null,
+      "shared_options": null,
+      "answer": "苯海拉明 氯苯那敏",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch22-kp-001",
+        "ch22-kp-003",
+        "ch22-kp-002"
+      ],
+      "source_file": "chapters/22_第二十二章_影响自体活性物质的药物.md",
+      "source_lines": [
+        59,
+        59
+      ],
+      "answer_source_lines": [
+        85,
+        85
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

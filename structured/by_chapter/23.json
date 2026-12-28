@@ -1,0 +1,1324 @@
+{
+  "chapter": {
+    "chapter_num": 23,
+    "code": "23",
+    "title": "第二十三章 肾上腺皮质激素类药物",
+    "short_title": "肾上腺皮质激素类药物",
+    "page": 97,
+    "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+    "line_count": 234,
+    "kp_count": 25,
+    "question_count": 25,
+    "answered_count": 25,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 17,
+      "multiple_choice": 1,
+      "fill_blank": 2,
+      "essay": 5
+    },
+    "notes": "patched from structured/reports/pdf_gap_audit.json"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch23-kp-001",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "糖皮质激素",
+      "content": "糖皮质激素（GCS）在剂量和浓度不同时产生的作用不同，小剂量或生理水平时，主要产生生理作用，大剂量或高浓度超生理水平时，则产生药理作用。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-002",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "一、生理作用"
+      ],
+      "heading": "糖代谢",
+      "content": "1. 糖代谢 促进糖异生和糖原合成,抑制糖的分解。使血糖来源增加而减少去路,从而升高血糖。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-003",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "一、生理作用"
+      ],
+      "heading": "蛋白质代谢",
+      "content": "2. 蛋白质代谢 促进蛋白分解，抑制其合成，形成负氮平衡。GCS 可提高蛋白分解酶的活性，促进多种组织（淋巴、肌肉、皮肤、骨、结缔组织等）中蛋白质分解，并使滞留在肝中的氨基酸转化为血糖和糖原而减少蛋白质合成。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-004",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "一、生理作用"
+      ],
+      "heading": "脂肪代谢",
+      "content": "3. 脂肪代谢 促进脂肪分解，抑制其合成。可激活四肢皮下脂酶，使脂肪分解并重新分布于面、颈和躯干部。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-005",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "一、生理作用"
+      ],
+      "heading": "水盐代谢",
+      "content": "4. 水盐代谢 有较弱的盐皮质激素样作用，保钠排钾。可引起低血钙，并增加肾小球滤过率和拮抗 ADH 的利尿作用。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-006",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "二、药理作用"
+      ],
+      "heading": "抗炎作用",
+      "content": "1. 抗炎作用 强大、广泛而快速。对各种原因引起炎症以及炎症的各个阶段均有明显影响。在炎症初期，抑制毛细血管扩张，减轻渗出和水肿，又抑制白细胞的浸润和吞噬，而减轻炎症症状。在炎症后期，抑制毛细血管和成纤维细胞增生，延缓肉芽组织生成，从而减轻瘢痕和粘连等炎症后遗症。但须注意，必须同时应用足量有效的抗菌药物，以防炎症扩散和原有病情恶化。抗炎作用机制：GCS扩散进入胞质内，并与GR-HSP结合后HSP分离，GCS和GR复合物进入细胞核，与靶基因启动子序列的GRE结合，增加抗炎因子的基因转录；与nGRE结合，抑制致炎因子的基因转录，而产生抗炎作用。①诱导抗炎因子的合成：诱导脂皮素的合成，抑制PLA₂活性而减少PGs和LTs的生成；诱导ACE合成，促进缓激肽降解和增加血管紧张素Ⅱ的生成；诱导炎症抑制蛋白的合成，而抑制白细胞炎症蛋白酶的生成；诱导IL-10的合成，而抑制Mφ分泌IL-1、IL-2、IL-8、TNF等致炎因子。②抑制炎性因子的合成：抑制 ILs（IL-1、IL-3、IL-2、IL-5、IL-6、IL-8）及 TNF- $\\alpha$ 、GM-CSF 的合成分泌；抑制 MΦ 中 NOS 的活性而减少炎性因子 NO 的合成；基因转录水平上抑制 ELAM-1 和 ICAM-1 等黏附分子的表达。③诱导炎性细胞的凋亡。④收缩血管并抑制蛋白水解酶的释放。⑤抑制单核细胞、中性白细胞和巨噬细胞向炎症部位的募集和吞噬功能。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-007",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "二、药理作用"
+      ],
+      "heading": "免疫抑制作用",
+      "content": "2. 免疫抑制作用 抑制巨噬细胞对抗原的吞噬和处理；促进淋巴细胞的破坏和解体，促其移出血管而减少循环中淋巴细胞数量；小剂量时主要抑制细胞免疫；大剂量时抑制浆细胞和抗体生成而抑制体液免疫功能。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-008",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "二、药理作用"
+      ],
+      "heading": "抗休克作用",
+      "content": "3. 抗休克作用 抗炎、抗毒、免疫抑制作用均参与了抗休克过程，另外 GCS 可直接扩张痉挛状态的血管，又能降低血管对 CA 类的敏感性，而改善微循环，改善或纠正休克；直接加强心肌收缩力，又稳定溶酶体膜而减少心肌抑制因子（MDF）的生成，加强心肌收缩力。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-009",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "二、药理作用"
+      ],
+      "heading": "抗毒作用",
+      "content": "4. 抗毒作用 提高机体对细菌内毒素的耐受能力，为保护机体度过危险期而赢得抢救时间，但不能中和内毒素，并对细菌外毒素无效。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-010",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "二、药理作用"
+      ],
+      "heading": "退热作用",
+      "content": "5. 退热作用 直接抑制体温调节中枢,降低其对致热原的敏感性,又能稳定溶酶体膜而减少内热原的释放,而具有良好退热作用。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-011",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "二、药理作用"
+      ],
+      "heading": "其他作用",
+      "content": "6. 其他作用 ①造血系统：GCS 刺激骨髓造血功能。使红细胞、Hb、血小板增多，能使中性白细胞数量增多，但却抑制其功能。使单核细胞、嗜酸性和嗜碱性细胞减少。对肾上腺皮质功能亢进者，可使淋巴组织萎缩，减少淋巴细胞数。但对肾上腺皮质功能减退者，则促进淋巴组织增生而增加淋巴细胞数。②CNS：GCS 兴奋 CNS，出现兴奋、激动、失眠、欣快等，可诱发精神病和癫痫。③消化系统：GCS 促进胃酸和胃蛋白酶的分泌，抑制黏液的分泌，可诱发或加重溃疡病。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-012",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "三、体内过程"
+      ],
+      "heading": "体内过程",
+      "content": "可的松和泼尼松（强的松）需在肝化谢为氢化可的松和泼尼松龙（氢化泼尼松）后方能生效。故肝功能低下时宜直接使用氢化可的松和泼尼松龙。另外，肝药酶诱导剂可加速 GCS 的代谢而减弱其作用。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        33,
+        33
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-013",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "替代疗法",
+      "content": "1. 替代疗法 用于急慢性肾上腺皮质功不全、垂体前叶功能减退和肾上腺次全切除术后的补充替代疗法。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        37,
+        37
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-014",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "严重急性感染或炎症",
+      "content": "2. 严重急性感染或炎症 ①严重急性感染：对细菌性严重急性感染在应用足量有效抗菌药物的同时配伍 GCS，利用其抗炎、抗毒作用，可缓解症状，帮助患者度过危险期。对病毒性感染，一般不用 GCS，水痘和带状疱疹患者用后可加剧。但对重度肝炎、腮腺炎、麻疹和乙脑患者用后可缓解症状。②减轻瘢痕与粘连、减轻炎症后遗症，对脑膜炎、心包炎、关节炎及烧伤等尚可产生抗炎止痛作用。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        39,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-015",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "自身免疫性和过敏性疾病",
+      "content": "3. 自身免疫性和过敏性疾病 ①自身免疫性疾病：对风湿热、类风湿关节炎、系统性红斑狼疮等多种自身免疫病均可缓解症状。对器官移植术后应用，可抑制排斥反应。②过敏性疾病：对荨麻疹、花粉症、过敏性鼻炎等过敏性疾病均可缓解症状，但不能根治。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        41,
+        41
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-016",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "休克",
+      "content": "4. 休克 对感染中毒性休克效果最好。其次为过敏性休克，对心源性休克和低血容量性休克也有效。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        43,
+        43
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-017",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "血液系统疾病",
+      "content": "5. 血液系统疾病 对急性淋巴细胞性白血病疗效较好。对再生障碍性疾病、粒细胞减少、血小板减少症、过敏性紫癜等也能明显缓解，但需长期大剂量用药。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-018",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "皮肤病",
+      "content": "6. 皮肤病 对牛皮癣、湿疹、接触性皮炎，可局部外用，但对天疱疮和剥脱性皮炎等严重皮肤病则需全身给药。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-019",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "四、临床应用"
+      ],
+      "heading": "恶性肿瘤",
+      "content": "7. 恶性肿瘤 恶性淋巴瘤、晚期乳腺癌、前列腺癌等均有效。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-020",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "五、不良反应和禁忌证"
+      ],
+      "heading": "长期大量应用引起的不良反应",
+      "content": "1. 长期大量应用引起的不良反应 ①皮质功能亢进综合征：满月脸、水牛背、高血压、多毛、糖尿、皮肤变薄等。②诱发或加重感染。③诱发或加重溃疡病。④诱发高血压和动脉硬化。⑤骨质疏松、肌肉萎缩、伤口愈合延缓。⑥诱发精神病和癫痫。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        53,
+        53
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-021",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "五、不良反应和禁忌证"
+      ],
+      "heading": "停药反应",
+      "content": "2. 停药反应 ①肾上腺皮质萎缩或功能不全：当久用 GCS 后，可致皮质萎缩。突然停药后，如遇到应激状态，可因体内缺乏 GCS 而引发肾上腺危象发生。②反跳现象：久用 GCS，突然停药后，原有疾病复发和加重。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        55,
+        55
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-022",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "五、不良反应和禁忌证"
+      ],
+      "heading": "禁忌证",
+      "content": "3. 禁忌证 骨折、重度高血压、活动性溃疡病、糖尿病、创伤、妊娠、病毒干扰等。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-023",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "六、用法和用量"
+      ],
+      "heading": "大剂量突击疗法",
+      "content": "1. 大剂量突击疗法 用于急症,如严重感染和休克。氢化可的松静脉滴注,一日量>1g,后渐减量,疗程3天左右。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        61,
+        61
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-024",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "六、用法和用量"
+      ],
+      "heading": "一般剂量长期疗法",
+      "content": "2. 一般剂量长期疗法 用于自身免疫性、过敏性疾病。泼尼松 10～20mg，po，tid，有疗效后减量至维持量。隔日晨给法：为了避免长期大剂量给予 GCS 致皮质萎缩，把两日的用药总量在隔日每晨 8～9 时 1 次给药。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        63,
+        63
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch23-kp-025",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "section_path": [
+        "内容提要",
+        "六、用法和用量"
+      ],
+      "heading": "小剂量替代疗法",
+      "content": "3. 小剂量替代疗法 可的松每日 12.5～25mg 或氢化可的松每日 10～20mg。",
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        65,
+        65
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch23-sc-001",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "糖皮质激素诱发、加重感染的主要原因是（）",
+      "options": {
+        "A": "对激素不敏感",
+        "B": "激素用量不足激素",
+        "C": "能促进病原微生物生长繁殖",
+        "D": "激素降低机体的防御功能",
+        "E": "对激素产生了耐受性"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "糖皮质激素对免疫有多方面的抑制作用，会降低机体的防御功能从而诱发和加重感染。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-020",
+        "ch23-kp-011"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        73,
+        78
+      ],
+      "answer_source_lines": [
+        188,
+        188
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-002",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "糖皮质激素隔日清晨一次给药法可避免( )",
+      "options": {
+        "A": "诱发、加重溃疡",
+        "B": "类肾上腺皮质功能亢进症",
+        "C": "反跳现象",
+        "D": "诱发精神病",
+        "E": "肾上腺皮质萎缩"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "长期大剂量使用糖皮质激素会反馈性抑制垂体-肾上腺皮质轴导致肾上腺皮质萎缩，糖皮质激素分泌具有昼夜节律性，每日上午8～10时为分泌高峰，隔日清晨一次给药法可避免对下丘脑-垂体-肾上腺轴的抑制，避免肾上腺皮质萎缩。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-011",
+        "ch23-kp-020"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        80,
+        85
+      ],
+      "answer_source_lines": [
+        190,
+        190
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-003",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "糖皮质激素的隔日疗法的给药时间是（）",
+      "options": {
+        "A": "隔日中午",
+        "B": "隔日下午",
+        "C": "隔日晚上",
+        "D": "隔日午夜",
+        "E": "隔日早晨"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "糖皮质激素的隔日疗法是根据糖皮质激素分泌具有昼夜节律性而定，每日上午8～10时为分泌高峰，故糖皮质激素的隔日疗法的给药时间是隔日早晨。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-024",
+        "ch23-kp-013"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        87,
+        89
+      ],
+      "answer_source_lines": [
+        192,
+        192
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-004",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "有关糖皮质激素不正确的叙述是（）",
+      "options": {
+        "A": "中枢兴奋",
+        "B": "胃酸分泌增加",
+        "C": "中性粒细胞减少",
+        "D": "致畸",
+        "E": "淋巴组织萎缩"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "糖皮质激素刺激骨髓中的中性粒细胞释放入血而使中性粒细胞数增多。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-011",
+        "ch23-kp-006"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        91,
+        94
+      ],
+      "answer_source_lines": [
+        194,
+        194
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-005",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "只作外用的糖皮质激素药物是（）",
+      "options": {
+        "A": "可的松",
+        "B": "倍他米松",
+        "C": "泼尼松",
+        "D": "地塞米松",
+        "E": "氟氢可的松"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "氟氢可的松在大大提高抗炎作用的同时，对水盐代谢影响较大，不作全身用药，只作外用。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-012",
+        "ch23-kp-005"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        96,
+        97
+      ],
+      "answer_source_lines": [
+        195,
+        195
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-006",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "肾上腺皮质激素的基本结构是（）",
+      "options": {
+        "A": "嘧啶环",
+        "B": "噻唑环",
+        "C": "类固醇",
+        "D": "嘌呤环",
+        "E": "以上都不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "肾上腺皮质激素的基本结构是甾核（类 固醇）。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-011",
+        "ch23-kp-013"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        99,
+        101
+      ],
+      "answer_source_lines": [
+        196,
+        198
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-007",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "经体内转化后活性明显增加的糖皮质激素是( )",
+      "options": {
+        "A": "氢化可的松",
+        "B": "地塞米松",
+        "C": "泼尼松",
+        "D": "倍他米松",
+        "E": "氟氢松"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "泼尼松第11位碳原子上的氧，在肝中转化为羟基，生成泼尼松龙方有活性。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-012",
+        "ch23-kp-005"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        103,
+        105
+      ],
+      "answer_source_lines": [
+        200,
+        200
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-008",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "严重肝功能不良的患者不宜选用（）",
+      "options": {
+        "A": "泼尼松",
+        "B": "氢化可的松",
+        "C": "地塞米松",
+        "D": "倍他米松",
+        "E": "泼尼松龙"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "泼尼松第11位碳原子上的氧，在肝中转化为羟基，生成泼尼松龙方有活性，因此严重肝功能不良的患者不宜选用泼尼松。",
+      "related_kp_ids": [
+        "ch23-kp-012",
+        "ch23-kp-023",
+        "ch23-kp-025"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        107,
+        110
+      ],
+      "answer_source_lines": [
+        201,
+        201
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-009",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "糖皮质激素长期使用极少引起（）",
+      "options": {
+        "A": "骨质疏松",
+        "B": "低血钾",
+        "C": "粒细胞减少",
+        "D": "血糖升高",
+        "E": "失眠"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "糖皮质激素刺激骨髓中的中性粒细胞释放入血而使中性粒细胞数增多。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-020",
+        "ch23-kp-011"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        112,
+        115
+      ],
+      "answer_source_lines": [
+        202,
+        202
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-010",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "糖皮质激素类药物与蛋白质代谢相关的不良反应是（）",
+      "options": {
+        "A": "精神失常",
+        "B": "向心性肥胖",
+        "C": "高血压",
+        "D": "痤疮",
+        "E": "伤口愈合延迟"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "糖皮质激素能加速蛋白质分解，抑制蛋白质合成，用药后会使伤口愈合延迟。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-003",
+        "ch23-kp-020"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        117,
+        120
+      ],
+      "answer_source_lines": [
+        203,
+        203
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-011",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "糖皮质激素的抗毒作用是（）",
+      "options": {
+        "A": "中和内毒素",
+        "B": "中和外毒素",
+        "C": "提高机体对内毒素的耐受力",
+        "D": "提高机体对外毒素的耐受力",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "糖皮质激素可提高机体对细菌内毒素的耐受力，能对抗细菌内毒素对机体的刺激，减轻细胞的损伤，缓解毒血症症状，发挥机体的保护功能；但对外毒素无防御作用。",
+      "related_kp_ids": [
+        "ch23-kp-009",
+        "ch23-kp-001",
+        "ch23-kp-005"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        122,
+        127
+      ],
+      "answer_source_lines": [
+        204,
+        204
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-012",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "糖皮质激素用于严重细菌感染的主要目的是（）",
+      "options": {
+        "A": "加强抗生素的抗菌作用",
+        "B": "提高机体的抗病力",
+        "C": "直接对抗内毒素",
+        "D": "提高机体对细菌内毒素的耐受力",
+        "E": "促进中性粒细胞游走和吞噬功能"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "参见11题解析。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-009",
+        "ch23-kp-006"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        129,
+        134
+      ],
+      "answer_source_lines": [
+        205,
+        205
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-013",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "抗炎作用较强的糖皮质激素是（）",
+      "options": {
+        "A": "cortisone",
+        "B": "倍他米松",
+        "C": "泼尼松",
+        "D": "泼尼松龙",
+        "E": "氢化可的松"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "肝炎作用强弱依次为倍他米松＞泼尼松龙＞泼尼松＞氢化可的松＞可的松。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-006",
+        "ch23-kp-012"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        136,
+        138
+      ],
+      "answer_source_lines": [
+        207,
+        207
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-014",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "糖皮质激素不宜用于（）",
+      "options": {
+        "A": "中毒性菌痢",
+        "B": "结核性脑膜炎",
+        "C": "风湿性心瓣膜炎",
+        "D": "天花病毒感染",
+        "E": "肾病综合征"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "糖皮质激素在用于严重感染时，必须以有效抗菌药物治疗感染为前提，由于目前缺乏有效的抗病毒药物，因此病毒感染一般不用激素，以免因用后机体防御能力降低而使感染扩散而加剧。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-014",
+        "ch23-kp-020"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        140,
+        141
+      ],
+      "answer_source_lines": [
+        208,
+        208
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-015",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "与长期使用糖皮质激素无关的不良反应是( )",
+      "options": {
+        "A": "水钠潴留",
+        "B": "骨质疏松",
+        "C": "肾盂肾炎急性发作",
+        "D": "粒细胞减少",
+        "E": "血压升高"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "糖皮质激素刺激骨髓中的中性粒细胞释放入血而使中性粒细胞数增多。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-020",
+        "ch23-kp-017"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        143,
+        146
+      ],
+      "answer_source_lines": [
+        209,
+        209
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-016",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "治疗剂量时几无潴钠排钾作用的糖皮质激素是（）",
+      "options": {
+        "A": "泼尼松",
+        "B": "氢化可的松",
+        "C": "可的松",
+        "D": "地塞米松",
+        "E": "泼尼松龙"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "可的松、氢化可的松、泼尼松和泼尼松龙属短效糖皮质激素。有较弱的保钠排钾作用，地塞米松属长效糖皮质激素，几无潴钠排钾作用。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-012",
+        "ch23-kp-023"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        148,
+        149
+      ],
+      "answer_source_lines": [
+        210,
+        210
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-sc-017",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "大剂量糖皮质激素突击疗法用于（）",
+      "options": {
+        "A": "肾病综合征",
+        "B": "湿疹",
+        "C": "慢性肾上腺皮质功能不全",
+        "D": "过敏性休克",
+        "E": "红斑狼疮"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "糖皮质激素大剂量突击疗法用于严重感染和休克，一般剂量长期疗法用于自身免疫性疾病、过敏性疾病和血液病，小剂量替代疗法用于急、慢性肾上腺皮质功能不全，垂体前叶功能减退及肾上腺次全切除术后。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-023",
+        "ch23-kp-013"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        151,
+        157
+      ],
+      "answer_source_lines": [
+        211,
+        211
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-mc-001",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "糖皮质激素长期使用应注意（）",
+      "options": {
+        "A": "诱发感染",
+        "B": "诱发溃疡出血",
+        "C": "诱发糖尿病",
+        "D": "诱发骨质疏松",
+        "E": "诱发高血压"
+      },
+      "shared_options": null,
+      "answer": "ABCDE",
+      "explanation": "糖皮质激素长期使用可降低胃肠黏膜的抵抗力，诱发或加剧胃、十二指肠溃疡甚至出血或穿孔；可诱发或加重感染；引起脂代谢和水盐代谢紊乱，可表现为糖尿病、高血压等；可增加钙磷排泄引起骨质疏松。",
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-020",
+        "ch23-kp-022"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        161,
+        162
+      ],
+      "answer_source_lines": [
+        215,
+        215
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch23-fb-001",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "糖皮质激素替代疗法可选用____、____治疗，其药理依据是它们有____和____作用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "氢化可的松 可的松 影响代谢 允许",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-013",
+        "ch23-kp-025"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        166,
+        166
+      ],
+      "answer_source_lines": [
+        219,
+        219
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-fb-002",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "长期应用糖皮质激素若突然停药或减量过快可致 ____ 和 ____ ，故应采取 ____ 。",
+      "options": null,
+      "shared_options": null,
+      "answer": "停药反应 反跳现象 逐渐减量停药",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-021",
+        "ch23-kp-024"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        168,
+        168
+      ],
+      "answer_source_lines": [
+        220,
+        220
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-es-001",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述糖皮质激素的药理作用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "（1）抗炎作用：糖皮质激素有强大的抗炎作用，能对抗各种原因如物理、化学、生物、免疫等所引起的炎症。（2）免疫抑制作用：抑制免疫细胞功能和抑制过敏介质的释放。（3）抗体克：①改善微循环：扩张痉挛血管；②加强心肌收缩力：稳定溶酶体膜，减少心肌抑制因子的释放；③抗炎、抗毒、抗免疫 提高机体对各种有害刺激的耐受力。（4）抗毒素：提高机体对细菌内毒素的耐受性。不能中和、破坏内毒素，对细菌外毒素无效。（5）对血液的影响：增加红细胞、血红蛋白、血小板、中性粒细胞，提高纤维蛋白原浓度，降低淋巴细胞、嗜酸性粒细胞。（6）其他：能提高中枢神经系统的兴奋性，出现欣快、激动、失眠等；使胃酸和胃蛋白酶分泌增多，提高食欲，促进消化，但大剂量应用可诱发或加重溃疡病。2. 糖皮质激素具有强大抗炎的作用，在炎症早期可缓解红、肿、热、痛，抑制致炎物质释放，减轻血管扩张、渗出和炎症细胞吞噬和浸润，炎症后期可防止粘连及瘢痕形成，抑制肉芽组织增生和胶原蛋白等合成。糖皮质激素可以稳定溶酶体膜，减少心肌抑制因子的形成；提高机体对细菌内毒素的耐受力，具有强大的抗休克作用，而可以对抗严重感染性疾病引起的休克。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-005"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        172,
+        172
+      ],
+      "answer_source_lines": [
+        224,
+        224
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-es-002",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "糖皮质激素类药物治疗严重感染性疾病的药理学依据有哪些?",
+      "options": null,
+      "shared_options": null,
+      "answer": "糖皮质激素具有强大抗炎的作用，在炎症早期可缓解红、肿、热、痛，抑制致炎物质释放，减轻血管扩张、渗出和炎症细胞吞噬和浸润，炎症后期可防止粘连及瘢痕形成，抑制肉芽组织增生和胶原蛋白等合成。糖皮质激素可以稳定溶酶体膜，减少心肌抑制因子的形成；提高机体对细菌内毒素的耐受力，具有强大的抗休克作用，而可以对抗严重感染性疾病引起的休克。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-014",
+        "ch23-kp-015"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        174,
+        174
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-es-003",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 3,
+      "stem": "简述糖皮质激素长期应用可能带来的不良反应。",
+      "options": null,
+      "shared_options": null,
+      "answer": "①类肾上腺皮质功能亢进综合征：因脂质代谢和水盐代谢紊乱所致，如满月脸、水牛背、向心性肥胖、皮肤变薄、痤疮、多毛、水肿、低血钾、高血压、糖尿等。②诱发或加重感染：因皮质激素抑制机体防御功能所致。长期应用常可诱发感染或使体内潜在病灶扩散，特别是在原有疾病已使抵抗力降低如肾病综合征者更易产生。还可使原来静止的结核病灶扩散、恶化。③消化系统并发症：使胃酸、胃蛋白酶分泌增加，抑制胃黏液分泌，降低胃肠黏膜的抵抗力，故可诱发或加剧胃、十二指肠溃疡，甚至造成消化道出血或穿孔。对少数患者可诱发胰腺炎或脂肪肝。④心血管系统并发症：长期应用可引起高血压和动脉粥样硬化。⑤骨质疏松、肌肉萎缩、伤口愈合迟缓等：与激素促进蛋白质分解、抑制其合成及增加钙、磷排泄有关。骨质疏松多见于儿童、老人和绝经妇女，严重者可有自发性骨折。也可发生股骨颈坏死。因抑制生长素分泌和造成负氮平衡，还可影响生长发育。对孕妇偶可引起畸胎。⑥其他：精神失常。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-020",
+        "ch23-kp-024"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        176,
+        176
+      ],
+      "answer_source_lines": [
+        226,
+        226
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-es-004",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 4,
+      "stem": "简述哪些疾病或病症情况下糖皮质激素类药物应禁用或慎用？",
+      "options": null,
+      "shared_options": null,
+      "answer": "①高血压、糖尿病、高血脂：糖皮质激素能增加肝糖原、肌糖原含量并升高血糖；促进脂肪分解，抑制其合成，久用能增高血胆固醇含量有较弱的盐皮质激素的作用；能潴钠排钾，使血容量增加。②抗菌药不能控制的感染如水痘、真菌感染：糖皮质激素有免疫抑制作用，在无有效的抗病毒的药物控制下，容易使感染加重。③胃、十二指肠溃疡：使胃酸、胃蛋白酶分泌增加，抑制胃黏液分泌，降低胃肠黏膜的抵抗力，加剧胃、十二指肠溃疡。④新近胃肠吻合术，骨折，伤修复期，角膜溃疡：糖皮质激素促进蛋白质分解，抑制其合成及增加钙、磷排泄，使骨折和创面不易愈合。⑤有精神病或癫痫病史者禁用或慎用：能提高中枢神经系统的兴奋性，出现欣快、激动、失眠等。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-001",
+        "ch23-kp-005",
+        "ch23-kp-015"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        178,
+        178
+      ],
+      "answer_source_lines": [
+        228,
+        228
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch23-es-005",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 5,
+      "stem": "比较地塞米松和阿司匹林抗炎作用特点(包括作用原理、作用环节和作用后果)。",
+      "options": null,
+      "shared_options": null,
+      "answer": "（1）作用原理：地塞米松与其受体结合形成复合物，进入细胞核，与特定 DNA 序列结合，影响其转录过程，经翻译合成特异性诱导蛋白质，抑制炎症过程的某些环节，如对细胞因子、炎症介质及一氧化氮合酶等的影响等。阿司匹林抑制合成前列腺素所必需的环氧酶使前列腺素（PG）及其合成减少。 （2）作用环节：地塞米松在炎症早期可缓解红、肿、热、痛，抑制致炎物质释放，减轻血管扩张、渗出和炎症细胞吞噬和浸润，炎症后期可防止粘连及瘢痕形成，抑制肉芽组织增生和胶原蛋白等合成。阿司匹林在炎症早期可缓解红、肿、热、痛，但对炎症后期的瘢痕形成没有影响。 （3）作用后果：地塞米松可缓解红、肿、热、痛，可防止粘连及瘢痕形成，抑制肉芽组织增生。阿司匹林可缓解红、肿、热、痛。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch23-kp-006"
+      ],
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        180,
+        180
+      ],
+      "answer_source_lines": [
+        230,
+        234
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 23,
+      "chapter_title": "第二十三章 肾上腺皮质激素类药物",
+      "question_id": "ch23-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/23_第二十三章_肾上腺皮质激素类药物.md",
+      "source_lines": [
+        161,
+        162
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "糖皮质激素长期使用应注意（）"
+    }
+  ]
+}

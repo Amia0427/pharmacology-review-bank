@@ -1,0 +1,571 @@
+{
+  "chapter": {
+    "chapter_num": 28,
+    "code": "28",
+    "title": "第二十八章 影响免疫功能的药物",
+    "short_title": "影响免疫功能的药物",
+    "page": 111,
+    "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+    "line_count": 106,
+    "kp_count": 3,
+    "question_count": 14,
+    "answered_count": 14,
+    "needs_review_count": 1,
+    "dedup_removed_count": 1,
+    "question_type_counts": {
+      "single_choice": 10,
+      "fill_blank": 3,
+      "essay": 1
+    },
+    "notes": "line 74: split inline '答案及解析'"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch28-kp-001",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "section_path": [
+        "内容提要",
+        "一、免疫反应"
+      ],
+      "heading": "免疫反应",
+      "content": "免疫应答是免疫细胞对抗原识别、自身活化、增殖和分化以及产生效应的过程，可分为三个阶段，即抗原识别阶段、淋巴细胞增殖分化阶段和抗原清除阶段。免疫系统对抗原的适当应答是机体执行免疫防御、自我稳定及免疫监视功能所不可缺少的。免疫系统中任何环节的功能障碍都会导致免疫病理反应。",
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch28-kp-002",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "section_path": [
+        "内容提要",
+        "二、免疫抑制药"
+      ],
+      "heading": "免疫抑制药",
+      "content": "免疫抑制药是对机体的免疫反应具有抑制作用的药物，能抑制免疫细胞的增殖和功能，或影响抗体形成，从而抑制免疫反应。包括：①糖皮质激素类：泼尼松、甲泼尼龙等；②神经钙蛋白抑制药：环孢素、他克莫司等；③抗增殖与抗代谢药：硫唑嘌呤、来氟米特、甲氨蝶呤等；④增殖信号抑制药：西罗莫司等；⑤抗体类：抗淋巴细胞球蛋白等；⑥其他类：雷公藤总苷等。",
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch28-kp-003",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "section_path": [
+        "内容提要",
+        "三、免疫调节药"
+      ],
+      "heading": "免疫调节药",
+      "content": "免疫调节药主要用于增强机体的抗肿瘤作用、抗感染能力，纠正免疫缺陷。包括：①微生物来源的药物：卡介苗；②人或动物免疫系统产物：单克隆抗体、胸腺素、转移因子、白介素、干扰素等；③化学合成药物：左旋咪唑、聚肌胞等；④中药及其他：人参、黄芪等中药的有效成分等。",
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch28-sc-001",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "关于卡介苗的叙述错误的是（）",
+      "options": {
+        "A": "用法包括皮肤划痕接种、瘤内注射、腹腔注射",
+        "B": "可用于肿瘤的辅助治疗",
+        "C": "不良反应较少",
+        "D": "主要用于预防结核病",
+        "E": "可增强多种免疫活性细胞的功能"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "卡介苗不良反应较多，注射局部可见红斑、硬结和溃疡，亦可出现寒战、高热、全身不适等。严重免疫功能低下者，可出现播散性BCG感染。大剂量可降低免疫功能，甚至促进肿瘤的生长。",
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-001",
+        "ch28-kp-002"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        23,
+        28
+      ],
+      "answer_source_lines": [
+        80,
+        80
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-002",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "环孢素主要抑制以下哪种细胞（）",
+      "options": {
+        "A": "NK 细胞",
+        "B": "吞噬细胞",
+        "C": "T 细胞",
+        "D": "B 细胞",
+        "E": "以上都不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "环孢素主要抑制 T 细胞。",
+      "related_kp_ids": [
+        "ch28-kp-002"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        30,
+        32
+      ],
+      "answer_source_lines": [
+        81,
+        81
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-003",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "以下哪个药物不是临床常用的免疫抑制药（）",
+      "options": {
+        "A": "糖皮质激素",
+        "B": "环孢素",
+        "C": "硫唑嘌呤",
+        "D": "白介素",
+        "E": "抗淋巴细胞球蛋白"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "白介素是免疫调节药。",
+      "related_kp_ids": [
+        "ch28-kp-002",
+        "ch28-kp-001",
+        "ch28-kp-003"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        34,
+        35
+      ],
+      "answer_source_lines": [
+        82,
+        82
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-004",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "临床常用的免疫调节药不包括（）",
+      "options": {
+        "A": "白介素",
+        "B": "环孢素",
+        "C": "左旋咪唑",
+        "D": "干扰素",
+        "E": "转移因子"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "环孢素是免疫抑制药。",
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-002",
+        "ch28-kp-001"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        37,
+        38
+      ],
+      "answer_source_lines": [
+        83,
+        83
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-005",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "环孢素是（）",
+      "options": {
+        "A": "免疫调节药",
+        "B": "免疫抑制药",
+        "C": "抗生素",
+        "D": "抗肿瘤药",
+        "E": "抗炎药"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "环孢素是免疫抑制药。",
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-002",
+        "ch28-kp-001"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        40,
+        42
+      ],
+      "answer_source_lines": [
+        84,
+        84
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-006",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "主要抑制巨噬细胞对抗原吞噬和处理的药物是（）",
+      "options": {
+        "A": "环磷酰胺",
+        "B": "地塞米松",
+        "C": "硫唑嘌呤",
+        "D": "环孢素",
+        "E": "抗淋巴细胞球蛋白"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "地塞米松（糖皮质激素）可抑制免疫应答感应期巨噬细胞吞噬和处理抗原的能力。",
+      "related_kp_ids": [
+        "ch28-kp-002",
+        "ch28-kp-001"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        44,
+        45
+      ],
+      "answer_source_lines": [
+        87,
+        87
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-007",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "卡介苗引起的不良反应包括（）",
+      "options": {
+        "A": "尿频尿急",
+        "B": "心动过速",
+        "C": "心动过缓",
+        "D": "白细胞减少",
+        "E": "注射局部可见红斑、硬结和溃疡"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "卡介苗的不良反应包括注射局部可见红斑、硬结和溃疡，亦可出现寒战、高热、全身不适等；严重免疫功能低下者，可出现播散性 BCG 感染；大剂量可降低免疫功能，甚至促进肿瘤的生长。",
+      "related_kp_ids": [],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        47,
+        51
+      ],
+      "answer_source_lines": [
+        89,
+        89
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-008",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "左旋咪唑用于（）",
+      "options": {
+        "A": "血吸虫病",
+        "B": "帕金森病",
+        "C": "心绞痛",
+        "D": "高血压",
+        "E": "先天性免疫缺陷病"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "左旋咪唑可降低免疫缺陷患者感染的发病率。",
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-001",
+        "ch28-kp-002"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        52,
+        54
+      ],
+      "answer_source_lines": [
+        90,
+        90
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-009",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "具有抗病毒作用的免疫调节剂是（）",
+      "options": {
+        "A": "干扰素",
+        "B": "左旋咪唑",
+        "C": "白介素",
+        "D": "卡介苗",
+        "E": "转移因子"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "干扰素是广谱抗病毒药，临床用于病毒感染性疾病。",
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-002",
+        "ch28-kp-001"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        56,
+        58
+      ],
+      "answer_source_lines": [
+        92,
+        92
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-sc-010",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "可促进 B 细胞及 NK 细胞分化增殖的药物是 ( )",
+      "options": {
+        "A": "干扰素",
+        "B": "IL-2",
+        "C": "左旋咪唑",
+        "D": "卡介苗",
+        "E": "转移因子"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "IL-2 可激活 B 细胞产生抗体，增强 NK 细胞的活性。",
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-001",
+        "ch28-kp-002"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        60,
+        62
+      ],
+      "answer_source_lines": [
+        94,
+        94
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-fb-001",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "免疫应答反应分为三期：____、____和 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "感应期 增殖分化期 效应期",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch28-kp-001",
+        "ch28-kp-002",
+        "ch28-kp-003"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        66,
+        66
+      ],
+      "answer_source_lines": [
+        98,
+        98
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-fb-002",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "影响免疫功能的药物按照作用方式不同,可分为 ____ 和 ____ 。",
+      "options": null,
+      "shared_options": null,
+      "answer": "免疫抑制药 免疫调节药",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch28-kp-001",
+        "ch28-kp-002",
+        "ch28-kp-003"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        68,
+        68
+      ],
+      "answer_source_lines": [
+        100,
+        100
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-fb-003",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "免疫抑制药临床常用于 ____ 和 ____ ，免疫调节药临床常用于 ____ 、 ____ 和 ____ 。",
+      "options": null,
+      "shared_options": null,
+      "answer": "器官移植 自身免疫性疾病 免疫缺陷病 慢性感染性疾病 肿瘤的辅助治疗",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-002",
+        "ch28-kp-001"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        70,
+        70
+      ],
+      "answer_source_lines": [
+        102,
+        102
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch28-es-001",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "常用的免疫抑制药和免疫调节药有哪些？",
+      "options": null,
+      "shared_options": null,
+      "answer": "常用的免疫抑制药有神经钙蛋白抑制药，如环孢素；糖皮质激素类，如泼尼松；抗增殖与抗代谢药，如硫唑嘌呤；增殖信号抑制药，如西罗莫司；抗体类，如抗淋巴细胞球蛋白；其他类，如雷公藤总苷。常用的免疫调节药有微生物来源的药物，如卡介苗；人或动物免疫系统产物，如干扰素；化学合成药物，如左旋咪唑；中药及其他，如人参的有效成分。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch28-kp-003",
+        "ch28-kp-002",
+        "ch28-kp-001"
+      ],
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        74,
+        74
+      ],
+      "answer_source_lines": [
+        106,
+        106
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 28,
+      "chapter_title": "第二十八章 影响免疫功能的药物",
+      "question_id": "ch28-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/28_第二十八章_影响免疫功能的药物.md",
+      "source_lines": [
+        74,
+        74
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "常用的免疫抑制药和免疫调节药有哪些？"
+    }
+  ]
+}

@@ -1,0 +1,2368 @@
+{
+  "meta": {
+    "name": "药理学本科期末复习大纲索引与题库配额方案",
+    "version": "2025-aligned",
+    "total_chapters": 43,
+    "lecture_chapters": 27,
+    "self_study_chapters": 16,
+    "lecture_hours": 56.0,
+    "self_study_hours": 18.0,
+    "assessment_blueprint": {
+      "final_exam_format": "闭卷上机考试",
+      "knowledge_ratio": 0.4,
+      "application_ratio": 0.6,
+      "notes": "终结性考核包含知识考察（三基，约40%）与能力考察（分析问题与解决问题，约60%）。"
+    },
+    "chapter_order_note": "严格遵循教学大纲正文与源题库章节顺序：01=药物效应动力学（4学时），02=药物代谢动力学（3学时）。",
+    "quota_summary": {
+      "grand_total": 580,
+      "grand_objective": 477,
+      "grand_subjective": 103,
+      "grand_min_supplements": 106,
+      "lecture": {
+        "chapters": 27,
+        "total": 495,
+        "master": 347,
+        "familiar": 99,
+        "understand": 49,
+        "objective": 408,
+        "subjective": 87,
+        "min_supplements": 80
+      },
+      "self_study": {
+        "chapters": 16,
+        "total": 85,
+        "master": 85,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 69,
+        "subjective": 16,
+        "min_supplements": 26
+      }
+    }
+  },
+  "chapters": [
+    {
+      "syllabus_chapter_num": 0,
+      "code": "00",
+      "title": "绪论",
+      "short_title": "绪论",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        1
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 6,
+        "objective": 4,
+        "subjective": 2,
+        "by_type": {
+          "fill_blank": 2,
+          "single_choice": 4
+        }
+      },
+      "target_quota": {
+        "total": 8,
+        "master": 5,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 7,
+        "subjective": 1,
+        "min_supplements": 3
+      },
+      "master": [
+        "药物、毒物、药理学、药物效应动力学和药物代谢动力学的定义"
+      ],
+      "familiar": [
+        "新药的定义及新药的药理学研究内容"
+      ],
+      "understand": [
+        "药理学学科性质和任务",
+        "药理学发展简史"
+      ],
+      "key_points": [
+        "药物、毒物、药理学、药物效应动力学、药物代谢动力学和新药的定义"
+      ],
+      "difficult_points": [
+        "药物与毒物的辩证关系",
+        "药理学与药物效应动力学和药物代谢动力学的关系"
+      ],
+      "known_bank_gaps": [
+        "新药临床前/临床药理学研究分期与内容题量偏少",
+        "源题库仅6题（4客观+2主观），需补充客观应用与新药研究题"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 1,
+      "code": "01",
+      "title": "药物效应动力学",
+      "short_title": "药物效应动力学",
+      "teaching_mode": "lecture",
+      "hours": 4,
+      "source_chapter_nums": [
+        2
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 65,
+        "objective": 41,
+        "subjective": 24,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 14,
+          "judge": 4,
+          "multiple_choice": 2,
+          "single_choice": 35,
+          "term": 8
+        }
+      },
+      "target_quota": {
+        "total": 34,
+        "master": 24,
+        "familiar": 7,
+        "understand": 3,
+        "objective": 28,
+        "subjective": 6,
+        "min_supplements": 3
+      },
+      "master": [
+        "药效学重要概念：副作用、毒性反应、后遗效应、停药反应、变态反应、超敏反应、特异质反应、效价强度、半数有效量、半数致死量、治疗指数",
+        "激动剂（完全/部分）、拮抗剂（竞争性和非竞争性）的定义及特点"
+      ],
+      "familiar": [
+        "药物作用的两重性、选择性、对症治疗和对因治疗的定义及特点",
+        "不良反应、效能、安全范围的定义",
+        "pD2和pA2的意义",
+        "药物作用的受体机制，受体、配体的概念，药物与受体亲和力和内在活性的特点"
+      ],
+      "understand": [
+        "药物的基本作用",
+        "药物作用的量-效关系",
+        "药物作用的非受体机制、受体的类型、第二信使的种类、受体的调节"
+      ],
+      "key_points": [
+        "药物作用的选择性的定义及特点",
+        "不良反应及各种类型的概念及特点",
+        "评价药物效应强弱和安全性大小的指标的定义及意义",
+        "作用于受体的药物分类及特点"
+      ],
+      "difficult_points": [
+        "药物作用的量-效关系（曲线）",
+        "受体与药物的相互作用（包括三种学说）"
+      ],
+      "known_bank_gaps": [
+        "超敏反应/变态反应与特异质反应的临床病例辨析（A2型）较少",
+        "安全范围与可靠安全指数（LD5/ED95、LD1/ED99）综合应用题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 2,
+      "code": "02",
+      "title": "药物代谢动力学",
+      "short_title": "药物代谢动力学",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        3
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 76,
+        "objective": 60,
+        "subjective": 16,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 11,
+          "judge": 5,
+          "multiple_choice": 5,
+          "single_choice": 50,
+          "term": 4
+        }
+      },
+      "target_quota": {
+        "total": 28,
+        "master": 20,
+        "familiar": 6,
+        "understand": 2,
+        "objective": 23,
+        "subjective": 5,
+        "min_supplements": 4
+      },
+      "master": [
+        "药代动力学重要概念：首关消除、稳态血药浓度、半衰期、生物利用度、表观分布容积、清除率的概念",
+        "药物体内过程的特点及影响因素：不同给药方式（消化道、注射、呼吸道吸入、局部用药）对吸收的影响；影响分布的因素（血浆蛋白结合率、血脑屏障、胎盘屏障、体液pH与解离度）；代谢和排泄及影响因素（药物代谢酶、药酶诱导药、药酶抑制药、肾脏排泄、肝肠循环）",
+        "一级动力学消除的药物血药浓度变化规律"
+      ],
+      "familiar": [
+        "药物跨膜转运的主要方式及特点、跨膜转运影响因素",
+        "零级动力学消除的药物血药浓度变化规律",
+        "多次给药对浓度-时间曲线的影响（负荷剂量）"
+      ],
+      "understand": [
+        "房室模型的概念"
+      ],
+      "key_points": [
+        "药物吸收、分布、代谢、排泄的特点及影响因素",
+        "一级动力学与零级动力学消除的血药浓度变化规律",
+        "半衰期、生物利用度、稳态血药浓度的概念"
+      ],
+      "difficult_points": [
+        "影响药物跨膜转运的因素和规律",
+        "pH对药物吸收和转运的影响",
+        "房室模型的概念"
+      ],
+      "known_bank_gaps": [
+        "首关消除（首关效应）专项考题缺失",
+        "胎盘屏障与妊娠用药分布考点缺失",
+        "肝肠循环临床意义缺失",
+        "负荷剂量与稳态血药浓度计算应用题缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 3,
+      "code": "03",
+      "title": "影响药物效应的因素",
+      "short_title": "影响药物效应的因素",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        4
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 7,
+        "objective": 3,
+        "subjective": 4,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 1,
+          "multiple_choice": 1,
+          "single_choice": 2,
+          "term": 2
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "影响药物作用的药物因素（剂量、剂型、给药途径、给药时间、反复用药、联合用药与药物相互作用）"
+      ],
+      "familiar": [
+        "影响药物作用的机体因素（年龄、性别、遗传因素、病理状态、心理因素等）"
+      ],
+      "understand": [
+        "长期用药引起的机体反应性变化（耐受性、耐药性、依赖性、停药症状）"
+      ],
+      "key_points": [
+        "影响药物作用的药物因素及机体因素"
+      ],
+      "difficult_points": [
+        "影响药物作用的药物因素"
+      ],
+      "known_bank_gaps": [
+        "源题库仅7题（3客观），药物因素（剂型/给药途径/配伍禁忌与协同拮抗）及耐受性/依赖性辨析题不足"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 4,
+      "code": "04",
+      "title": "传出神经系统药理学概论",
+      "short_title": "传出神经系统药理学概论",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        5
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 14,
+        "objective": 11,
+        "subjective": 3,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 2,
+          "judge": 1,
+          "multiple_choice": 1,
+          "single_choice": 9
+        }
+      },
+      "target_quota": {
+        "total": 10,
+        "master": 7,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 8,
+        "subjective": 2,
+        "min_supplements": 2
+      },
+      "master": [
+        "传出神经系统递质，受体的分类、分布及传出神经系统受体效应"
+      ],
+      "familiar": [
+        "去甲肾上腺素和乙酰胆碱的合成和灭活"
+      ],
+      "understand": [
+        "传出神经系统药物的基本作用及其分类"
+      ],
+      "key_points": [
+        "传出神经系统递质，受体的分类、分布及传出神经系统受体效应"
+      ],
+      "difficult_points": [
+        "传出神经系统受体的分类、分布和效应"
+      ],
+      "known_bank_gaps": [
+        "α1/α2与β1/β2/β3受体亚型分布及生理效应专项选择题偏少",
+        "递质代谢（MAO/COMT/AChE）与突触前摄取1/摄取2对比题较少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 5,
+      "code": "05",
+      "title": "拟胆碱药和抗胆碱药",
+      "short_title": "拟胆碱药和抗胆碱药",
+      "teaching_mode": "lecture",
+      "hours": 4,
+      "source_chapter_nums": [
+        6
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 58,
+        "objective": 43,
+        "subjective": 15,
+        "by_type": {
+          "essay": 7,
+          "fill_blank": 8,
+          "judge": 4,
+          "multiple_choice": 2,
+          "single_choice": 37
+        }
+      },
+      "target_quota": {
+        "total": 33,
+        "master": 23,
+        "familiar": 7,
+        "understand": 3,
+        "objective": 27,
+        "subjective": 6,
+        "min_supplements": 3
+      },
+      "master": [
+        "毛果芸香碱的作用机制、药理作用、临床应用",
+        "易逆性抗胆碱酯酶药的作用机制及药理作用",
+        "新斯的明临床应用",
+        "阿托品的作用机制、药理作用、临床应用、不良反应及中毒解救"
+      ],
+      "familiar": [
+        "乙酰胆碱（ACh）的药理作用",
+        "有机磷酸酯类中毒的机制、急性中毒的表现及其防治",
+        "碘解磷定的药理作用、机制及临床应用",
+        "山莨菪碱和东莨菪碱的作用特点和临床应用",
+        "除极化型肌松药和非除极化型肌松药的作用机制"
+      ],
+      "understand": [
+        "毛果芸香碱的应用注意事项",
+        "常用易逆性胆碱酯酶抑制药的特点",
+        "人工合成解痉药和扩瞳药的特点"
+      ],
+      "key_points": [
+        "毛果芸香碱药理作用及临床应用",
+        "易逆性抗胆碱酯酶药的药理作用、机制和临床应用",
+        "有机磷酸酯类中毒的机制、急性中毒表现及其防治",
+        "胆碱酯酶复活药的药理作用、机制和临床应用",
+        "阿托品的药理作用、临床应用及不良反应"
+      ],
+      "difficult_points": [
+        "眼的结构与毛果芸香碱的作用机制",
+        "胆碱酯酶复活药的作用机制",
+        "除极化型与非除极化型肌松药的作用机制"
+      ],
+      "known_bank_gaps": [
+        "有机磷中毒“老化”机制及阿托品与碘解磷定联用病例分析题（A2型）需加强",
+        "除极化型（琥珀胆碱）不能用新斯的明解救的机制应用题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 6,
+      "code": "06",
+      "title": "肾上腺素受体激动药与拮抗药",
+      "short_title": "肾上腺素受体激动药与拮抗药",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        7
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 62,
+        "objective": 48,
+        "subjective": 14,
+        "by_type": {
+          "essay": 6,
+          "fill_blank": 8,
+          "judge": 3,
+          "multiple_choice": 3,
+          "single_choice": 42
+        }
+      },
+      "target_quota": {
+        "total": 27,
+        "master": 19,
+        "familiar": 6,
+        "understand": 2,
+        "objective": 22,
+        "subjective": 5,
+        "min_supplements": 3
+      },
+      "master": [
+        "去甲肾上腺素、肾上腺素、多巴胺和异丙肾上腺素的药理作用、作用机制、临床应用及不良反应",
+        "酚妥拉明的药理作用及临床应用",
+        "β肾上腺素受体拮抗剂的药理作用及不良反应"
+      ],
+      "familiar": [
+        "间羟胺的作用特点及临床应用",
+        "麻黄碱的药理作用、临床应用、主要不良反应及禁忌证",
+        "肾上腺素作用的翻转概念"
+      ],
+      "understand": [
+        "肾上腺素受体激动剂的构效关系及分类",
+        "去氧肾上腺素的临床应用",
+        "多巴酚丁胺的作用特点",
+        "β肾上腺素受体拮抗剂的分类"
+      ],
+      "key_points": [
+        "去甲肾上腺素、肾上腺素、多巴胺和异丙肾上腺素的药理作用、机制、临床应用及不良反应",
+        "酚妥拉明的药理作用及临床应用",
+        "β肾上腺素受体拮抗剂的药理作用及不良反应"
+      ],
+      "difficult_points": [
+        "肾上腺素受体激动剂的构效关系及分类",
+        "肾上腺素治疗过敏性休克的作用机制",
+        "肾上腺素作用翻转的概念"
+      ],
+      "known_bank_gaps": [
+        "多巴胺低/中/高剂量受体选择性临床病例题偏少",
+        "β受体拮抗药“内在拟交感活性/膜稳定作用”及支气管哮喘禁用情境应用题可补强"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 7,
+      "code": "07",
+      "title": "中枢神经系统递质及其受体",
+      "short_title": "中枢神经系统递质及其受体",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        8
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 13,
+        "objective": 10,
+        "subjective": 3,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 2,
+          "multiple_choice": 3,
+          "single_choice": 7
+        }
+      },
+      "target_quota": {
+        "total": 4,
+        "master": 4,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 3,
+        "subjective": 1,
+        "min_supplements": 1
+      },
+      "master": [
+        "中枢神经系统受体的分布及功能"
+      ],
+      "familiar": [
+        "中枢神经递质的基本类型（ACh、DA、NA、5-HT、GABA、谷氨酸、神经肽等）"
+      ],
+      "understand": [
+        "相关神经系统疾病的发病机制及治疗药物的作用"
+      ],
+      "key_points": [
+        "中枢神经系统受体的分布及功能",
+        "中枢神经递质的基本类型"
+      ],
+      "difficult_points": [
+        "中枢神经系统受体的分布及功能"
+      ],
+      "known_bank_gaps": [
+        "GABA受体（GABAA氯通道与GABAB）及谷氨酸NMDA受体功能应用题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 8,
+      "code": "08",
+      "title": "局部麻醉药",
+      "short_title": "局部麻醉药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        9
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 49,
+        "objective": 36,
+        "subjective": 13,
+        "by_type": {
+          "essay": 8,
+          "fill_blank": 5,
+          "judge": 4,
+          "multiple_choice": 8,
+          "single_choice": 24
+        }
+      },
+      "target_quota": {
+        "total": 6,
+        "master": 6,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 5,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "局部麻醉药的分类（酯类与酰胺类）",
+        "普鲁卡因、利多卡因的临床应用和不良反应",
+        "丁卡因、阿替卡因、甲哌卡因、罗哌卡因的临床应用"
+      ],
+      "familiar": [
+        "局部麻醉药的作用机制（阻断电压门控Na+通道）及体内过程"
+      ],
+      "understand": [
+        "影响局麻药药理作用的因素",
+        "其他局部麻醉药（布比卡因、左旋布比卡因等）"
+      ],
+      "key_points": [
+        "局部麻醉药的概念，常见局麻药的药理作用、作用机制、临床应用及其不良反应"
+      ],
+      "difficult_points": [
+        "局部麻醉药的分类、构效关系"
+      ],
+      "known_bank_gaps": [
+        "阿替卡因、甲哌卡因（大纲明确要求掌握）在源题库中完全缺失",
+        "源题库第9章含大量全身麻醉药题，须严格筛选聚焦大纲局部麻醉药考点"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 9,
+      "code": "09",
+      "title": "镇静催眠药",
+      "short_title": "镇静催眠药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        10
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 29,
+        "objective": 23,
+        "subjective": 6,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 4,
+          "judge": 2,
+          "single_choice": 21
+        }
+      },
+      "target_quota": {
+        "total": 17,
+        "master": 12,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 14,
+        "subjective": 3,
+        "min_supplements": 3
+      },
+      "master": [
+        "以地西泮为代表的苯二氮䓬类药物的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "巴比妥类药物的作用特点及与苯二氮䓬类药物的比较",
+        "非苯二氮䓬类药物（唑吡坦、扎来普隆、佐匹克隆等）的药理作用、作用机制及临床应用"
+      ],
+      "understand": [
+        "生理性睡眠的特点",
+        "镇静催眠药的分类",
+        "水合氯醛及新型镇静催眠药物的作用及用途"
+      ],
+      "key_points": [
+        "以地西泮为代表的苯二氮䓬类药物的药理作用、作用机制、临床应用和主要不良反应",
+        "巴比妥类药物的作用特点及与苯二氮䓬类药物的比较",
+        "非苯二氮䓬类药物的药理作用、作用机制及临床应用"
+      ],
+      "difficult_points": [
+        "生理性睡眠的特点及停药反跳形成的原因"
+      ],
+      "known_bank_gaps": [
+        "非苯二氮䓬类镇静催眠药（唑吡坦、扎来普隆、佐匹克隆）在源题库完全缺失",
+        "苯二氮䓬类中毒特异性拮抗药氟马西尼临床解救应用题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 10,
+      "code": "10",
+      "title": "抗癫痫药和抗惊厥药",
+      "short_title": "抗癫痫药和抗惊厥药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        11
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 26,
+        "objective": 20,
+        "subjective": 6,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 4,
+          "multiple_choice": 1,
+          "single_choice": 19
+        }
+      },
+      "target_quota": {
+        "total": 6,
+        "master": 6,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 5,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "苯妥英钠的药理作用、临床应用及不良反应",
+        "卡马西平的药理作用、作用机制及临床应用",
+        "苯巴比妥、扑米酮和乙琥胺的临床应用和不良反应",
+        "丙戊酸钠的作用机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "拉莫三嗪的药理作用和临床应用",
+        "硫酸镁的药理作用、机制和临床应用"
+      ],
+      "understand": [
+        "其他新型抗癫痫药物的作用特点",
+        "各类癫痫治疗用药的选择"
+      ],
+      "key_points": [
+        "苯妥英钠、卡马西平、苯巴比妥、扑米酮、乙琥胺、丙戊酸钠的临床应用及不良反应",
+        "拉莫三嗪与硫酸镁的药理作用及临床应用"
+      ],
+      "difficult_points": [
+        "各类抗癫痫药物的作用机制"
+      ],
+      "known_bank_gaps": [
+        "拉莫三嗪与硫酸镁（给药途径决定作用差异、过量用钙剂解救）在源题库缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 11,
+      "code": "11",
+      "title": "治疗精神障碍的药物",
+      "short_title": "治疗精神障碍的药物",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        12
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 42,
+        "objective": 34,
+        "subjective": 8,
+        "by_type": {
+          "essay": 3,
+          "fill_blank": 5,
+          "judge": 2,
+          "multiple_choice": 3,
+          "single_choice": 29
+        }
+      },
+      "target_quota": {
+        "total": 25,
+        "master": 17,
+        "familiar": 6,
+        "understand": 2,
+        "objective": 21,
+        "subjective": 4,
+        "min_supplements": 3
+      },
+      "master": [
+        "氯丙嗪的药理作用、作用机制、临床应用和不良反应",
+        "抗抑郁药（丙米嗪、氟西汀等）的药理作用及机制、临床应用和不良反应",
+        "抗躁狂药（碳酸锂）的药理作用及机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "其他非典型抗精神病药（氯氮平、奥氮平、利培酮、齐拉西酮、阿立哌唑）的药理作用及机制、临床应用及不良反应"
+      ],
+      "understand": [
+        "治疗精神障碍药物的分类",
+        "其他抗精神失常药物的作用特点"
+      ],
+      "key_points": [
+        "氯丙嗪的药理作用、作用机制、临床应用和不良反应",
+        "丙米嗪、氯氮平和氟西汀的药理作用、作用机制、临床应用和不良反应",
+        "碳酸锂的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "中枢神经系统的多巴胺通路及其生理功能"
+      ],
+      "known_bank_gaps": [
+        "非典型抗精神病药（氯氮平致粒细胞缺乏、奥氮平、利培酮等5-HT2A/D2双阻断机制）在源题库缺失",
+        "SSRI（氟西汀）与三环类（丙米嗪）不良反应对比应用题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 12,
+      "code": "12",
+      "title": "镇痛药",
+      "short_title": "镇痛药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        13
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 56,
+        "objective": 45,
+        "subjective": 11,
+        "by_type": {
+          "essay": 3,
+          "fill_blank": 8,
+          "judge": 1,
+          "multiple_choice": 1,
+          "single_choice": 43
+        }
+      },
+      "target_quota": {
+        "total": 18,
+        "master": 13,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 15,
+        "subjective": 3,
+        "min_supplements": 2
+      },
+      "master": [
+        "吗啡的药理作用、作用机制、临床应用及不良反应",
+        "哌替啶的药理作用、临床应用及不良反应"
+      ],
+      "familiar": [
+        "芬太尼的药理作用和临床应用",
+        "纳洛酮的药理作用和临床应用"
+      ],
+      "understand": [
+        "阿片受体亚型、分布、效应",
+        "可待因、喷他佐辛、美沙酮、罗通定的作用特点"
+      ],
+      "key_points": [
+        "吗啡的药理作用、作用机制、临床应用及不良反应",
+        "哌替啶的药理作用、临床应用及不良反应",
+        "芬太尼与纳洛酮的药理作用和临床应用"
+      ],
+      "difficult_points": [
+        "阿片受体亚型、分布、效应"
+      ],
+      "known_bank_gaps": [
+        "吗啡治疗心源性哮喘机制与禁用支气管哮喘/颅脑外伤的病例分析题可加强",
+        "阿片受体部分激动药（喷他佐辛）与拮抗药（纳洛酮）临床应用对比题较少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 13,
+      "code": "13",
+      "title": "解热镇痛抗炎药和抗痛风药",
+      "short_title": "解热镇痛抗炎药和抗痛风药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        14
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 32,
+        "objective": 19,
+        "subjective": 13,
+        "by_type": {
+          "essay": 6,
+          "fill_blank": 7,
+          "judge": 2,
+          "multiple_choice": 2,
+          "single_choice": 15
+        }
+      },
+      "target_quota": {
+        "total": 18,
+        "master": 13,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 15,
+        "subjective": 3,
+        "min_supplements": 3
+      },
+      "master": [
+        "解热镇痛抗炎药的共同作用机制（抑制COX、减少PG合成）",
+        "阿司匹林、对乙酰氨基酚的药理作用、临床应用和不良反应"
+      ],
+      "familiar": [
+        "布洛芬和塞来昔布的药理作用及机制、临床应用和不良反应"
+      ],
+      "understand": [
+        "保泰松、吲哚美辛等解热镇痛抗炎药的作用特点",
+        "抗痛风药（秋水仙碱、别嘌醇、丙磺舒等，自学）"
+      ],
+      "key_points": [
+        "阿司匹林、对乙酰氨基酚和布洛芬的药理作用、作用机制、临床应用和不良反应",
+        "塞来昔布的药理作用及机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "解热镇痛抗炎药的共性及作用特点和机制"
+      ],
+      "known_bank_gaps": [
+        "布洛芬及抗痛风药（秋水仙碱、别嘌醇、丙磺舒）在源题库缺失",
+        "对乙酰氨基酚过量肝坏死（N-乙酰半胱氨酸解救）与阿司匹林瑞夷综合征/阿司匹林哮喘病例题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 14,
+      "code": "14",
+      "title": "治疗中枢神经系统退行性疾病的药物",
+      "short_title": "治疗中枢神经系统退行性疾病的药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        15
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 4,
+        "objective": 4,
+        "subjective": 0,
+        "by_type": {
+          "single_choice": 4
+        }
+      },
+      "target_quota": {
+        "total": 6,
+        "master": 6,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 5,
+        "subjective": 1,
+        "min_supplements": 3
+      },
+      "master": [
+        "拟多巴胺药（左旋多巴等）的药理作用及机制、临床应用及不良反应",
+        "左旋多巴增效药司来吉兰、恩他卡朋的药理作用、机制及临床应用"
+      ],
+      "familiar": [
+        "多巴胺受体激动药和抗胆碱药的临床应用",
+        "治疗阿尔茨海默病药他克林、美金刚的作用机制、临床应用"
+      ],
+      "understand": [
+        "抗胆碱药的临床应用和其他治疗帕金森病的药物"
+      ],
+      "key_points": [
+        "拟多巴胺药及左旋多巴增效药（司来吉兰、恩他卡朋）的药理作用、机制及临床应用",
+        "他克林、美金刚的作用机制、临床应用"
+      ],
+      "difficult_points": [
+        "左旋多巴的药理作用及机制",
+        "司来吉兰、恩他卡朋、他克林、美金刚的作用机制"
+      ],
+      "known_bank_gaps": [
+        "源题库仅4道单选题且无主观题；司来吉兰（MAO-B抑制）、恩他卡朋（COMT抑制）、他克林/多奈哌齐、美金刚（NMDA受体拮抗）全部缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 15,
+      "code": "15",
+      "title": "利尿药和脱水药",
+      "short_title": "利尿药和脱水药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        16
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 36,
+        "objective": 24,
+        "subjective": 12,
+        "by_type": {
+          "essay": 8,
+          "fill_blank": 4,
+          "multiple_choice": 2,
+          "single_choice": 22
+        }
+      },
+      "target_quota": {
+        "total": 17,
+        "master": 12,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 14,
+        "subjective": 3,
+        "min_supplements": 2
+      },
+      "master": [
+        "呋塞米、氢氯噻嗪和螺内酯的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "乙酰唑胺的药理作用、作用机制、临床应用和不良反应",
+        "甘露醇的药理作用、作用机制及临床应用"
+      ],
+      "understand": [
+        "肾脏的泌尿生理、尿液的形成过程和药物作用的环节",
+        "利尿药的概念、分类"
+      ],
+      "key_points": [
+        "呋塞米、氢氯噻嗪、螺内酯和乙酰唑胺的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "肾脏的泌尿生理、尿液的形成过程和药物作用的环节"
+      ],
+      "known_bank_gaps": [
+        "各类利尿药对血钾/血钙/尿酸/血糖的综合代谢影响对比病例题（A2型）需补强"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 16,
+      "code": "16",
+      "title": "抗高血压药",
+      "short_title": "抗高血压药",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        17
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 46,
+        "objective": 33,
+        "subjective": 13,
+        "by_type": {
+          "essay": 5,
+          "fill_blank": 8,
+          "judge": 2,
+          "multiple_choice": 1,
+          "single_choice": 30
+        }
+      },
+      "target_quota": {
+        "total": 26,
+        "master": 18,
+        "familiar": 5,
+        "understand": 3,
+        "objective": 21,
+        "subjective": 5,
+        "min_supplements": 3
+      },
+      "master": [
+        "利尿药降压作用机制和临床应用",
+        "钙通道阻滞剂临床应用",
+        "β肾上腺素受体拮抗药及血管紧张素Ⅱ受体拮抗药（ARB）药理作用、作用机制和临床应用",
+        "血管紧张素转化酶抑制药（ACEI）的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "α受体拮抗药（哌唑嗪等）的药理和临床应用"
+      ],
+      "understand": [
+        "抗高血压药的分类",
+        "抗高血压药选药和联合用药原则",
+        "可乐定和硝普钠的药理作用、临床应用和不良反应"
+      ],
+      "key_points": [
+        "利尿药、ACEI、ARB（AT1拮抗药）、β受体拮抗药、α受体拮抗药和钙通道阻滞剂的降压作用特点、机制及临床应用"
+      ],
+      "difficult_points": [
+        "抗高血压药的作用机制"
+      ],
+      "known_bank_gaps": [
+        "合并症个体化选药（高血压伴糖尿病/肾病/哮喘/痛风/心绞痛/妊娠）及ACEI干咳换ARB病例题需补充"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 17,
+      "code": "17",
+      "title": "调血脂药与抗动脉粥样硬化药",
+      "short_title": "调血脂药与抗动脉粥样硬化药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        18
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 13,
+        "objective": 10,
+        "subjective": 3,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 2,
+          "multiple_choice": 2,
+          "single_choice": 8
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 1
+      },
+      "master": [
+        "他汀类药物的药理作用、作用机制、临床应用和不良反应",
+        "贝特类药物的药理作用和作用机制"
+      ],
+      "familiar": [
+        "考来烯胺、依折麦布、普罗布考的药理作用和应用"
+      ],
+      "understand": [
+        "烟酸、多烯脂肪酸类的临床用途"
+      ],
+      "key_points": [
+        "他汀类药物的药理作用、机制、临床应用和不良反应",
+        "贝特类药物的药理作用和机制"
+      ],
+      "difficult_points": [
+        "高血脂及高脂蛋白血症的概念",
+        "调血脂药的作用机制"
+      ],
+      "known_bank_gaps": [
+        "依折麦布（抑制肠道NPC1L1胆固醇吸收）在源题库缺失",
+        "他汀与贝特联用横纹肌溶解风险病例题偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 18,
+      "code": "18",
+      "title": "抗心绞痛药",
+      "short_title": "抗心绞痛药",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        19
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 30,
+        "objective": 21,
+        "subjective": 9,
+        "by_type": {
+          "essay": 4,
+          "fill_blank": 5,
+          "judge": 1,
+          "single_choice": 20
+        }
+      },
+      "target_quota": {
+        "total": 10,
+        "master": 7,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 8,
+        "subjective": 2,
+        "min_supplements": 1
+      },
+      "master": [
+        "硝酸酯类药理作用、作用机制、临床应用和不良反应",
+        "β肾上腺素受体拮抗药的临床应用",
+        "钙通道阻滞剂的药理作用和临床应用"
+      ],
+      "familiar": [
+        "硝酸甘油和普萘洛尔合用的优缺点"
+      ],
+      "understand": [
+        "心绞痛的发生基础及心绞痛的临床分类，药物作用的机制"
+      ],
+      "key_points": [
+        "硝酸酯类、β受体拮抗药和钙通道阻滞剂的药理作用、机制、临床应用与不良反应"
+      ],
+      "difficult_points": [
+        "心绞痛的发生基础及临床分类",
+        "硝酸酯类扩血管和抗心绞痛的机制"
+      ],
+      "known_bank_gaps": [
+        "变异型心绞痛首选钙通道阻滞剂、禁用普萘洛尔的病例辨析题可补充"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 19,
+      "code": "19",
+      "title": "抗心律失常药",
+      "short_title": "抗心律失常药",
+      "teaching_mode": "self_study",
+      "hours": 2,
+      "source_chapter_nums": [
+        20
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 23,
+        "objective": 16,
+        "subjective": 7,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 5,
+          "multiple_choice": 1,
+          "single_choice": 15
+        }
+      },
+      "target_quota": {
+        "total": 7,
+        "master": 7,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 6,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "心律失常发生的机制",
+        "抗心律失常药物作用机制",
+        "常见类型心律失常的选药"
+      ],
+      "familiar": [
+        "常见抗心律失常药的分类（Ⅰa/Ⅰb/Ⅰc/Ⅱ/Ⅲ/Ⅳ类）及其代表药物的药理作用、临床应用和不良反应"
+      ],
+      "understand": [
+        "心肌的电生理"
+      ],
+      "key_points": [
+        "心律失常发生的机制",
+        "抗心律失常药物的分类、作用机制",
+        "常见类型心律失常的选药"
+      ],
+      "difficult_points": [
+        "心肌的电生理",
+        "心律失常发生的机制",
+        "抗心律失常药物作用机制"
+      ],
+      "known_bank_gaps": [
+        "Ⅰc类（普罗帕酮）及腺苷（阵发性室上速首选）在源题库缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 20,
+      "code": "20",
+      "title": "抗心力衰竭药",
+      "short_title": "抗心力衰竭药",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        21
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 55,
+        "objective": 40,
+        "subjective": 15,
+        "by_type": {
+          "essay": 6,
+          "fill_blank": 9,
+          "judge": 1,
+          "single_choice": 39
+        }
+      },
+      "target_quota": {
+        "total": 26,
+        "master": 18,
+        "familiar": 5,
+        "understand": 3,
+        "objective": 21,
+        "subjective": 5,
+        "min_supplements": 4
+      },
+      "master": [
+        "血管紧张素Ⅰ转化酶抑制药（ACEI）与血管紧张素受体拮抗药（ARB）的药理作用及机制、临床应用及不良反应",
+        "β受体拮抗药治疗心衰的药理作用及机制、临床应用和不良反应",
+        "利尿药的临床应用及不良反应",
+        "强心苷类药物的药理作用、作用机制、临床应用、不良反应及防治"
+      ],
+      "familiar": [
+        "醛固酮受体拮抗药的药理作用及机制"
+      ],
+      "understand": [
+        "治疗CHF药物的分类",
+        "心力衰竭的基本病理生理和选药原则",
+        "血管扩张药、非苷类正性肌力药及钙通道阻滞剂在CHF的作用及应用",
+        "血管紧张素受体脑啡肽酶抑制剂（ARNI）、If通道抑制剂（伊伐布雷定）的药理作用及临床应用"
+      ],
+      "key_points": [
+        "ACEI/ARB、β受体拮抗药、利尿药和强心苷类药物抗心衰的药理作用、机制、临床应用与不良反应防治"
+      ],
+      "difficult_points": [
+        "心衰时的心肌结构和功能变化",
+        "地高辛、ACEI和β受体拮抗药抗慢性心功能不全的机制"
+      ],
+      "known_bank_gaps": [
+        "ARB（氯沙坦/缬沙坦）、ARNI（沙库巴曲缬沙坦）及If通道抑制剂（伊伐布雷定）在源题库缺失",
+        "β受体拮抗药“小剂量起始、逐步滴定”改善心肌重构的应用题不足"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 21,
+      "code": "21",
+      "title": "影响自体活性物质的药物",
+      "short_title": "影响自体活性物质的药物",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        22
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 8,
+        "objective": 6,
+        "subjective": 2,
+        "by_type": {
+          "fill_blank": 2,
+          "single_choice": 6
+        }
+      },
+      "target_quota": {
+        "total": 9,
+        "master": 6,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 8,
+        "subjective": 1,
+        "min_supplements": 3
+      },
+      "master": [
+        "组胺H1受体拮抗药（氯苯那敏、氯雷他定）和H2受体拮抗药（雷尼替丁）的药理作用和临床应用"
+      ],
+      "familiar": [
+        "组胺的生理作用与受体分型"
+      ],
+      "understand": [
+        "组胺H1和H2受体的分布及组胺与变态反应、胃酸分泌的关系"
+      ],
+      "key_points": [
+        "组胺H1受体拮抗药（氯苯那敏和氯雷他定）和H2受体拮抗药（雷尼替丁）的药理作用和临床应用"
+      ],
+      "difficult_points": [
+        "组胺的生理作用与受体分型"
+      ],
+      "known_bank_gaps": [
+        "源题库仅8题；二代无镇静H1拮抗药（氯雷他定）及雷尼替丁专项考题缺失，第一代与第二代H1拮抗药中枢镇静对比缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 22,
+      "code": "22",
+      "title": "肾上腺皮质激素类药物",
+      "short_title": "肾上腺皮质激素类药物",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        23
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 25,
+        "objective": 18,
+        "subjective": 7,
+        "by_type": {
+          "essay": 5,
+          "fill_blank": 2,
+          "multiple_choice": 1,
+          "single_choice": 17
+        }
+      },
+      "target_quota": {
+        "total": 24,
+        "master": 17,
+        "familiar": 5,
+        "understand": 2,
+        "objective": 20,
+        "subjective": 4,
+        "min_supplements": 4
+      },
+      "master": [
+        "糖皮质激素的药理作用及机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "糖皮质激素的生理作用",
+        "下丘脑-垂体-肾上腺皮质轴（HPA轴）的调节"
+      ],
+      "understand": [
+        "促肾上腺皮质激素（ACTH）和盐皮质激素的作用和用途"
+      ],
+      "key_points": [
+        "糖皮质激素的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "糖皮质激素的药理作用机制和不良反应"
+      ],
+      "known_bank_gaps": [
+        "源题库仅18道客观题，需补充糖皮质激素四大抗作用病例应用、隔日疗法/逐渐减量停药防肾上腺皮质萎缩及ACTH考点"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 23,
+      "code": "23",
+      "title": "胰岛素及降血糖药",
+      "short_title": "胰岛素及降血糖药",
+      "teaching_mode": "lecture",
+      "hours": 1.5,
+      "source_chapter_nums": [
+        24
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 16,
+        "objective": 10,
+        "subjective": 6,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 4,
+          "single_choice": 10
+        }
+      },
+      "target_quota": {
+        "total": 16,
+        "master": 11,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 13,
+        "subjective": 3,
+        "min_supplements": 5
+      },
+      "master": [
+        "胰岛素的药理作用、作用机制、临床应用和不良反应",
+        "磺酰脲类、双胍类口服降糖药、α-葡萄糖苷酶抑制药的作用机制、临床应用和不良反应",
+        "GLP-1受体激动药、DPP-4抑制药的作用机制、临床应用"
+      ],
+      "familiar": [
+        "胰岛素增敏剂罗格列酮及其他降血糖药的作用机制、临床应用和不良反应"
+      ],
+      "understand": [
+        "新型降血糖药物（SGLT-2抑制药等）",
+        "胰岛素制剂分类"
+      ],
+      "key_points": [
+        "胰岛素及磺酰脲类、双胍类、α-葡萄糖苷酶抑制药、罗格列酮的作用机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "磺酰脲类的降糖机制"
+      ],
+      "known_bank_gaps": [
+        "GLP-1受体激动药（利拉鲁肽/司美格鲁肽）与DPP-4抑制药（西格列汀）为大纲明确掌握项但在源题库完全缺失",
+        "噻唑烷二酮类（罗格列酮）及SGLT-2抑制药在源题库缺失",
+        "源题库仅10客观题，须补充≥5道"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 24,
+      "code": "24",
+      "title": "甲状腺激素与抗甲状腺药",
+      "short_title": "甲状腺激素与抗甲状腺药",
+      "teaching_mode": "lecture",
+      "hours": 1.5,
+      "source_chapter_nums": [
+        25
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 16,
+        "objective": 11,
+        "subjective": 5,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 3,
+          "multiple_choice": 1,
+          "single_choice": 10
+        }
+      },
+      "target_quota": {
+        "total": 14,
+        "master": 10,
+        "familiar": 3,
+        "understand": 1,
+        "objective": 12,
+        "subjective": 2,
+        "min_supplements": 3
+      },
+      "master": [
+        "硫脲类抗甲状腺药的临床应用和不良反应",
+        "甲状腺激素的药理作用、临床应用和不良反应"
+      ],
+      "familiar": [
+        "碘及碘化物的临床应用及不良反应",
+        "β受体拮抗剂、放射性碘的临床应用和不良反应"
+      ],
+      "understand": [
+        "甲状腺激素的分类、合成、储存、分泌与调节"
+      ],
+      "key_points": [
+        "硫脲类抗甲状腺药的药理作用特点"
+      ],
+      "difficult_points": [
+        "碘及碘化物的作用及应用注意事项"
+      ],
+      "known_bank_gaps": [
+        "放射性碘（131I）及β受体拮抗药（普萘洛尔控制甲亢症状与甲状腺危象）在源题库缺失",
+        "小剂量补碘 vs 大剂量抗甲状腺（术前准备/甲状腺危象）对比应用题需补强"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 25,
+      "code": "25",
+      "title": "性激素类和生殖系统药物",
+      "short_title": "性激素类和生殖系统药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        26
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 18,
+        "objective": 14,
+        "subjective": 4,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 2,
+          "single_choice": 14
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 1
+      },
+      "master": [
+        "缩宫素和麦角新碱的药理作用、临床应用、不良反应和禁忌证"
+      ],
+      "familiar": [
+        "麦角胺的药理作用和应用",
+        "前列腺素、垂体后叶素的药理作用和临床应用"
+      ],
+      "understand": [
+        "其他子宫兴奋药和抑制药的作用和用途"
+      ],
+      "key_points": [
+        "缩宫素和麦角新碱的药理作用、临床用途及不良反应"
+      ],
+      "difficult_points": [
+        "影响缩宫素和麦角新碱作用的因素"
+      ],
+      "known_bank_gaps": [
+        "缩宫素（小剂量催产引产 vs 大剂量产后止血）与麦角新碱（禁用于催产引产）对比病例题需精选或补充"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 26,
+      "code": "26",
+      "title": "治疗骨质疏松的药物",
+      "short_title": "治疗骨质疏松的药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        27
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 9,
+        "objective": 3,
+        "subjective": 6,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 4,
+          "single_choice": 3
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "双膦酸盐类及重组人甲状旁腺激素（特立帕肽）的作用、用途及不良反应"
+      ],
+      "familiar": [
+        "雌激素、选择性雌激素受体调节剂（雷洛昔芬）、降钙素、活性维生素D和钙剂在防治骨质疏松中的作用"
+      ],
+      "understand": [
+        "雷奈酸锶、维生素K2、地诺单抗、罗莫佐单抗等在骨质疏松防治中的应用"
+      ],
+      "key_points": [
+        "双膦酸盐类及重组人甲状旁腺激素的作用、用途及不良反应",
+        "雌激素、SERM、降钙素、活性维生素D与钙剂的作用"
+      ],
+      "difficult_points": [
+        "双膦酸盐类及重组人甲状旁腺激素的作用"
+      ],
+      "known_bank_gaps": [
+        "源题库仅3道客观题；重组人甲状旁腺激素（特立帕肽间歇小剂量促骨形成）及双膦酸盐服药注意事项/食管刺激在源题库缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 27,
+      "code": "27",
+      "title": "影响免疫功能的药物",
+      "short_title": "影响免疫功能的药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        28
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 14,
+        "objective": 10,
+        "subjective": 4,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 3,
+          "single_choice": 10
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 1
+      },
+      "master": [
+        "常见免疫抑制剂（环孢素、他克莫司等）及免疫增强剂的药理作用、临床用途及主要不良反应"
+      ],
+      "familiar": [
+        "免疫抑制剂及免疫增强剂的分类"
+      ],
+      "understand": [
+        "免疫应答的病理生理基础"
+      ],
+      "key_points": [
+        "常见免疫抑制剂及免疫增强剂的药理作用、临床用途及主要不良反应",
+        "免疫抑制剂及免疫增强剂的分类"
+      ],
+      "difficult_points": [
+        "常见免疫抑制剂及免疫增强剂的药理作用"
+      ],
+      "known_bank_gaps": [
+        "他克莫司及免疫增强剂（干扰素、白介素-2、胸腺肽等）在源题库覆盖不足"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 28,
+      "code": "28",
+      "title": "呼吸系统药物",
+      "short_title": "呼吸系统药物",
+      "teaching_mode": "self_study",
+      "hours": 1.5,
+      "source_chapter_nums": [
+        29
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 13,
+        "objective": 12,
+        "subjective": 1,
+        "by_type": {
+          "essay": 1,
+          "single_choice": 12
+        }
+      },
+      "target_quota": {
+        "total": 6,
+        "master": 6,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 5,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "以沙丁胺醇、特布他林为代表的选择性β2受体激动药和肾上腺皮质激素的平喘作用及特点、临床应用和主要不良反应",
+        "以可待因为代表的中枢性镇咳药和以那可汀为代表的外周性镇咳药的作用机制及临床应用"
+      ],
+      "familiar": [
+        "氨茶碱、异丙托溴铵、噻托溴铵和色甘酸钠的药理作用、作用机制和临床应用",
+        "祛痰药溴己新、乙酰半胱氨酸的作用机制及临床应用"
+      ],
+      "understand": [
+        "哮喘的发病机制及药物作用环节",
+        "其他治疗哮喘药物"
+      ],
+      "key_points": [
+        "β2受体激动药和肾上腺皮质激素的平喘作用特点、临床应用和主要不良反应"
+      ],
+      "difficult_points": [
+        "氨茶碱的平喘作用机制"
+      ],
+      "known_bank_gaps": [
+        "吸入性糖皮质激素（布地奈德/倍氯米松及口腔念珠菌感染预防）、那可汀与噻托溴铵在源题库缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 29,
+      "code": "29",
+      "title": "消化系统药物",
+      "short_title": "消化系统药物",
+      "teaching_mode": "self_study",
+      "hours": 1.5,
+      "source_chapter_nums": [
+        30
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 32,
+        "objective": 21,
+        "subjective": 11,
+        "by_type": {
+          "essay": 3,
+          "fill_blank": 6,
+          "judge": 4,
+          "multiple_choice": 6,
+          "single_choice": 11,
+          "term": 2
+        }
+      },
+      "target_quota": {
+        "total": 6,
+        "master": 6,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 5,
+        "subjective": 1,
+        "min_supplements": 1
+      },
+      "master": [
+        "质子泵抑制药（奥美拉唑等）、雷尼替丁的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "抗酸药、H2受体阻断药、根治幽门螺杆菌药、胃黏膜保护药的临床应用",
+        "止吐药物的分类和临床应用"
+      ],
+      "understand": [
+        "M胆碱受体阻断药、胃泌素受体阻断药抑制胃酸分泌的机制",
+        "消化功能调节药"
+      ],
+      "key_points": [
+        "H2受体阻断药、H+-K+-ATP酶抑制药、M胆碱受体阻断药和胃泌素受体阻断药的药理作用、机制、临床用途和不良反应"
+      ],
+      "difficult_points": [
+        "胃酸分泌的机制及抑制胃酸分泌药的作用环节"
+      ],
+      "known_bank_gaps": [
+        "5-HT3受体拮抗药（昂丹司琼）与多巴胺受体拮抗药（甲氧氯普胺/多潘立酮）止吐机制对比在源题库缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 30,
+      "code": "30",
+      "title": "血液和造血系统药物",
+      "short_title": "血液和造血系统药物",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        31
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 30,
+        "objective": 26,
+        "subjective": 4,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 2,
+          "multiple_choice": 2,
+          "single_choice": 24
+        }
+      },
+      "target_quota": {
+        "total": 20,
+        "master": 14,
+        "familiar": 4,
+        "understand": 2,
+        "objective": 17,
+        "subjective": 3,
+        "min_supplements": 5
+      },
+      "master": [
+        "肝素的药理作用、作用机制、临床应用及不良反应",
+        "香豆素类（华法林）的药理作用、作用机制、临床应用及不良反应",
+        "新型口服抗凝药（NOACs）的作用机制、临床应用及其特异拮抗药",
+        "抗血小板药阿司匹林、氯吡格雷等的作用机制与临床应用",
+        "纤维蛋白溶解药的作用机制、临床应用及不良反应",
+        "促凝血药（维生素K、凝血因子制剂、纤维蛋白溶解抑制药）的临床应用及不良反应"
+      ],
+      "familiar": [
+        "铁剂、叶酸、维生素B12、促红细胞生成素及右旋糖酐的临床应用"
+      ],
+      "understand": [
+        "各类药物的药代动力学特点",
+        "溶栓治疗的适应证时间窗",
+        "抗血小板药的联合应用原则"
+      ],
+      "key_points": [
+        "肝素、香豆素类及NOACs的抗凝机制、临床应用、不良反应与特异拮抗药",
+        "阿司匹林与氯吡格雷的作用机制与临床应用",
+        "链激酶、尿激酶及t-PA的临床应用与不良反应",
+        "促凝血药及抗贫血药的临床应用"
+      ],
+      "difficult_points": [
+        "血液凝固过程和药物的影响环节"
+      ],
+      "known_bank_gaps": [
+        "新型口服抗凝药NOACs（达比加群酯/利伐沙班/阿哌沙班及特异拮抗药艾达赛珠单抗、安德塞特）在源题库完全缺失",
+        "氯吡格雷（P2Y12受体拮抗）、阿替普酶（t-PA）、促红细胞生成素、右旋糖酐在源题库缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 31,
+      "code": "31",
+      "title": "抗菌药物概论",
+      "short_title": "抗菌药物概论",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        32
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 7,
+        "objective": 3,
+        "subjective": 4,
+        "by_type": {
+          "essay": 1,
+          "fill_blank": 3,
+          "single_choice": 3
+        }
+      },
+      "target_quota": {
+        "total": 9,
+        "master": 6,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 7,
+        "subjective": 2,
+        "min_supplements": 4
+      },
+      "master": [
+        "有关抗菌药物的常用概念（化疗指数、抗菌谱、MIC和MBC）"
+      ],
+      "familiar": [
+        "机体、病原体和抗菌药物之间的关系"
+      ],
+      "understand": [
+        "抗生素的分类及在临床上的重要地位"
+      ],
+      "key_points": [
+        "有关抗菌药物的常用概念（化疗指数、抗菌谱、MBC和MIC）"
+      ],
+      "difficult_points": [
+        "抗菌药物的作用机制和细菌耐药机制"
+      ],
+      "known_bank_gaps": [
+        "源题库仅7题（3客观+4主观），抗菌谱、MBC（最低杀菌浓度）、杀菌药与抑菌药联合原则（繁殖期杀菌/静止期杀菌/速效抑菌/慢效抑菌）及作用机制分类题缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 32,
+      "code": "32",
+      "title": "β-内酰胺类和其他作用于细胞壁的抗生素",
+      "short_title": "β-内酰胺类抗生素",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "source_chapter_nums": [
+        33
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 44,
+        "objective": 36,
+        "subjective": 8,
+        "by_type": {
+          "essay": 5,
+          "fill_blank": 3,
+          "single_choice": 36
+        }
+      },
+      "target_quota": {
+        "total": 25,
+        "master": 17,
+        "familiar": 5,
+        "understand": 3,
+        "objective": 21,
+        "subjective": 4,
+        "min_supplements": 3
+      },
+      "master": [
+        "β-内酰胺类抗菌药的分类、抗菌作用机制及细菌产生耐药性的机制",
+        "青霉素G的抗菌作用、体内过程、临床应用、主要不良反应及防治"
+      ],
+      "familiar": [
+        "半合成青霉素的分类，各类代表性药物的特点及适应证（氨苄西林、阿莫西林等）",
+        "头孢菌素的分类（一至五代），各类的抗菌作用特点及常用药物的临床应用",
+        "碳青霉烯类、β-内酰胺酶抑制药及复方制剂抗菌作用及临床应用"
+      ],
+      "understand": [
+        "万古霉素的作用机制、临床应用及不良反应",
+        "其他非典型β-内酰胺类抗生素的抗菌作用及临床应用"
+      ],
+      "key_points": [
+        "β-内酰胺类抗生素的分类、作用机制与耐药机制",
+        "青霉素G与半合成青霉素、各代头孢菌素的抗菌特点及临床应用",
+        "碳青霉烯类、β-内酰胺酶抑制剂及万古霉素的作用特点"
+      ],
+      "difficult_points": [
+        "β-内酰胺类抗生素抗菌作用机制",
+        "细菌对本类药物产生耐药性的机制"
+      ],
+      "known_bank_gaps": [
+        "碳青霉烯类（亚胺培南/西司他丁、美罗培南）及万古霉素（MRSA首选、红人综合征）在本章源题库覆盖不足"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 33,
+      "code": "33",
+      "title": "大环内酯类和林可霉素类抗生素",
+      "short_title": "大环内酯类和林可霉素类",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        34
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 18,
+        "objective": 11,
+        "subjective": 7,
+        "by_type": {
+          "essay": 3,
+          "fill_blank": 4,
+          "judge": 2,
+          "single_choice": 9
+        }
+      },
+      "target_quota": {
+        "total": 10,
+        "master": 7,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 8,
+        "subjective": 2,
+        "min_supplements": 2
+      },
+      "master": [
+        "红霉素、阿奇霉素、克林霉素、多肽类的抗菌作用、作用机制、临床应用和不良反应"
+      ],
+      "familiar": [
+        "罗红霉素、克拉霉素、泰利霉素、林可霉素的抗菌作用特点和临床应用"
+      ],
+      "understand": [
+        "其他大环内酯类抗生素抗菌特点及适应证"
+      ],
+      "key_points": [
+        "红霉素、阿奇霉素、克林霉素、多肽类的抗菌作用机制、抗菌作用、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "红霉素、林可霉素、多肽类的抗菌作用机制"
+      ],
+      "known_bank_gaps": [
+        "克拉霉素、林可霉素及多肽类抗生素（大纲要求掌握）在本章源题库题量不足"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 34,
+      "code": "34",
+      "title": "氨基糖苷类和多黏菌素类抗生素",
+      "short_title": "氨基糖苷类和多黏菌素类",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        35
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 23,
+        "objective": 19,
+        "subjective": 4,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 2,
+          "judge": 2,
+          "single_choice": 17
+        }
+      },
+      "target_quota": {
+        "total": 10,
+        "master": 7,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 8,
+        "subjective": 2,
+        "min_supplements": 1
+      },
+      "master": [
+        "氨基糖苷类抗生素的共性（抗菌作用、作用机制及不良反应）",
+        "庆大霉素、妥布霉素、阿米卡星的抗菌谱、临床应用及不良反应"
+      ],
+      "familiar": [
+        "链霉素、卡那霉素的特点和临床应用"
+      ],
+      "understand": [
+        "其他氨基糖苷类抗生素的作用特点"
+      ],
+      "key_points": [
+        "氨基糖苷类抗生素的共性",
+        "庆大霉素、妥布霉素、阿米卡星的抗菌谱、临床应用、不良反应及其防治"
+      ],
+      "difficult_points": [
+        "氨基糖苷类抗生素的作用机制"
+      ],
+      "known_bank_gaps": [
+        "氨基糖苷类神经肌肉阻滞（钙剂/新斯的明解救）及阿米卡星耐钝化酶临床病例题可补强"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 35,
+      "code": "35",
+      "title": "四环素类抗生素和氯霉素",
+      "short_title": "四环素类抗生素和氯霉素",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "source_chapter_nums": [
+        36
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 19,
+        "objective": 16,
+        "subjective": 3,
+        "by_type": {
+          "fill_blank": 3,
+          "judge": 3,
+          "single_choice": 13
+        }
+      },
+      "target_quota": {
+        "total": 10,
+        "master": 7,
+        "familiar": 2,
+        "understand": 1,
+        "objective": 8,
+        "subjective": 2,
+        "min_supplements": 2
+      },
+      "master": [
+        "四环素、多西环素、米诺环素和氯霉素的抗菌作用、作用机制、临床应用及不良反应"
+      ],
+      "familiar": [
+        "四环素和氯霉素的体内过程"
+      ],
+      "understand": [
+        "四环素和氯霉素的耐药机制"
+      ],
+      "key_points": [
+        "四环素和氯霉素的临床应用和主要不良反应"
+      ],
+      "difficult_points": [
+        "四环素和氯霉素的抗菌特点与作用机制"
+      ],
+      "known_bank_gaps": [
+        "米诺环素在源题库缺失",
+        "源题库本章无简答题，需补充四环素（二重感染/四环素牙）与氯霉素（灰婴综合征/再障）对比题"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 36,
+      "code": "36",
+      "title": "人工合成抗菌药",
+      "short_title": "人工合成抗菌药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        37
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 31,
+        "objective": 22,
+        "subjective": 9,
+        "by_type": {
+          "essay": 4,
+          "fill_blank": 5,
+          "judge": 3,
+          "multiple_choice": 5,
+          "single_choice": 14
+        }
+      },
+      "target_quota": {
+        "total": 18,
+        "master": 13,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 15,
+        "subjective": 3,
+        "min_supplements": 3
+      },
+      "master": [
+        "喹诺酮类药物的抗菌作用、作用机制、临床应用及不良反应",
+        "磺胺类药物抗菌作用、作用机制、临床应用及不良反应",
+        "甲硝唑的抗菌作用、作用机制、临床应用及不良反应"
+      ],
+      "familiar": [
+        "甲氧苄啶（TMP）的抗菌作用、作用机制、临床应用及不良反应",
+        "各种氟喹诺酮类抗菌药的作用特点、临床应用和体内过程特点"
+      ],
+      "understand": [
+        "喹诺酮类药物的构效关系",
+        "呋喃妥因和呋喃唑酮的作用和用途"
+      ],
+      "key_points": [
+        "喹诺酮类共性、磺胺类与甲硝唑的抗菌作用、作用机制、临床应用及不良反应"
+      ],
+      "difficult_points": [
+        "氟喹诺酮类药物的抗菌作用机制"
+      ],
+      "known_bank_gaps": [
+        "甲硝唑抗厌氧菌（与大纲第36章掌握要求直接对应）在本章源题库完全缺失（仅分散在源第41章）",
+        "氟喹诺酮类软骨毒性/肌腱炎/光敏反应病例应用题需补强"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 37,
+      "code": "37",
+      "title": "抗结核药和抗麻风药",
+      "short_title": "抗结核药和抗麻风药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        38
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 23,
+        "objective": 18,
+        "subjective": 5,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 3,
+          "judge": 2,
+          "multiple_choice": 3,
+          "single_choice": 13
+        }
+      },
+      "target_quota": {
+        "total": 15,
+        "master": 11,
+        "familiar": 3,
+        "understand": 1,
+        "objective": 12,
+        "subjective": 3,
+        "min_supplements": 2
+      },
+      "master": [
+        "异烟肼的药理作用、作用机制、临床应用和不良反应",
+        "利福平的药理作用及机制、临床应用及不良反应"
+      ],
+      "familiar": [
+        "乙胺丁醇、吡嗪酰胺的药理作用和临床应用"
+      ],
+      "understand": [
+        "链霉素的作用特点、临床应用和主要不良反应",
+        "对氨基水杨酸钠、左氧氟沙星、阿米卡星、利奈唑胺等抗结核作用特点",
+        "抗结核药的应用原则（早期、联合、适量、规律、全程）"
+      ],
+      "key_points": [
+        "异烟肼和利福平的药理作用、作用机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "异烟肼和利福平的作用机制"
+      ],
+      "known_bank_gaps": [
+        "二线抗结核药（左氧氟沙星、阿米卡星、利奈唑胺、对氨基水杨酸钠）在源题库缺失",
+        "一线药特征不良反应（周围神经炎-VitB6、球后视神经炎、高尿酸痛风、肝药酶诱导）综合辨析题可补强"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 38,
+      "code": "38",
+      "title": "抗真菌药",
+      "short_title": "抗真菌药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        39,
+        40
+      ],
+      "source_mapping_note": "源题库第39章无独立试题，全部13道抗真菌药试题位于源第40章：ch40-sc-001..010、ch40-jg-001..002、ch40-fb-001。",
+      "source_bank_stats": {
+        "total": 13,
+        "objective": 12,
+        "subjective": 1,
+        "by_type": {
+          "fill_blank": 1,
+          "judge": 2,
+          "single_choice": 10
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 2
+      },
+      "master": [
+        "两性霉素B和唑类抗真菌药（氟康唑、伊曲康唑、酮康唑、伏立康唑等）的药理作用、作用机制及临床应用"
+      ],
+      "familiar": [
+        "制霉菌素、特比萘芬的作用机制及临床应用"
+      ],
+      "understand": [
+        "氟胞嘧啶的临床应用和不良反应"
+      ],
+      "key_points": [
+        "两性霉素B和唑类抗真菌药的药理作用、作用机制及临床应用"
+      ],
+      "difficult_points": [
+        "各类抗真菌药的作用机制"
+      ],
+      "known_bank_gaps": [
+        "源题库第39章无题，13道抗真菌题位于源第40章（ch40-sc-001..010、ch40-jg-001..002、ch40-fb-001）；制霉菌素、特比萘芬、氟胞嘧啶及两性霉素B肾毒性/低钾血症作用机制题缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 39,
+      "code": "39",
+      "title": "抗病毒药",
+      "short_title": "抗病毒药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        40
+      ],
+      "source_mapping_note": "源题库第40章混排抗真菌与抗病毒题，仅 ch40-sc-011..013 共3道属于抗病毒药。",
+      "source_bank_stats": {
+        "total": 3,
+        "objective": 3,
+        "subjective": 0,
+        "by_type": {
+          "single_choice": 3
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 3
+      },
+      "master": [
+        "抗疱疹病毒药（阿昔洛韦）、抗流感病毒药（奥司他韦、金刚烷胺）的作用机制及临床应用"
+      ],
+      "familiar": [
+        "抗肝炎病毒药拉米夫定的作用机制及临床应用"
+      ],
+      "understand": [
+        "抗HIV药及其他抗病毒药"
+      ],
+      "key_points": [
+        "阿昔洛韦、奥司他韦、金刚烷胺的作用机制及临床应用"
+      ],
+      "difficult_points": [
+        "抗肝炎病毒药拉米夫定的作用机制、临床应用"
+      ],
+      "known_bank_gaps": [
+        "源题库仅3道抗病毒单选题（ch40-sc-011..013，均涉金刚烷胺/抗HIV）；阿昔洛韦、奥司他韦（神经氨酸酶抑制剂）、拉米夫定全部缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 40,
+      "code": "40",
+      "title": "抗寄生虫药",
+      "short_title": "抗寄生虫药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        41
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 28,
+        "objective": 20,
+        "subjective": 8,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 6,
+          "judge": 1,
+          "single_choice": 19
+        }
+      },
+      "target_quota": {
+        "total": 5,
+        "master": 5,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 4,
+        "subjective": 1,
+        "min_supplements": 1
+      },
+      "master": [
+        "氯喹、青蒿素的药理作用、作用机制及临床应用",
+        "伯氨喹和乙胺嘧啶的药理作用及临床应用"
+      ],
+      "familiar": [
+        "抗疟药的作用环节及分类",
+        "替硝唑、二氯尼特、氯喹的抗阿米巴作用特点和适应证"
+      ],
+      "understand": [
+        "疟原虫和阿米巴的生活史"
+      ],
+      "key_points": [
+        "氯喹、青蒿素、伯氨喹和乙胺嘧啶的药理作用、临床应用及不良反应",
+        "甲硝唑的药理作用、临床应用和主要不良反应"
+      ],
+      "difficult_points": [
+        "疟原虫的生活史及药物作用机制",
+        "阿米巴的生活史"
+      ],
+      "known_bank_gaps": [
+        "青蒿素作用机制（过氧桥产生自由基）及替硝唑在源题库覆盖偏少"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 41,
+      "code": "41",
+      "title": "抗恶性肿瘤药",
+      "short_title": "抗恶性肿瘤药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "source_chapter_nums": [
+        42
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 38,
+        "objective": 29,
+        "subjective": 9,
+        "by_type": {
+          "essay": 2,
+          "fill_blank": 7,
+          "judge": 2,
+          "single_choice": 27
+        }
+      },
+      "target_quota": {
+        "total": 18,
+        "master": 13,
+        "familiar": 3,
+        "understand": 2,
+        "objective": 15,
+        "subjective": 3,
+        "min_supplements": 4
+      },
+      "master": [
+        "细胞毒类药物的作用机制、常用药物（甲氨蝶呤、氟尿嘧啶、巯嘌呤、羟基脲、环磷酰胺、阿霉素/多柔比星）的临床应用和不良反应",
+        "免疫治疗药物（PD-1/PD-L1/CTLA-4抑制剂等）的作用机制、常用药物的临床应用和不良反应"
+      ],
+      "familiar": [
+        "靶向治疗药物（伊马替尼、曲妥珠单抗、利妥昔单抗、吉非替尼等）的作用机制、常用药物的临床应用和不良反应"
+      ],
+      "understand": [
+        "抗恶性肿瘤药物按生化作用机制的分类",
+        "抗恶性肿瘤药物的应用原则"
+      ],
+      "key_points": [
+        "干扰核酸生物合成（甲氨蝶呤、氟尿嘧啶、巯嘌呤、羟基脲）、直接影响DNA结构功能（环磷酰胺、博来霉素等）、干扰转录（多柔比星等）及干扰蛋白质合成与功能（长春新碱、紫杉醇）药物的作用机制、临床应用和特殊不良反应",
+        "免疫治疗药物与靶向治疗药物的作用机制、临床应用和不良反应"
+      ],
+      "difficult_points": [
+        "细胞增殖动力学及抗恶性肿瘤药物的分类",
+        "抗肿瘤药的共同不良反应"
+      ],
+      "known_bank_gaps": [
+        "免疫治疗药物（PD-1/PD-L1/CTLA-4免疫检查点抑制剂，大纲明确掌握项）与分子靶向药物（伊马替尼、曲妥珠单抗等）及羟基脲在源题库完全缺失"
+      ]
+    },
+    {
+      "syllabus_chapter_num": 42,
+      "code": "42",
+      "title": "金属和氰化物中毒解毒药",
+      "short_title": "金属和氰化物中毒解毒药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "source_chapter_nums": [
+        43
+      ],
+      "source_mapping_note": null,
+      "source_bank_stats": {
+        "total": 18,
+        "objective": 10,
+        "subjective": 8,
+        "by_type": {
+          "essay": 3,
+          "fill_blank": 4,
+          "judge": 3,
+          "multiple_choice": 2,
+          "single_choice": 5,
+          "term": 1
+        }
+      },
+      "target_quota": {
+        "total": 4,
+        "master": 4,
+        "familiar": 0,
+        "understand": 0,
+        "objective": 3,
+        "subjective": 1,
+        "min_supplements": 0
+      },
+      "master": [
+        "常用金属中毒解毒药（依地酸钙钠、二巯丙醇、二巯丁二钠、青霉胺、去铁胺）和氰化物中毒解毒药（亚硝酸钠+硫代硫酸钠、亚甲蓝）的药理作用和临床应用"
+      ],
+      "familiar": [
+        "常用金属和氰化物中毒解毒药的不良反应"
+      ],
+      "understand": [
+        "常用金属和氰化物中毒解毒药的药代学特点及禁忌证"
+      ],
+      "key_points": [
+        "常用金属和氰化物中毒解毒药的药理作用、临床应用及不良反应"
+      ],
+      "difficult_points": [
+        "常用金属和氰化物中毒解毒药的药理作用"
+      ],
+      "known_bank_gaps": []
+    }
+  ]
+}

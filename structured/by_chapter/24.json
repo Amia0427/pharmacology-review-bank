@@ -1,0 +1,717 @@
+{
+  "chapter": {
+    "chapter_num": 24,
+    "code": "24",
+    "title": "第二十四章 胰岛素及口服降血糖药",
+    "short_title": "胰岛素及口服降血糖药",
+    "page": 102,
+    "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+    "line_count": 139,
+    "kp_count": 9,
+    "question_count": 16,
+    "answered_count": 16,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 10,
+      "fill_blank": 4,
+      "essay": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch24-kp-001",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "一、胰岛素"
+      ],
+      "heading": "胰岛素为蛋白质,",
+      "content": "1. 胰岛素为蛋白质, 普通制剂易被消化酶水解, 口服无效; 皮下注射吸收迅速。与低精蛋白或珠蛋白, 并与锌结合, 为中效胰岛素; 与精蛋白、锌结合为长效胰岛素制剂。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-002",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "一、胰岛素"
+      ],
+      "heading": "药理作用",
+      "content": "2. 药理作用 ①糖代谢：促进糖的转运，氧化利用，抑制糖原分解而降低血糖。②脂肪代谢：促进脂肪合成，抑制分解。③蛋白质代谢：促进蛋白合成，抑制分解。④促进K+内流。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-003",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "一、胰岛素"
+      ],
+      "heading": "临床应用",
+      "content": "3. 临床应用 ①1 型糖尿病患者的维持治疗用药。②2 型糖尿病经饮食控制和口服降糖药无效者。③糖尿病发生酮症酸中毒或糖尿病昏迷时。④糖尿病患者处于应激状态时（如合并感染、高热、消耗性疾病、妊娠、创伤、手术等）。⑤纠正细胞内低钾：与葡萄糖合用。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-004",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "一、胰岛素"
+      ],
+      "heading": "不良反应",
+      "content": "4. 不良反应 ①低血糖：最重要，最常见，轻者引用糖水或摄食，严重者立即静脉注射50%的葡萄糖。②过敏反应：改用高纯度胰岛素或无抗原性的胰岛素。③胰岛素抵抗（耐受）：急性抵抗应消除诱因，加大胰岛素剂量，慢性抵抗加用口服降血糖药。④脂肪萎缩。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-005",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "二、口服降血糖药"
+      ],
+      "heading": "磺酰脲类",
+      "content": "1. 磺酰脲类 常用药物有甲苯磺丁脲、氯磺丙脲、格列齐特、格列喹酮等。口服有效，但降糖作用均弱于胰岛素。主要是通过促进胰岛B细胞释放胰岛素而降糖，另外，也能抑制胰高血糖素的分泌，增强靶细胞对胰岛素的敏感性。氯磺丙脲尚有抗利尿作用。本类药物中大部分经肾排泄，唯格列喹酮不经肾排泄，95%由肝代谢。另外格列齐特尚有抗血栓和降血脂作用。临床用于控制饮食无效的轻、中度2型糖尿病患者，也用于对胰岛素耐受的患者，也可与胰岛素配伍。氯磺丙脲还可治疗尿崩症。不良反应为胃肠反应、低血糖、致畸。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-006",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "二、口服降血糖药"
+      ],
+      "heading": "双胍类",
+      "content": "2. 双胍类 常用药物为二甲双胍、苯乙双胍。作用机制是抑制糖的肠道吸收和糖原异生，促进糖的无氧酵解而降糖，不促进胰岛素的释放。临床主要用于经控制饮食无效的2型糖尿病。但本类易引起乳酸血症。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-007",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "二、口服降血糖药"
+      ],
+      "heading": "α-糖苷酶抑制剂",
+      "content": "3. α-糖苷酶抑制剂 常用药物为阿卡波糖。作用机制是抑制 α-糖苷酶，减少碳水化合物水解变成糖的过程，降糖作用缓和。为治疗 2 型糖尿病的一线药物。不良反应为肠鸣、肠胀气。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-008",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "二、口服降血糖药"
+      ],
+      "heading": "胰岛素增敏药",
+      "content": "4. 胰岛素增敏药 罗格列酮、吡格列酮激动PPARγ受体，增强肌肉和脂肪组织对胰岛素的敏感性而降糖。主要用于2型糖尿病的治疗。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch24-kp-009",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "section_path": [
+        "内容提要",
+        "二、口服降血糖药"
+      ],
+      "heading": "其他",
+      "content": "5. 其他 瑞格列奈为非磺酰脲类的口服降糖药，能促进胰岛素的释放而降糖。主要用于治疗2型糖尿病。",
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch24-sc-001",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "磺酰脲类降血糖的作用机制是（）",
+      "options": {
+        "A": "刺激胰岛 B 细胞释放胰岛素",
+        "B": "促进胰岛素与受体结合",
+        "C": "抑制胰岛素降解",
+        "D": "提高胰岛 B 细胞功能",
+        "E": "加速胰岛素的合成"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "磺酰脲类与胰岛 B 细胞膜上磺酰脲受体结合，增强电压依赖性钙通道开放，胞外 $Ca^{2+}$ 内流，触发胞吐作用及胰岛素的释放。",
+      "related_kp_ids": [
+        "ch24-kp-005",
+        "ch24-kp-006",
+        "ch24-kp-009"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        33,
+        38
+      ],
+      "answer_source_lines": [
+        106,
+        106
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-002",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "格列本脲降血糖的作用机制是（）",
+      "options": {
+        "A": "刺激胰岛 B 细胞分泌胰岛素，使血中胰岛素增多",
+        "B": "促进胰岛素与受体结合",
+        "C": "抑制胰岛素降解",
+        "D": "提高胰岛 B 细胞功能",
+        "E": "加速胰岛素的合成"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "格列本脲属磺酰脲类降血糖药物。",
+      "related_kp_ids": [
+        "ch24-kp-008",
+        "ch24-kp-005",
+        "ch24-kp-006"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        40,
+        45
+      ],
+      "answer_source_lines": [
+        108,
+        108
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-003",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "对胰岛功能完全丧失的糖尿病无效的降糖药是（）",
+      "options": {
+        "A": "苯乙双胍",
+        "B": "胰岛素",
+        "C": "甲苯磺丁脲",
+        "D": "精蛋白锌胰岛素",
+        "E": "珠蛋白锌胰岛素"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "甲苯磺丁脲降血糖的机制是刺激胰岛 B 细胞分泌胰岛素，使血中胰岛素增多，因此对胰岛功能完全丧失的糖尿病无效。",
+      "related_kp_ids": [
+        "ch24-kp-001",
+        "ch24-kp-005",
+        "ch24-kp-006"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        47,
+        50
+      ],
+      "answer_source_lines": [
+        110,
+        110
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-004",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "抢救酮症酸中毒昏迷患者宜选用（）",
+      "options": {
+        "A": "珠蛋白锌胰岛素",
+        "B": "正规胰岛素",
+        "C": "肾上腺素",
+        "D": "低精蛋白锌胰岛素",
+        "E": "精蛋白锌胰岛素"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "正规胰岛素静脉给药即发挥作用，故在抢救酮症酸中毒昏迷患者宜选用正规胰岛素。",
+      "related_kp_ids": [
+        "ch24-kp-001",
+        "ch24-kp-008",
+        "ch24-kp-003"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        52,
+        55
+      ],
+      "answer_source_lines": [
+        112,
+        112
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-005",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "磺酰脲类降血糖药的临床适应证是（）",
+      "options": {
+        "A": "1 型糖尿病",
+        "B": "2 型糖尿病",
+        "C": "妊娠期糖尿病",
+        "D": "糖尿病酮症酸中毒",
+        "E": "需作手术的糖尿病"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "2型糖尿病胰岛功能未完全丧失，磺酰脲类降血糖药刺激胰岛B细胞分泌胰岛素，使血中胰岛素增多，从而起到降血糖的作用。",
+      "related_kp_ids": [
+        "ch24-kp-005",
+        "ch24-kp-003",
+        "ch24-kp-009"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        57,
+        60
+      ],
+      "answer_source_lines": [
+        114,
+        114
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-006",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "肥胖且单用饮食控制无效的糖尿病患者宜选用（）",
+      "options": {
+        "A": "胰岛素",
+        "B": "格列本脲",
+        "C": "格列吡嗪",
+        "D": "二甲双胍",
+        "E": "阿卡波糖"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "二甲双胍主要用于轻症糖尿病患者，尤其适用于肥胖者，单用饮食控制无效者。",
+      "related_kp_ids": [
+        "ch24-kp-006",
+        "ch24-kp-005",
+        "ch24-kp-008"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        62,
+        64
+      ],
+      "answer_source_lines": [
+        115,
+        115
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-007",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "关于胰岛素及口服降血糖药叙述正确的是（）",
+      "options": {
+        "A": "胰岛素仅用于胰岛功能完全丧失的患者",
+        "B": "格列本脲作用的主要机制为刺激胰岛细胞释放胰岛素",
+        "C": "双胍类主要降低患者的餐后血糖",
+        "D": "双胍类药物对正常人血糖具有降低作用",
+        "E": "以上均不正确"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "胰岛素用于重症糖尿病、饮食控制或用口服降血糖药不能控制的非胰岛素依赖型糖尿病、糖尿病各种急性或严重并发症、合并重度感染或妊娠等情况的各种糖尿病；格列本脲作用的主要机制为刺激胰岛细胞释放胰岛素；双胍类药物对正常人血糖无降低作用。",
+      "related_kp_ids": [
+        "ch24-kp-006",
+        "ch24-kp-005",
+        "ch24-kp-001"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        66,
+        71
+      ],
+      "answer_source_lines": [
+        117,
+        117
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-008",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "降血糖作用与胰岛素关系最不密切的药物是（）",
+      "options": {
+        "A": "罗格列酮",
+        "B": "格列苯脲",
+        "C": "苯乙双胍",
+        "D": "瑞格列奈",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "罗格列酮、格列苯脲和瑞格列奈均为促胰岛素分泌药物。",
+      "related_kp_ids": [
+        "ch24-kp-008",
+        "ch24-kp-005",
+        "ch24-kp-006"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        73,
+        74
+      ],
+      "answer_source_lines": [
+        119,
+        119
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-009",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "双胍类降血糖药适合于治疗（）",
+      "options": {
+        "A": "糖尿病酮症酸中毒",
+        "B": "青年糖尿病",
+        "C": "成年肥胖型糖尿病",
+        "D": "幼年糖尿病",
+        "E": "高渗性昏迷"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "二甲双胍主要用于轻症糖尿病患者，尤其适用于肥胖者，单用饮食控制无效者。",
+      "related_kp_ids": [
+        "ch24-kp-006",
+        "ch24-kp-003",
+        "ch24-kp-005"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        76,
+        79
+      ],
+      "answer_source_lines": [
+        121,
+        121
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-sc-010",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "纠正细胞内失钾常用“极化液”中所用的激素是（）",
+      "options": {
+        "A": "肾上腺素",
+        "B": "胰岛素",
+        "C": "地塞米松",
+        "D": "甲状腺素",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "胰岛素与葡萄糖合用可促进 $K^{+}$ 内流。",
+      "related_kp_ids": [
+        "ch24-kp-001",
+        "ch24-kp-008",
+        "ch24-kp-003"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        81,
+        82
+      ],
+      "answer_source_lines": [
+        123,
+        123
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-fb-001",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "磺酰脲类药物用于治疗 ____ 病, 其作用机制是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "胰岛功能尚存的非胰岛素依赖型糖尿病且单用饮食控制无效者 刺激胰岛 B 细胞释放胰岛素",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch24-kp-005",
+        "ch24-kp-009"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        86,
+        86
+      ],
+      "answer_source_lines": [
+        127,
+        127
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-fb-002",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "胰岛素过量所致的最常见、最严重的不良反应是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "低血糖",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch24-kp-004",
+        "ch24-kp-001",
+        "ch24-kp-008"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        88,
+        88
+      ],
+      "answer_source_lines": [
+        129,
+        129
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-fb-003",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "对胰岛功能完全丧失的糖尿病患者无效的口服降血糖药物为____类药物，如____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "磺酰脲 格列本脲（甲苯磺丁脲、氯磺丙脲等）",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch24-kp-005",
+        "ch24-kp-003",
+        "ch24-kp-009"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        90,
+        90
+      ],
+      "answer_source_lines": [
+        131,
+        131
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-fb-004",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "阿卡波糖作用机制是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抑制 $\\alpha$ -葡萄糖苷酶",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch24-kp-007"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        92,
+        92
+      ],
+      "answer_source_lines": [
+        133,
+        133
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-es-001",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述口服降血糖药物的类型。",
+      "options": null,
+      "shared_options": null,
+      "answer": "磺酰脲类：甲苯磺丁脲、氯磺丙脲、格列齐特、格列喹酮；双胍类：二甲双胍、苯乙双胍；α-糖苷酶抑制药：阿卡波糖；胰岛素增敏药：罗格列酮、吡格列酮；瑞格列奈。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch24-kp-004",
+        "ch24-kp-003",
+        "ch24-kp-005"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        96,
+        96
+      ],
+      "answer_source_lines": [
+        137,
+        137
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch24-es-002",
+      "chapter_num": 24,
+      "chapter_title": "第二十四章 胰岛素及口服降血糖药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "胰岛素的主要临床用途。",
+      "options": null,
+      "shared_options": null,
+      "answer": "①1型糖尿病患者的维持治疗用药。②2型糖尿病经饮食控制和口服降糖药无效者。③糖尿病发生酮症酸中毒或糖尿病昏迷时。④糖尿病患者处于应激状态时（如合并感染、高热、消耗性疾病、妊娠、创伤、手术等）。⑤纠正细胞内低钾：与葡萄糖合用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch24-kp-008",
+        "ch24-kp-001",
+        "ch24-kp-005"
+      ],
+      "source_file": "chapters/24_第二十四章_胰岛素及口服降血糖药.md",
+      "source_lines": [
+        98,
+        98
+      ],
+      "answer_source_lines": [
+        139,
+        139
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

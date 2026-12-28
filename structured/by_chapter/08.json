@@ -1,0 +1,734 @@
+{
+  "chapter": {
+    "chapter_num": 8,
+    "code": "08",
+    "title": "第八章 中枢神经递质及其受体",
+    "short_title": "中枢神经递质及其受体",
+    "page": 38,
+    "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+    "line_count": 146,
+    "kp_count": 14,
+    "question_count": 13,
+    "answered_count": 13,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 7,
+      "multiple_choice": 3,
+      "fill_blank": 2,
+      "essay": 1
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch08-kp-001",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "一、乙酰胆碱"
+      ],
+      "heading": "中枢乙酰胆碱通路",
+      "content": "1. 中枢乙酰胆碱通路 ① 局部分布的中间神经元，参与局部神经回路的组成，在纹状体、隔核、伏隔核、嗅结节等神经核团均存在较多的胆碱能中间神经元，尤以纹状体最多。② 胆碱能投射神经元，在脑内分布比较集中，分别组成胆碱能基底前脑复合体和胆碱能脑桥-中脑-被盖复合体。绝大多数脑内胆碱能受体是 M 受体，N 受体仅占不到 10%，脑内的 M 或 N 受体的药理特性与外周相似。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-002",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "一、乙酰胆碱"
+      ],
+      "heading": "中枢乙酰胆碱功能",
+      "content": "2. 中枢乙酰胆碱功能 学习和记忆；觉醒和睡眠；体温调节；摄食和饮水；感觉和运动调节；参与镇痛。学习、记忆障碍是老年痴呆的突出症状，目前临床常用的抗老年痴呆的药物是中枢胆碱酯酶抑制药多奈哌齐等。纹状体是人类调节锥体外系运动的最高级中枢，乙酰胆碱与多巴胺两系统功能间的平衡失调则会出现运动障碍，如多巴胺系统功能低下使乙酰胆碱系统相对过强，可出现帕金森病的症状，治疗可使用 M 受体阻断药；相反则出现亨廷顿舞蹈病的症状，用 M 受体激动药治疗。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-003",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "二、γ-氨基丁酸（GABA）"
+      ],
+      "heading": "GABA",
+      "content": "1. GABA 在中枢神经系统主要分布在大脑皮质、海马和小脑。目前仅发现两条长轴突投射的 GABA 能通路，即小脑-前庭外侧核通路和纹状体-中脑黑质通路。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-004",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "二、γ-氨基丁酸（GABA）"
+      ],
+      "heading": "GABA",
+      "content": "2. GABA 受体 被分为 $GABA_{A}$ 、 $GABA_{B}$ 、 $GABA_{C}$ 三型。 $GABA_{A}$ 受体是化学门控离子通道受体家族成员，是镇静催眠药和一些抗癫痫药的作用靶点； $GABA_{B}$ 受体属于 G 蛋白偶联受体家族； $GABA_{C}$ 受体主要分布在视网膜。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-005",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "二、γ-氨基丁酸（GABA）"
+      ],
+      "heading": "GABA",
+      "content": "3. GABA 功能 包括: ①GABA 具有抗焦虑作用; ②GABA 对腺垂体和神经垂体的分泌具有调节作用; ③GABA 具有镇痛作用; ④GABA 抑制动物摄食; ⑤具有抗惊厥作用; ⑥GABA $_{C}$ 参与视觉通路信息的传递和调控。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-006",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "三、兴奋性氨基酸"
+      ],
+      "heading": "谷氨酸",
+      "content": "1. 谷氨酸 是中枢神经系统（CNS）内主要的兴奋性递质，脑内 50% 以上的突触是以谷氨酸为递质的兴奋性突触。除谷氨酸外，天冬氨酸也可以发挥相似的作用。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-007",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "三、兴奋性氨基酸"
+      ],
+      "heading": "谷氨酸受体",
+      "content": "2. 谷氨酸受体 分为两类：①离子型受体：包括 NMDA 受体、AMPA 受体及 KA 受体。NMDA 受体在脑内广泛分布，在海马及大脑皮质分布最密集，NMDA 受体已经成为多种神经精神疾病治疗药物研制的重要靶标。②代谢型受体：通过 G 蛋白与不同的第二信使系统偶联，改变第二信使的胞内浓度，触发较缓慢的生物学效应。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-008",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "三、兴奋性氨基酸"
+      ],
+      "heading": "兴奋性氨基酸功能",
+      "content": "3. 兴奋性氨基酸功能 兴奋性氨基酸不但参与快速的兴奋性突触传导，而且在学习、记忆、神经元的可塑性、神经系统发育及一些疾病发病机制如缺血性脑病、低血糖脑损害、中枢退行性疾病等发挥重要作用。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-009",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "四、去甲肾上腺素（NA）"
+      ],
+      "heading": "脑内",
+      "content": "1. 脑内 NA 能神经元胞体分布 相对集中在脑桥和延髓，但 NA 能神经元胞体密集在蓝斑核，从蓝斑核向前脑方向发出三束投射纤维，分别是中央被盖束、中央灰质背纵束和腹侧被盖-内侧前脑束。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-010",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "四、去甲肾上腺素（NA）"
+      ],
+      "heading": "中枢乙酰胆碱功能",
+      "content": "2. 中枢乙酰胆碱功能 是参与体温、摄食调节，有助于觉醒的维持。此外，NA 与躁狂症、抑郁症的发病密切相关，临床上一些抗抑郁药的主要作用机制就是抑制 NA 的再摄取转运。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-011",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "五、多巴胺（DA）"
+      ],
+      "heading": "中枢",
+      "content": "1. 中枢 DA 神经系统及其生理功能 ①黑质-纹状体通路，是锥体外系运动功能的高级中枢，该通路的 DA 功能减弱可导致帕金森病，反之该通路的功能亢进则出现多动症。②中脑-边缘通路和中脑-皮层通路，主要调控人类的精神活动，前者主要调控情绪反应，后者主要参与认知、思想、感觉、理解和推理能力的调控。目前认为 I 型精神分裂症主要与这两个 DA 通路功能亢进密切相关。③结节-漏斗通路，主要调控垂体激素的分泌，如抑制催乳素的分泌，促进 ACTH 和 GH 的分泌等。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        35,
+        35
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-012",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "五、多巴胺（DA）"
+      ],
+      "heading": "DA",
+      "content": "2. DA 受体 包括 $D_{1}$ 样受体和 $D_{2}$ 样受体。黑质纹状体通路主要存在 $D_{1}$ 样受体（ $D_{1}$ 和 $D_{5}$ 亚型）和 $D_{2}$ 样受体（ $D_{2}$ 和 $D_{3}$ 亚型），中脑-边缘通路和中脑-皮层通路主要存在 $D_{2}$ 样受体（ $D_{2}$ 、\n$D_{3}$ 和 $D_{4}$ 亚型），结节-漏斗系统主要存在 $D_{2}$ 样受体中的 $D_{2}$ 亚型。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        37,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-013",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "六、5-羟色胺（5-HT）"
+      ],
+      "heading": "5-HT",
+      "content": "1. 5-HT 能神经元分布 与 NA 能神经元的分布相似，主要集中在脑桥、延髓中线旁的中缝核群，共组成 9 个 5-HT 能神经核团，以中脑核群含量最高，其次为黑质、红核、丘脑及丘脑下部、行人核、壳核、尾核和海马含量较低。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        43,
+        43
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch08-kp-014",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "section_path": [
+        "内容提要",
+        "六、5-羟色胺（5-HT）"
+      ],
+      "heading": "5-HT",
+      "content": "2. 5-HT 受体亚型及功能 5-HT 受体多而复杂，已知有 7 种亚型，其中大多数是 G-蛋白偶联受体。5-HT 系统的功能主要是调节痛觉、精神情绪、睡眠、体温、性行为、垂体内分泌等功能活动。",
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch08-sc-001",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "与觉醒、学习、记忆和运动调节关系最密切的中枢神经递质是（）",
+      "options": {
+        "A": "乙酰胆碱（ACh）",
+        "B": "氨基丁酸（GABA）",
+        "C": "多巴胺（DA）",
+        "D": "5-羟色胺（5-HT）",
+        "E": "去甲肾上腺素（NA）"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "中枢乙酰胆碱功能包括学习和记忆；觉醒和睡眠；体温调节；摄食和饮水；感觉和运动调节；参与镇痛。",
+      "related_kp_ids": [
+        "ch08-kp-002",
+        "ch08-kp-010",
+        "ch08-kp-001"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        53,
+        56
+      ],
+      "answer_source_lines": [
+        117,
+        117
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-sc-002",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "目前治疗老年性痴呆症最常用的药物是( )",
+      "options": {
+        "A": "拟胆碱药",
+        "B": "抗胆碱药",
+        "C": "拟多巴胺药",
+        "D": "多巴胺受体阻断药",
+        "E": "肾上腺素受体激动药"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "学习、记忆障碍是老年痴呆的突出症状，目前临床常用的抗老年痴呆的药物是中枢胆碱酯酶抑制药多奈哌齐等。",
+      "related_kp_ids": [
+        "ch08-kp-002",
+        "ch08-kp-001",
+        "ch08-kp-007"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        58,
+        61
+      ],
+      "answer_source_lines": [
+        119,
+        119
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-sc-003",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "抗精神分裂症药主要影响的受体是（）",
+      "options": {
+        "A": "胆碱受体",
+        "B": "GABA 受体",
+        "C": "DA 受体",
+        "D": "5-HT 受体"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "中脑-边缘通路和中脑-皮层通路的 DA 功能是调控人类的精神活动，前者主要调控情绪反应，后者主要参与认知、思想、感觉、理解和推理能力的调控。目前认为 I 型精神分裂症主要与这两个 DA 通路功能亢进密切相关。",
+      "related_kp_ids": [
+        "ch08-kp-004",
+        "ch08-kp-014",
+        "ch08-kp-012"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        63,
+        65
+      ],
+      "answer_source_lines": [
+        121,
+        121
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-sc-004",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "脑内 GABA 浓度最高的脑区是（）",
+      "options": {
+        "A": "海马",
+        "B": "蓝斑核",
+        "C": "黑质",
+        "D": "纹状体",
+        "E": "大脑皮质"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "黑质是脑内 GABA 浓度最高的脑区。",
+      "related_kp_ids": [
+        "ch08-kp-003",
+        "ch08-kp-009",
+        "ch08-kp-004"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        67,
+        70
+      ],
+      "answer_source_lines": [
+        123,
+        123
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-sc-005",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "人类调节锥体外系运动的最高级中枢是（）",
+      "options": {
+        "A": "海马",
+        "B": "蓝斑核",
+        "C": "黑质",
+        "D": "纹状体",
+        "E": "大脑皮质"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "纹状体是人类调节锥体外系运动的最高级中枢，乙酰胆碱与多巴胺两系统功能间的平衡失调则会出现运动障碍。",
+      "related_kp_ids": [
+        "ch08-kp-011",
+        "ch08-kp-002",
+        "ch08-kp-003"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        72,
+        75
+      ],
+      "answer_source_lines": [
+        124,
+        124
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-sc-006",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "CNS 内主要的兴奋性递质是（）",
+      "options": {
+        "A": "组胺",
+        "B": "GABA",
+        "C": "DA",
+        "D": "神经肽",
+        "E": "Glu"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "谷氨酸是 CNS 内主要的兴奋性递质，脑内 50% 以上的突触是以谷氨酸为递质的兴奋性突触。",
+      "related_kp_ids": [
+        "ch08-kp-003",
+        "ch08-kp-005",
+        "ch08-kp-004"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        77,
+        81
+      ],
+      "answer_source_lines": [
+        126,
+        126
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-sc-007",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "镇静催眠药的作用靶点是（）",
+      "options": {
+        "A": "GABA $_{B}$ 受体",
+        "B": "GABA $_{A}$ 受体",
+        "C": "DA 受体",
+        "D": "5-HT 受体",
+        "E": "组胺受体"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "GABA $_{A}$ 受体是化学门控离子通道受体家族成员，是镇静催眠药和一些抗癫痫药的作用靶点。",
+      "related_kp_ids": [
+        "ch08-kp-004",
+        "ch08-kp-012",
+        "ch08-kp-014"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        83,
+        86
+      ],
+      "answer_source_lines": [
+        128,
+        128
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-mc-001",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "属于兴奋性氨基酸受体的是（ ）",
+      "options": {
+        "A": "GABA受体",
+        "B": "NMDA受体",
+        "C": "非NMDA受体",
+        "D": "代谢性谷氨酸受体",
+        "E": "5-HT受体"
+      },
+      "shared_options": null,
+      "answer": "BCD",
+      "explanation": "谷氨酸受体分为两类：①离子型受体：NMDA 受体、AMPA 受体及 KA 受体。②代谢型谷氨酸受体。",
+      "related_kp_ids": [
+        "ch08-kp-007",
+        "ch08-kp-008",
+        "ch08-kp-006"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        90,
+        90
+      ],
+      "answer_source_lines": [
+        132,
+        132
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-mc-002",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 2,
+      "stem": "目前认为与 DA 有关的疾病包括（）",
+      "options": {
+        "A": "帕金森病",
+        "B": "癫痫",
+        "C": "精神分裂症",
+        "D": "老年性痴呆",
+        "E": "惊厥"
+      },
+      "shared_options": null,
+      "answer": "AC",
+      "explanation": "DA 是脑内重要的神经递质。在大脑的运动控制、情感思维和神经内分泌方面发挥重要的生理作用，与帕金森病、精神分裂症、药物依赖与成瘾的发生、发展密切相关。",
+      "related_kp_ids": [
+        "ch08-kp-011",
+        "ch08-kp-012",
+        "ch08-kp-002"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        92,
+        95
+      ],
+      "answer_source_lines": [
+        134,
+        134
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-mc-003",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 3,
+      "stem": "中枢神经递质包括（ ）",
+      "options": {
+        "A": "乙酰胆碱",
+        "B": "GABA",
+        "C": "DA",
+        "D": "5-HT",
+        "E": "组胺"
+      },
+      "shared_options": null,
+      "answer": "ABCDE",
+      "explanation": "中枢神经递质有乙酰胆碱、GABA、兴奋性氨基酸、NA、DA、5-HT、组胺、神经肽。",
+      "related_kp_ids": [
+        "ch08-kp-001",
+        "ch08-kp-003",
+        "ch08-kp-002"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        97,
+        99
+      ],
+      "answer_source_lines": [
+        136,
+        136
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-fb-001",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "人类中枢 DA 神经通路包括 ____、____、和 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "黑质-纹状体通路 中脑-边缘通路 中脑-皮层通路 结节-漏斗通路",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch08-kp-011",
+        "ch08-kp-012",
+        "ch08-kp-001"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        103,
+        103
+      ],
+      "answer_source_lines": [
+        140,
+        140
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-fb-002",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "谷氨酸受体离子型受体包括 ____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "NMDA 受体 AMPA 受体 KA 受体",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch08-kp-007",
+        "ch08-kp-006"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        105,
+        105
+      ],
+      "answer_source_lines": [
+        142,
+        142
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch08-es-001",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "中枢神经递质有哪些？分别有什么特点？",
+      "options": null,
+      "shared_options": null,
+      "answer": "中枢神经递质：①乙酰胆碱，第一个被发现的脑内神经递质，主要涉及觉醒、学习、记忆、运动调节。②GABA，脑内最重要的抑制性神经递质，GABA受体分 $\\mathrm{GABA_A}$ 、 $\\mathrm{GABA_B}$ 、 $\\mathrm{GABA_C}$ 三型，脑内以 $\\mathrm{GABA_A}$ 为主，是镇静催眠药和抗癫痫药的作用靶点。③兴奋性氨基酸，谷氨酸是CNS内主要的兴奋性氨基酸，通过受体的介导参与快速的兴奋性突触传导，在学习、记忆、神经元的可塑性、神经发育等也发挥重要作用。④NE，脑内NE特点与外周神经系统相似与药物的抗抑郁作用有关。⑤DA，脑内重要的神经递质，DA神经元在大脑的运动控制、情感思维和神经内分泌方面有重要作用，与帕金森病、精神分裂症、药物依赖性和成瘾性密切相关。⑥5-HT，脑内5-HT能神经参与心血管活动、觉醒-睡眠周期、痛觉、精神情感活动和下丘脑-垂体的神经内分泌活动的调节。⑦组胺，脑内含组胺神经元生理作用不清楚，其受体分为三种， $\\mathrm{H}_{1}$ 、 $\\mathrm{H}_{2}$ 、 $\\mathrm{H}_{3}$ 受体。⑧神经肽，最早确定的有加压素和缩宫素。大多数神经肽参与突触信息传递，发挥神经递质或神经调质作用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch08-kp-011",
+        "ch08-kp-001",
+        "ch08-kp-006"
+      ],
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        109,
+        109
+      ],
+      "answer_source_lines": [
+        146,
+        146
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 8,
+      "chapter_title": "第八章 中枢神经递质及其受体",
+      "question_id": "ch08-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/08_第八章_中枢神经递质及其受体.md",
+      "source_lines": [
+        109,
+        109
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "中枢神经递质有哪些？分别有什么特点？"
+    }
+  ]
+}

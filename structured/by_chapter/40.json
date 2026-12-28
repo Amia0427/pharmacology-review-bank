@@ -1,0 +1,633 @@
+{
+  "chapter": {
+    "chapter_num": 40,
+    "code": "40",
+    "title": "第四十章 抗病毒药",
+    "short_title": "抗病毒药",
+    "page": 150,
+    "source_file": "chapters/40_第四十章_抗病毒药.md",
+    "line_count": 114,
+    "kp_count": 5,
+    "question_count": 16,
+    "answered_count": 16,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 13,
+      "judge": 2,
+      "fill_blank": 1
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch40-kp-001",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "阿昔洛韦（无环鸟苷）和伐昔洛韦",
+      "content": "1. 阿昔洛韦（无环鸟苷）和伐昔洛韦 抑制 DNA 多聚酶，阻止 DNA 合成，适用于单纯疱疹病毒、带状疱疹病毒感染和乙型肝炎。口服难吸收，需静脉点滴，不良反应少。",
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch40-kp-002",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "碘苷",
+      "content": "2. 碘苷 抑制 DNA 复制而抗 DNA 病毒，毒性大，仅局部用于单纯疱疹病毒感染。利巴韦林（ribavirin，病毒唑）为广谱抗病毒药，防止甲、乙型流感，腺病毒肺炎，麻疹，甲型肝炎等。",
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch40-kp-003",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "阿糖腺苷",
+      "content": "3. 阿糖腺苷 在体内转变为三磷酸化物，抑制 DNA 合成，静脉点滴治疗单纯疱疹病毒性脑炎，外用治疗角膜炎，不良反应轻微但有致畸作用。",
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch40-kp-004",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "齐多夫定",
+      "content": "4. 齐多夫定 为治疗艾滋病的第一个药物，抑制 HIV 逆转录过程阻止其复制，减轻艾滋病症状，但可抑制骨髓。",
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch40-kp-005",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "金刚烷胺",
+      "content": "5. 金刚烷胺 干扰 RNA 病毒穿入宿主细胞并抑制其复制，用于防治亚洲甲型流感，也用于治疗帕金森病。",
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch40-sc-001",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "只对表浅部真菌感染有效的药物是（）",
+      "options": {
+        "A": "两性霉素 B",
+        "B": "制霉素",
+        "C": "灰黄霉素",
+        "D": "伊曲康唑",
+        "E": "特比萘芬"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "灰黄霉素只对表浅部真菌感染有效。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        21,
+        23
+      ],
+      "answer_source_lines": [
+        81,
+        81
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-002",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "对真菌性脑膜炎有效的是（）",
+      "options": {
+        "A": "制霉菌素",
+        "B": "克霉唑",
+        "C": "两性霉素 B",
+        "D": "灰黄霉素",
+        "E": "咪康唑"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "真菌性脑膜炎可鞘内注射两性霉素 B 进行治疗。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        25,
+        27
+      ],
+      "answer_source_lines": [
+        82,
+        82
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-003",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "灰黄霉素最常用于治疗（）",
+      "options": {
+        "A": "真菌性脑膜炎",
+        "B": "真菌性肠炎",
+        "C": "真菌性肺炎",
+        "D": "甲癣",
+        "E": "以上均是"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "灰黄霉素最常用于皮肤真菌所致的头癣、体癣、股癣、甲癣等。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        29,
+        31
+      ],
+      "answer_source_lines": [
+        84,
+        84
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-004",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "对真菌性脑膜炎疗效好的是（）",
+      "options": {
+        "A": "酮康唑",
+        "B": "咪康唑",
+        "C": "氟康唑",
+        "D": "伊曲康唑",
+        "E": "特比萘酚"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "上述药物中氟康唑可透过血脑屏障达到有效血药浓度，对真菌性脑膜炎效果最好。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        33,
+        34
+      ],
+      "answer_source_lines": [
+        86,
+        86
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-005",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "广泛用于浅部和深部真菌感染的药物是（）",
+      "options": {
+        "A": "灰黄霉素",
+        "B": "两性霉素 B",
+        "C": "制霉菌素",
+        "D": "克霉唑",
+        "E": "伊曲康唑"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "伊曲康唑对浅部和深部真菌感染均有效，且不良反应少。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        36,
+        38
+      ],
+      "answer_source_lines": [
+        88,
+        88
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-006",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "对深部和浅部真菌感染均有良好效果且毒性较小的药物是（）",
+      "options": {
+        "A": "灰黄霉素",
+        "B": "氟康唑",
+        "C": "制霉菌素",
+        "D": "两性霉素 B",
+        "E": "克霉唑"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "氟康唑不良反应较其他抗真菌药少见，对深部和浅部真菌感染均有良好效果。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        40,
+        42
+      ],
+      "answer_source_lines": [
+        90,
+        90
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-007",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "真菌性脑膜炎可选用（）",
+      "options": {
+        "A": "po 特比萘芬",
+        "B": "po 伊曲康唑",
+        "C": "iv 氟康唑",
+        "D": "iv 咪康唑",
+        "E": "iv 两性霉素 B"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "上述药物中氟康唑可透过血脑屏障达到有效血药浓度，对真菌性脑膜炎效果最好。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        44,
+        45
+      ],
+      "answer_source_lines": [
+        92,
+        92
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-008",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "真菌性脑膜炎宜选用（）",
+      "options": {
+        "A": "制霉菌素",
+        "B": "灰黄霉素",
+        "C": "两性霉素 B",
+        "D": "克霉唑",
+        "E": "特比萘酚"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "真菌性脑膜炎可用两性霉素 B 鞘内注射进行治疗。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        47,
+        49
+      ],
+      "answer_source_lines": [
+        94,
+        94
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-009",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "下列对癣菌感染有效的药物是（）",
+      "options": {
+        "A": "制霉菌素",
+        "B": "灰黄霉素",
+        "C": "两性霉素 B",
+        "D": "克霉唑",
+        "E": "米康唑"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "灰黄霉素最常用于皮肤真菌所致的头癣、体癣、股癣、甲癣等。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        51,
+        53
+      ],
+      "answer_source_lines": [
+        96,
+        96
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-010",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "口服给药对甲癣有良效且在指甲中停留时间可达数周的药物是（）",
+      "options": {
+        "A": "两性霉素 B",
+        "B": "酮康唑",
+        "C": "灰黄霉素",
+        "D": "制霉菌素",
+        "E": "咪康唑"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "灰黄霉素可沉积在皮肤、毛发及指（趾）甲的角蛋白前体中，抑制各种癣菌，因不易透过表皮角质层，外用无效，只能口服用于各种皮肤癣病。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        55,
+        56
+      ],
+      "answer_source_lines": [
+        98,
+        98
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-011",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "尚具有抗震颤麻痹作用的抗病毒药物是（）",
+      "options": {
+        "A": "阿昔洛韦",
+        "B": "利巴韦林",
+        "C": "阿糖腺苷",
+        "D": "金刚烷胺",
+        "E": "灰黄霉素"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "金刚烷胺是抗病毒药，同时可增强多巴胺的功能，具有抗震颤麻痹的作用。",
+      "related_kp_ids": [
+        "ch40-kp-003",
+        "ch40-kp-005",
+        "ch40-kp-001"
+      ],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        58,
+        59
+      ],
+      "answer_source_lines": [
+        100,
+        100
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-012",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "通过干扰 RNA 病毒穿入宿主细胞，抑制病毒脱壳及核酸释放的药物是（）",
+      "options": {
+        "A": "阿昔洛韦",
+        "B": "利巴韦林",
+        "C": "阿糖腺苷",
+        "D": "金刚烷胺",
+        "E": "更昔洛韦"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "阿昔洛韦、更昔洛韦、利巴韦林和阿糖腺苷的抗病毒机制是阻碍生物合成，金刚烷胺的抗病毒机制是阻碍病毒穿入和脱壳。",
+      "related_kp_ids": [
+        "ch40-kp-005",
+        "ch40-kp-003",
+        "ch40-kp-001"
+      ],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        61,
+        62
+      ],
+      "answer_source_lines": [
+        102,
+        102
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-sc-013",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "作为抗艾滋病病毒的鸡尾酒疗法的药物主要成分的是（）",
+      "options": {
+        "A": "阿昔洛韦",
+        "B": "利巴韦林",
+        "C": "齐多夫定",
+        "D": "金刚烷胺",
+        "E": "干扰素"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "齐多夫定是抗 HIV 药，也是治疗 AIDS 的首选药。",
+      "related_kp_ids": [
+        "ch40-kp-004",
+        "ch40-kp-005",
+        "ch40-kp-001"
+      ],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        64,
+        65
+      ],
+      "answer_source_lines": [
+        104,
+        104
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-jg-001",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "灰黄霉素口服用于治疗各种癣病。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "灰黄霉素最常用于皮肤真菌所致的头癣、体癣、股癣、甲癣等。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        73,
+        73
+      ],
+      "answer_source_lines": [
+        112,
+        112
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-jg-002",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 2,
+      "stem": "灰黄霉素外用涂抹法和口服法治疗癣病具有相同疗效。",
+      "options": null,
+      "shared_options": null,
+      "answer": "×",
+      "explanation": "灰黄霉素外用涂抹无效。",
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        75,
+        75
+      ],
+      "answer_source_lines": [
+        114,
+        114
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch40-fb-001",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "两性霉素 B 适用于 真菌治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "深部",
+      "explanation": null,
+      "related_kp_ids": [],
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        69,
+        69
+      ],
+      "answer_source_lines": [
+        108,
+        108
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 40,
+      "chapter_title": "第四十章 抗病毒药",
+      "question_id": "ch40-fb-001",
+      "question_type": "fill_blank",
+      "number": 1,
+      "source_file": "chapters/40_第四十章_抗病毒药.md",
+      "source_lines": [
+        69,
+        69
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "两性霉素 B 适用于 真菌治疗。"
+    }
+  ]
+}

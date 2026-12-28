@@ -1,0 +1,21 @@
+{
+  "name": "药理学 · 典籍护眼复习系统",
+  "short_name": "药理复习",
+  "description": "药理学本科期末护眼沉浸式精讲阅读、智能悬浮知识点与题库刷题 PWA 应用",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F2E9",
+  "theme_color": "#24665A",
+  "lang": "zh-CN",
+  "categories": ["education", "medical", "books"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

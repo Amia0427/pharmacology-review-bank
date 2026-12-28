@@ -1,0 +1,308 @@
+{
+  "chapter": {
+    "chapter_num": 1,
+    "code": "01",
+    "title": "第一章 绪言",
+    "short_title": "绪言",
+    "page": 2,
+    "source_file": "chapters/01_第一章_绪言.md",
+    "line_count": 70,
+    "kp_count": 5,
+    "question_count": 6,
+    "answered_count": 6,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 4,
+      "fill_blank": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch01-kp-001",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "药理学",
+      "content": "1. 药理学 是研究药物与机体（包括病原体）间相互作用及作用规律的一门学科。",
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch01-kp-002",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "药物",
+      "content": "2. 药物 凡能影响（或帮助体现）机体的生化过程、生理功能及病理状态，用于预防、诊断和治疗疾病以及计划生育的物质都属于药物范畴。",
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch01-kp-003",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "药物效应动力学（药效动力学或药效学）",
+      "content": "3. 药物效应动力学（药效动力学或药效学） 研究药物对机体的作用及作用规律，包括药物的药理作用、作用机制、临床应用、不良反应和禁忌证等。",
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch01-kp-004",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "药物代谢动力学(药代动力学或药动学)研究机体对药",
+      "content": "4. 药物代谢动力学(药代动力学或药动学)研究机体对药物的处置过程, 包括药物的体内过程 (吸收、分布、生物转化和排泄) 和血药浓度随时间变化的规律。",
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch01-kp-005",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "药理学的学科任务",
+      "content": "5. 药理学的学科任务 主要是阐明药物与机体（包括病原体）间相互作用的规律，为指导临床合理用药及防治疾病提供理论依据；促进研究开发新药和发现药物新用途；促进其他生命科学的发展。",
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch01-sc-001",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "研究药物与机体间相互作用的科学是（）",
+      "options": {
+        "A": "药效学",
+        "B": "药动学",
+        "C": "药物学",
+        "D": "药理学",
+        "E": "药剂学"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "药理学是研究药物与机体（含病原体）相互作用及作用规律的学科。包括：药物效应动力学——研究药物对机体的作用及作用机制；药物代谢动力学——研究药物在机体的影响下所发生的变化和规律。",
+      "related_kp_ids": [
+        "ch01-kp-001",
+        "ch01-kp-005",
+        "ch01-kp-004"
+      ],
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        21,
+        23
+      ],
+      "answer_source_lines": [
+        58,
+        58
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch01-sc-002",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "关于药物的描述，错误的是（）",
+      "options": {
+        "A": "药物均能产生一定的药理作用",
+        "B": "临床用药均有一定的剂量范围",
+        "C": "多数药物作用于受体",
+        "D": "毒物不能成为药物",
+        "E": "药物均有一定的不良反应"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "药物均能产生一定的药理作用和不良反应，有一定的剂量范围，多数药物通过其受体发挥作用。药物与毒物之间是量变的关系。",
+      "related_kp_ids": [
+        "ch01-kp-002",
+        "ch01-kp-003",
+        "ch01-kp-005"
+      ],
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        25,
+        30
+      ],
+      "answer_source_lines": [
+        60,
+        60
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch01-sc-003",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "药代动力学是研究（）",
+      "options": {
+        "A": "药物的作用机制",
+        "B": "影响药物疗效的因素",
+        "C": "药物对机体的作用",
+        "D": "药物与机体间相互作用的规律",
+        "E": "机体对药物作用的影响"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "药理学是研究药物与机体（含病原体）相互作用及作用规律的学科。包括：药物效应动力学——研究药物对机体的作用及作用机制；药物代谢动力学——研究药物在机体的影响下所发生的变化和规律。",
+      "related_kp_ids": [
+        "ch01-kp-004",
+        "ch01-kp-003",
+        "ch01-kp-005"
+      ],
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        32,
+        37
+      ],
+      "answer_source_lines": [
+        62,
+        62
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch01-sc-004",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "以下对药理学概念的叙述，正确的一项是（）",
+      "options": {
+        "A": "研究药物与机体间互相作用规律及其机制的科学",
+        "B": "药理学是新药的临床前药理学的简称",
+        "C": "药理学是临床药理学的简称",
+        "D": "阐明机体对药物的作用",
+        "E": "药理学是研究药物代谢的科学"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "药理学是研究药物与机体间互相作用规律及其机制的科学，它既研究药物对机体的作用（药物效应动力学），也研究机体对药物的处置规律（药物代谢动力学）。",
+      "related_kp_ids": [
+        "ch01-kp-001",
+        "ch01-kp-004",
+        "ch01-kp-005"
+      ],
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        39,
+        44
+      ],
+      "answer_source_lines": [
+        64,
+        64
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch01-fb-001",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "Pharmacology 的研究内容包括 ____ 和 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "药物效应动力学 药物代谢动力学",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch01-kp-004"
+      ],
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        48,
+        48
+      ],
+      "answer_source_lines": [
+        68,
+        68
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch01-fb-002",
+      "chapter_num": 1,
+      "chapter_title": "第一章 绪言",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "药理学是____的学科。其中药物效应动力学是研究____的学科，而药物代谢动力学是研究____的学科。",
+      "options": null,
+      "shared_options": null,
+      "answer": "研究药物与机体（含病原体）相互作用及作用规律的学科 药物对机体的作用及作用规律机体对药物的处置过程",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch01-kp-004",
+        "ch01-kp-003",
+        "ch01-kp-001"
+      ],
+      "source_file": "chapters/01_第一章_绪言.md",
+      "source_lines": [
+        50,
+        50
+      ],
+      "answer_source_lines": [
+        70,
+        70
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

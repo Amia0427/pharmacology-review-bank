@@ -1,0 +1,663 @@
+{
+  "chapter": {
+    "chapter_num": 34,
+    "code": "34",
+    "title": "第三十四章 大环内酯类及林可霉素类抗生素",
+    "short_title": "大环内酯类及林可霉素类抗生素",
+    "page": 134,
+    "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+    "line_count": 257,
+    "kp_count": 3,
+    "question_count": 18,
+    "answered_count": 18,
+    "needs_review_count": 0,
+    "dedup_removed_count": 31,
+    "question_type_counts": {
+      "single_choice": 9,
+      "judge": 2,
+      "fill_blank": 4,
+      "essay": 3
+    },
+    "notes": "collapsed 1 repeated chapter title header(s)"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch34-kp-001",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "section_path": [
+        "内容提要",
+        "一、大环内酯类"
+      ],
+      "heading": "基本共性",
+      "content": "1. 基本共性 ①第一代如红霉素口服吸收易被破坏，常制成肠溶片或酯化物如乙酰螺旋霉素、琥乙红霉素等。第二代如罗红霉素、克拉霉素和阿奇霉素及第三代的喹红霉素、泰利霉素等口服吸收好且分布广泛，半衰期显著延长，其中阿奇霉素在本类药物中半衰期最长，可达35～48小时。②大环内酯类药物的抗菌机制是与细菌核糖体的50s亚基结合，抑制细菌蛋白质合成过程的转肽和移位，从而阻碍细菌的蛋白质合成。细菌可通过靶位甲基化修饰、产生水解酶以及增强主动外排系统功能等产生耐药性。③大环内酯类药物为快速抑菌剂，对革兰氏阳性菌抗菌活性较强，如葡萄球菌、肺炎链球菌、白喉杆菌等；对某些革兰氏阴性菌如脑膜炎奈瑟菌、流感嗜血杆菌、百日咳鲍特菌等也较敏感；对嗜肺军团菌、空肠弯曲菌等也有抑制作用；对衣原体、肺炎支原体、立克次体、螺旋体也有抑制作用。④临床可用于上述病原微生物所致呼吸道、皮肤软组织等感染的治疗，尤其是军团菌病、支原体肺炎可作为治疗的首选药物，其中又以阿奇霉素作为本类药物的首选药物。⑤局部刺激性强、胃肠道反应、肝毒性反应、过敏反应等。",
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": "deduplicated 2 内容提要 blocks; kept block #1 (most complete)"
+    },
+    {
+      "id": "ch34-kp-002",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "section_path": [
+        "内容提要",
+        "一、大环内酯类"
+      ],
+      "heading": "代表药物",
+      "content": "2. 代表药物 ①红霉素：第一代大环内酯类，不耐酸、口服易被破坏，胆汁中血药浓度高；抗菌谱窄；主要作为青霉素替代品用于青霉素过敏患者或耐青霉素的革兰氏阳性菌感染的治疗。②阿奇霉素：第二代大环内酯类，耐酸、口服吸收较好、分布广泛，半衰期在本类药物中最长；抗菌活性较第一代大环内酯类显著增强，抗菌谱扩大，对革兰氏阴性杆菌包括沙门氏菌、大肠杆菌、志贺氏菌具有抗菌活性，对结核分枝杆菌也具有一定抗菌活性；阿奇霉素是本类药物中治疗支原体肺炎的首选药物。③泰利霉素：第三代大环内酯类，耐酸、抗菌活性强、不易产生耐药性，与第一、二无交叉耐药性，还具有免疫调节、抗炎、抗肿瘤等非抗菌作用。",
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": "deduplicated 2 内容提要 blocks; kept block #1 (most complete)"
+    },
+    {
+      "id": "ch34-kp-003",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "section_path": [
+        "内容提要",
+        "二、林可霉素类"
+      ],
+      "heading": "林可霉素类",
+      "content": "克林霉素：口服吸收完全，分布广泛、穿透力强、骨髓中浓度与血药浓度相当、骨组织浓度为血药浓度 1/3，主要经肝代谢，代谢产物经尿和胆汁排泄。克拉霉素通过与核糖体 50s 亚基结合，抑制肽酰基转移酶的活性，使肽链延伸受阻而抑制细菌蛋白质合成。对革兰氏阳性菌如金黄色葡萄球菌（MRSA 除外）、表皮葡萄球菌、链球菌、肺炎球菌和白喉杆菌等有很强抗菌活性，对少数革兰氏阴性菌如脑膜炎奈瑟菌有一定作用，对多数厌氧菌包括脆弱拟杆菌有强大的抗菌活性。临床主要用于厌氧菌感染、敏感的革兰氏阳性球菌所致感染，特别是由金黄色葡萄球菌所致的急、慢性骨髓炎及关节感染。不良反应有胃肠道反应、过敏反应等，约 4% 的患者可引起二重感染，特别是艰难梭菌引起假膜性肠炎。",
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": "deduplicated 2 内容提要 blocks; kept block #1 (most complete)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch34-sc-001",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "下列药物中可首选用于支原体肺炎治疗的是（）",
+      "options": {
+        "A": "阿奇霉素",
+        "B": "异烟肼",
+        "C": "土霉素",
+        "D": "对氨基水杨酸",
+        "E": "庆大霉素"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "阿奇霉素是支原体肺炎治疗的首选药。",
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        21,
+        22
+      ],
+      "answer_source_lines": [
+        138,
+        138
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-002",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "下面对 erythromycin 的描述错误的是（）",
+      "options": {
+        "A": "口服可吸收",
+        "B": "支原体感染效果好",
+        "C": "主要经胆汁排泄",
+        "D": "对革兰氏阳性菌有较强抗菌作用",
+        "E": "对嗜肺军团菌有效"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "erythromycin 为红霉素，口服吸收时易被胃酸破坏，吸收少。",
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-003",
+        "ch34-kp-002"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        24,
+        28
+      ],
+      "answer_source_lines": [
+        140,
+        140
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-003",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "erythromycin 的主要不良反应除胃肠道反应外还有（）",
+      "options": {
+        "A": "肝、肾损害",
+        "B": "局部刺激性强、肝损害、",
+        "C": "肾损害、局部刺激性强",
+        "D": "骨髓抑制、肝损害",
+        "E": "骨髓抑制、局部刺激性强"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "erythromycin 为红霉素，不良反应有局部刺激性强、胃肠道反应、肝毒性反应、过敏反应等。",
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        30,
+        34
+      ],
+      "answer_source_lines": [
+        142,
+        142
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-004",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "乙酰螺旋霉素属于（）",
+      "options": {
+        "A": "头孢菌素类",
+        "B": "大环内酯类",
+        "C": "四环素类",
+        "D": "氨基糖苷类",
+        "E": "喹诺酮类"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "乙酰螺旋霉素属大环内酯类抗生素。",
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        36,
+        39
+      ],
+      "answer_source_lines": [
+        144,
+        144
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-005",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "作用机制与抑制叶酸代谢无关的药物是( )",
+      "options": {
+        "A": "MTX",
+        "B": "SD",
+        "C": "乙胺嘧啶",
+        "D": "克林霉素",
+        "E": "SMZ"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "克林霉素主要通过与核糖体 50s 亚基结合，抑制细菌蛋白质合成而发挥作用，与叶酸代谢无关。",
+      "related_kp_ids": [
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        41,
+        43
+      ],
+      "answer_source_lines": [
+        146,
+        146
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-006",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "可首选用于治疗难辨梭菌引起的假膜性肠炎的药物是（）",
+      "options": {
+        "A": "竣苄西林",
+        "B": "头孢氨苄",
+        "C": "氧氟沙星",
+        "D": "万古霉素",
+        "E": "庆大霉素"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "难辨梭菌引起的假膜性肠炎可首选万古霉素进行治疗。",
+      "related_kp_ids": [
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        91,
+        93
+      ],
+      "answer_source_lines": [
+        147,
+        147
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-007",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "下列药物中与红霉素合用可产生拮抗作用的是（）",
+      "options": {
+        "A": "万古霉素",
+        "B": "克林霉素",
+        "C": "链霉素",
+        "D": "青霉素",
+        "E": "头孢氨苄"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "克林霉素与红霉素作用机制相同，两者合用时会竞争抗菌作用位点，降低疗效。",
+      "related_kp_ids": [
+        "ch34-kp-003",
+        "ch34-kp-002",
+        "ch34-kp-001"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        95,
+        97
+      ],
+      "answer_source_lines": [
+        149,
+        149
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-008",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "下列药物对支原体肺炎感染无效的是（）",
+      "options": {
+        "A": "红霉素",
+        "B": "氯霉素",
+        "C": "四环素",
+        "D": "青霉素",
+        "E": "莫西沙星"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "青霉素对支原体感染无效，其余四种抗菌药物均对支原体有较好的抗菌活性。",
+      "related_kp_ids": [
+        "ch34-kp-002",
+        "ch34-kp-001",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        99,
+        101
+      ],
+      "answer_source_lines": [
+        151,
+        151
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-sc-009",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "下列病原微生物，红霉素无效的是（）",
+      "options": {
+        "A": "金黄色葡萄球菌",
+        "B": "嗜肺军团菌",
+        "C": "空肠弯曲菌",
+        "D": "螺旋体",
+        "E": "支原体"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "大环内酯类抗生素对螺旋体没有杀灭作用。",
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-003",
+        "ch34-kp-002"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        103,
+        106
+      ],
+      "answer_source_lines": [
+        153,
+        153
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-jg-001",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "克林霉素对许多厌氧菌脆弱拟杆菌感染有效。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "克林霉素对多种厌氧菌和脆弱拟杆菌具有良好的抗菌活性。",
+      "related_kp_ids": [
+        "ch34-kp-003",
+        "ch34-kp-002",
+        "ch34-kp-001"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        120,
+        121
+      ],
+      "answer_source_lines": [
+        165,
+        165
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-jg-002",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 2,
+      "stem": "罗红霉素是大环内酯类抗生素。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "罗红霉素是第一代大环内酯类抗生素。",
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        123,
+        123
+      ],
+      "answer_source_lines": [
+        166,
+        166
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-fb-001",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "可首选用于治疗嗜肺军团菌感染的药物是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "可首选用于治疗嗜肺军团菌感染的药物是 ____。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        110,
+        110
+      ],
+      "answer_source_lines": [
+        192,
+        192
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-fb-002",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "下列病原微生物感染所致疾病的首选治疗药物是：钩端螺旋体感染首选____；肺炎支原体感染首选____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "下列病原微生物感染所致疾病的首选治疗药物是：钩端螺旋体感染首选____；肺炎支原体感染首选____。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        112,
+        112
+      ],
+      "answer_source_lines": [
+        194,
+        194
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-fb-003",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "广谱抗菌药长期使用引起的假膜性肠炎可选用____治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "广谱抗菌药长期使用引起的假膜性肠炎可选用____治疗。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        114,
+        114
+      ],
+      "answer_source_lines": [
+        196,
+        196
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-fb-004",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "可通过与敏感菌核糖体 50s 亚基特异结合、抑制细菌蛋白质合成的抗菌药物有 ____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "可通过与敏感菌核糖体 50s 亚基特异结合、抑制细菌蛋白质合成的抗菌药物有 ____、____、____。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        116,
+        116
+      ],
+      "answer_source_lines": [
+        198,
+        198
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-es-001",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "比较青霉素 G 和红霉素的抗菌谱。",
+      "options": null,
+      "shared_options": null,
+      "answer": "青霉素 G 与红霉素的抗菌谱均较窄，主要是对大多数革兰氏阳性菌及部分革兰氏阴性菌具有强大的抗菌活性，红霉素的抗菌活性不如青霉素。 青霉素 G 抗菌谱包括①革兰氏阳性球菌：青霉素 G 对大多数革兰氏阳性球菌如溶血性链球菌、肺炎球菌、草绿色链球菌、不产生β-内酰胺酶的金黄色葡萄球菌及多数表葡球菌等作用强，但对肠球菌敏感性较差；②革兰氏阳性杆菌：如白喉杆菌、炭疽杆菌及革兰氏阳性厌氧杆菌如产气荚膜杆菌、破伤风杆菌等均对青霉素 G 敏感；③革兰氏阴性球菌：脑膜炎球菌和淋球菌对青霉素 G 亦敏感，前者罕见耐药，但对后者敏感的已日益减少；④梅毒、钩端、回归热螺旋体及放线菌均对青霉素 G 高度敏感。对大多数革兰氏阴性杆菌作用较弱，对真菌、原虫、立克次体、病毒等无效。红霉素抗菌谱包括：①对革兰氏阳性菌抗菌活性较强，如葡萄球菌、肺炎链球菌、白喉杆菌等；②对某些革兰氏阴性菌如脑膜炎奈瑟菌、流感嗜血杆菌、百日咳鲍特菌等也较敏感；③对嗜肺军团菌、空肠弯曲菌等也有抑制作用；④对衣原体、肺炎支原体、立克次体、螺旋体也有抑制作用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-002",
+        "ch34-kp-003",
+        "ch34-kp-001"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        127,
+        127
+      ],
+      "answer_source_lines": [
+        170,
+        171
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-es-002",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述红霉素和四环素在抗菌谱方面的共性。",
+      "options": null,
+      "shared_options": null,
+      "answer": "红霉素抗菌谱较窄，表现在：①对革兰氏阳性菌抗菌活性较强，如葡萄球菌、肺炎链球菌、白喉杆菌等；②对某些革兰氏阴性菌如脑膜炎奈瑟菌、百日咳鲍特菌等也较敏感；③对嗜肺军团菌、空肠弯曲菌等也有抑制作用；④对衣原体、肺炎支原体、立克次体、螺旋体也有抑制作用。四环素的抗菌谱广，对革兰氏阳性菌及革兰氏阴性菌均有快速的抑菌作用，是广谱抗生素。其抗菌谱的特点除对革兰氏阳性菌及革兰氏阴性菌均有作用外，对立克次体、支原体、衣原体及某些螺旋体也有较强的作用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002",
+        "ch34-kp-003"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        128,
+        128
+      ],
+      "answer_source_lines": [
+        255,
+        255
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch34-es-003",
+      "chapter_num": 34,
+      "chapter_title": "第三十四章 大环内酯类及林可霉素类抗生素",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 3,
+      "stem": "列举三类大环内酯类药物，并简述其体内过程及抗菌作用特点。",
+      "options": null,
+      "shared_options": null,
+      "answer": "①红霉素：第一代大环内酯类，不耐酸、口服易被破坏，胆汁中血药浓度高；抗菌谱窄，主要对革兰氏阳性菌、少数革兰氏阴性菌及衣原体、支原体等微生物有效；主要作为青霉素替代品用于青霉素过敏患者或耐青霉素的革兰氏阳性菌感染的治疗。②阿奇霉素：第二代大环内酯类，耐酸、口服吸收较好、分布广泛，半衰期在本类药物中最长；抗菌活性较第一代大环内酯类显著增强，抗菌谱扩大，对革兰氏阴性杆菌包括沙门氏菌、大肠杆菌、志贺氏菌具有抗菌活性，对结核分枝杆菌也具有一定抗菌活性；阿奇霉素是本类药物中治疗支原体肺炎的首选药物。③泰利霉素：第三代大环内酯类，耐酸、广谱、抗菌活性强、不易产生耐药性、与第一、二代无交叉耐药性、还具有免疫调节、抗炎、抗肿瘤等非抗菌作用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch34-kp-001",
+        "ch34-kp-002"
+      ],
+      "source_file": "chapters/34_第三十四章_大环内酯类及林可霉素类抗生素.md",
+      "source_lines": [
+        130,
+        130
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

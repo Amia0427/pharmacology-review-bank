@@ -1,0 +1,1265 @@
+{
+  "mode": "full",
+  "passed": true,
+  "summary": {
+    "chapters_validated": 43,
+    "total_questions": 580,
+    "lecture_questions": 495,
+    "self_study_questions": 85,
+    "objective_questions": 477,
+    "subjective_questions": 103,
+    "objective_pct": 82.24,
+    "knowledge_pct": 48.28,
+    "application_pct": 51.72,
+    "lecture_mastery_pct": {
+      "master": 70.1,
+      "familiar": 20.0,
+      "understand": 9.9
+    },
+    "unique_source_ids": 424
+  },
+  "privacy_scan": {
+    "blocklist_used": true,
+    "hit_count": 0,
+    "hits": []
+  },
+  "mock_exams": [
+    {
+      "id": "mock-A",
+      "title": "模拟卷A：期末机考全真模拟",
+      "question_count": 90,
+      "points_sum": 100.0,
+      "knowledge_points": 40.0,
+      "application_points": 60.0,
+      "chapters_covered": 35
+    },
+    {
+      "id": "mock-B",
+      "title": "模拟卷B：期末机考综合拔高",
+      "question_count": 90,
+      "points_sum": 100.0,
+      "knowledge_points": 40.0,
+      "application_points": 60.0,
+      "chapters_covered": 36
+    }
+  ],
+  "chapter_stats": [
+    {
+      "code": "00",
+      "title": "绪论",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 8,
+      "actual_total": 8,
+      "objective": 7,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5,
+        "familiar": 2,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 6,
+        "application": 2
+      },
+      "by_origin": {
+        "source_bank": 5,
+        "syllabus_supplement": 2,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 7,
+        "fill_blank": 1
+      }
+    },
+    {
+      "code": "01",
+      "title": "药物效应动力学",
+      "teaching_mode": "lecture",
+      "hours": 4,
+      "target_total": 34,
+      "actual_total": 34,
+      "objective": 28,
+      "subjective": 6,
+      "by_mastery": {
+        "familiar": 7,
+        "master": 24,
+        "understand": 3
+      },
+      "by_ability": {
+        "knowledge": 23,
+        "application": 11
+      },
+      "by_origin": {
+        "source_bank": 29,
+        "syllabus_supplement": 2,
+        "ability_extension": 3
+      },
+      "by_type": {
+        "single_choice": 25,
+        "multiple_choice": 2,
+        "judge": 1,
+        "fill_blank": 1,
+        "term": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "02",
+      "title": "药物代谢动力学",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 28,
+      "actual_total": 28,
+      "objective": 23,
+      "subjective": 5,
+      "by_mastery": {
+        "familiar": 6,
+        "master": 20,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 15,
+        "application": 13
+      },
+      "by_origin": {
+        "source_bank": 23,
+        "syllabus_supplement": 3,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 20,
+        "multiple_choice": 3,
+        "fill_blank": 1,
+        "term": 4
+      }
+    },
+    {
+      "code": "03",
+      "title": "影响药物效应的因素",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 3
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 1,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 3,
+        "multiple_choice": 1,
+        "term": 1
+      }
+    },
+    {
+      "code": "04",
+      "title": "传出神经系统药理学概论",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 10,
+      "actual_total": 10,
+      "objective": 8,
+      "subjective": 2,
+      "by_mastery": {
+        "master": 7,
+        "familiar": 2,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 6,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 7,
+        "syllabus_supplement": 2,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 7,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "05",
+      "title": "拟胆碱药和抗胆碱药",
+      "teaching_mode": "lecture",
+      "hours": 4,
+      "target_total": 33,
+      "actual_total": 33,
+      "objective": 27,
+      "subjective": 6,
+      "by_mastery": {
+        "master": 23,
+        "understand": 3,
+        "familiar": 7
+      },
+      "by_ability": {
+        "knowledge": 15,
+        "application": 18
+      },
+      "by_origin": {
+        "source_bank": 28,
+        "syllabus_supplement": 3,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 25,
+        "multiple_choice": 1,
+        "judge": 1,
+        "fill_blank": 2,
+        "essay": 4
+      }
+    },
+    {
+      "code": "06",
+      "title": "肾上腺素受体激动药与拮抗药",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 27,
+      "actual_total": 27,
+      "objective": 22,
+      "subjective": 5,
+      "by_mastery": {
+        "master": 19,
+        "familiar": 6,
+        "understand": 2
+      },
+      "by_ability": {
+        "application": 18,
+        "knowledge": 9
+      },
+      "by_origin": {
+        "source_bank": 23,
+        "syllabus_supplement": 3,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 19,
+        "multiple_choice": 2,
+        "judge": 1,
+        "fill_blank": 1,
+        "essay": 4
+      }
+    },
+    {
+      "code": "07",
+      "title": "中枢神经系统递质及其受体",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 4,
+      "actual_total": 4,
+      "objective": 3,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 4
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 2
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 1
+      },
+      "by_type": {
+        "single_choice": 2,
+        "multiple_choice": 1,
+        "fill_blank": 1
+      }
+    },
+    {
+      "code": "08",
+      "title": "局部麻醉药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 6,
+      "actual_total": 6,
+      "objective": 5,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 6
+      },
+      "by_ability": {
+        "knowledge": 3,
+        "application": 3
+      },
+      "by_origin": {
+        "source_bank": 4,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 4,
+        "multiple_choice": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "09",
+      "title": "镇静催眠药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 17,
+      "actual_total": 17,
+      "objective": 14,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 12,
+        "familiar": 3,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 9,
+        "application": 8
+      },
+      "by_origin": {
+        "source_bank": 13,
+        "syllabus_supplement": 2,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 12,
+        "multiple_choice": 1,
+        "judge": 1,
+        "fill_blank": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "10",
+      "title": "抗癫痫药和抗惊厥药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 6,
+      "actual_total": 6,
+      "objective": 5,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 6
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 4,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 4,
+        "multiple_choice": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "11",
+      "title": "治疗精神障碍的药物",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 25,
+      "actual_total": 25,
+      "objective": 21,
+      "subjective": 4,
+      "by_mastery": {
+        "master": 17,
+        "familiar": 6,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 11,
+        "application": 14
+      },
+      "by_origin": {
+        "source_bank": 16,
+        "ability_extension": 3,
+        "syllabus_supplement": 6
+      },
+      "by_type": {
+        "single_choice": 18,
+        "multiple_choice": 2,
+        "judge": 1,
+        "fill_blank": 2,
+        "essay": 2
+      }
+    },
+    {
+      "code": "12",
+      "title": "镇痛药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 18,
+      "actual_total": 18,
+      "objective": 15,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 13,
+        "understand": 2,
+        "familiar": 3
+      },
+      "by_ability": {
+        "knowledge": 9,
+        "application": 9
+      },
+      "by_origin": {
+        "source_bank": 15,
+        "ability_extension": 2,
+        "syllabus_supplement": 1
+      },
+      "by_type": {
+        "single_choice": 14,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "13",
+      "title": "解热镇痛抗炎药和抗痛风药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 18,
+      "actual_total": 18,
+      "objective": 15,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 13,
+        "understand": 2,
+        "familiar": 3
+      },
+      "by_ability": {
+        "knowledge": 9,
+        "application": 9
+      },
+      "by_origin": {
+        "source_bank": 13,
+        "ability_extension": 2,
+        "syllabus_supplement": 3
+      },
+      "by_type": {
+        "single_choice": 12,
+        "multiple_choice": 2,
+        "judge": 1,
+        "fill_blank": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "14",
+      "title": "治疗中枢神经系统退行性疾病的药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 6,
+      "actual_total": 6,
+      "objective": 5,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 6
+      },
+      "by_ability": {
+        "knowledge": 3,
+        "application": 3
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 3
+      },
+      "by_type": {
+        "single_choice": 4,
+        "multiple_choice": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "15",
+      "title": "利尿药和脱水药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 17,
+      "actual_total": 17,
+      "objective": 14,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 12,
+        "understand": 2,
+        "familiar": 3
+      },
+      "by_ability": {
+        "knowledge": 5,
+        "application": 12
+      },
+      "by_origin": {
+        "source_bank": 14,
+        "syllabus_supplement": 1,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 13,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "16",
+      "title": "抗高血压药",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 26,
+      "actual_total": 26,
+      "objective": 21,
+      "subjective": 5,
+      "by_mastery": {
+        "master": 18,
+        "familiar": 5,
+        "understand": 3
+      },
+      "by_ability": {
+        "knowledge": 12,
+        "application": 14
+      },
+      "by_origin": {
+        "source_bank": 22,
+        "syllabus_supplement": 2,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 18,
+        "multiple_choice": 1,
+        "judge": 2,
+        "fill_blank": 2,
+        "essay": 3
+      }
+    },
+    {
+      "code": "17",
+      "title": "调血脂药与抗动脉粥样硬化药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "knowledge": 3,
+        "application": 2
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 1,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 4,
+        "fill_blank": 1
+      }
+    },
+    {
+      "code": "18",
+      "title": "抗心绞痛药",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 10,
+      "actual_total": 10,
+      "objective": 8,
+      "subjective": 2,
+      "by_mastery": {
+        "master": 7,
+        "familiar": 2,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 6,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 9,
+        "syllabus_supplement": 1
+      },
+      "by_type": {
+        "single_choice": 8,
+        "fill_blank": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "19",
+      "title": "抗心律失常药",
+      "teaching_mode": "self_study",
+      "hours": 2,
+      "target_total": 7,
+      "actual_total": 7,
+      "objective": 6,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 7
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 5
+      },
+      "by_origin": {
+        "source_bank": 5,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 6,
+        "essay": 1
+      }
+    },
+    {
+      "code": "20",
+      "title": "抗心力衰竭药",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 26,
+      "actual_total": 26,
+      "objective": 21,
+      "subjective": 5,
+      "by_mastery": {
+        "master": 18,
+        "understand": 3,
+        "familiar": 5
+      },
+      "by_ability": {
+        "knowledge": 9,
+        "application": 17
+      },
+      "by_origin": {
+        "source_bank": 21,
+        "syllabus_supplement": 4,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 21,
+        "fill_blank": 2,
+        "essay": 3
+      }
+    },
+    {
+      "code": "21",
+      "title": "影响自体活性物质的药物",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 9,
+      "actual_total": 9,
+      "objective": 8,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 6,
+        "familiar": 2,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 5,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 5,
+        "syllabus_supplement": 3,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 8,
+        "fill_blank": 1
+      }
+    },
+    {
+      "code": "22",
+      "title": "肾上腺皮质激素类药物",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 24,
+      "actual_total": 24,
+      "objective": 20,
+      "subjective": 4,
+      "by_mastery": {
+        "master": 17,
+        "familiar": 5,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 12,
+        "application": 12
+      },
+      "by_origin": {
+        "source_bank": 18,
+        "syllabus_supplement": 3,
+        "ability_extension": 3
+      },
+      "by_type": {
+        "single_choice": 19,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 3
+      }
+    },
+    {
+      "code": "23",
+      "title": "胰岛素及降血糖药",
+      "teaching_mode": "lecture",
+      "hours": 1.5,
+      "target_total": 16,
+      "actual_total": 16,
+      "objective": 13,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 11,
+        "familiar": 3,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 9,
+        "application": 7
+      },
+      "by_origin": {
+        "source_bank": 10,
+        "syllabus_supplement": 4,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 13,
+        "fill_blank": 2,
+        "essay": 1
+      }
+    },
+    {
+      "code": "24",
+      "title": "甲状腺激素与抗甲状腺药",
+      "teaching_mode": "lecture",
+      "hours": 1.5,
+      "target_total": 14,
+      "actual_total": 14,
+      "objective": 12,
+      "subjective": 2,
+      "by_mastery": {
+        "master": 10,
+        "familiar": 3,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 6,
+        "application": 8
+      },
+      "by_origin": {
+        "source_bank": 9,
+        "syllabus_supplement": 3,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 12,
+        "essay": 2
+      }
+    },
+    {
+      "code": "25",
+      "title": "性激素类和生殖系统药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 3
+      },
+      "by_origin": {
+        "source_bank": 4,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "26",
+      "title": "治疗骨质疏松的药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 3
+      },
+      "by_origin": {
+        "syllabus_supplement": 2,
+        "ability_extension": 1,
+        "source_bank": 2
+      },
+      "by_type": {
+        "single_choice": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "27",
+      "title": "影响免疫功能的药物",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "knowledge": 3,
+        "application": 2
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "28",
+      "title": "呼吸系统药物",
+      "teaching_mode": "self_study",
+      "hours": 1.5,
+      "target_total": 6,
+      "actual_total": 6,
+      "objective": 5,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 6
+      },
+      "by_ability": {
+        "application": 3,
+        "knowledge": 3
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 2,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "single_choice": 5,
+        "essay": 1
+      }
+    },
+    {
+      "code": "29",
+      "title": "消化系统药物",
+      "teaching_mode": "self_study",
+      "hours": 1.5,
+      "target_total": 6,
+      "actual_total": 6,
+      "objective": 5,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 6
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 4,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 4,
+        "multiple_choice": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "30",
+      "title": "血液和造血系统药物",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 20,
+      "actual_total": 20,
+      "objective": 17,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 14,
+        "familiar": 4,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 7,
+        "application": 13
+      },
+      "by_origin": {
+        "source_bank": 12,
+        "syllabus_supplement": 6,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 16,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "31",
+      "title": "抗菌药物概论",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 9,
+      "actual_total": 9,
+      "objective": 7,
+      "subjective": 2,
+      "by_mastery": {
+        "master": 6,
+        "understand": 1,
+        "familiar": 2
+      },
+      "by_ability": {
+        "knowledge": 5,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 5,
+        "syllabus_supplement": 2,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 6,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "32",
+      "title": "β-内酰胺类和其他作用于细胞壁的抗生素",
+      "teaching_mode": "lecture",
+      "hours": 3,
+      "target_total": 25,
+      "actual_total": 25,
+      "objective": 21,
+      "subjective": 4,
+      "by_mastery": {
+        "master": 17,
+        "familiar": 5,
+        "understand": 3
+      },
+      "by_ability": {
+        "knowledge": 12,
+        "application": 13
+      },
+      "by_origin": {
+        "source_bank": 20,
+        "ability_extension": 2,
+        "syllabus_supplement": 3
+      },
+      "by_type": {
+        "single_choice": 20,
+        "multiple_choice": 1,
+        "fill_blank": 1,
+        "essay": 3
+      }
+    },
+    {
+      "code": "33",
+      "title": "大环内酯类和林可霉素类抗生素",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 10,
+      "actual_total": 10,
+      "objective": 8,
+      "subjective": 2,
+      "by_mastery": {
+        "master": 7,
+        "familiar": 2,
+        "understand": 1
+      },
+      "by_ability": {
+        "application": 5,
+        "knowledge": 5
+      },
+      "by_origin": {
+        "source_bank": 7,
+        "ability_extension": 1,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 7,
+        "multiple_choice": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "34",
+      "title": "氨基糖苷类和多黏菌素类抗生素",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 10,
+      "actual_total": 10,
+      "objective": 8,
+      "subjective": 2,
+      "by_mastery": {
+        "familiar": 2,
+        "master": 7,
+        "understand": 1
+      },
+      "by_ability": {
+        "application": 6,
+        "knowledge": 4
+      },
+      "by_origin": {
+        "source_bank": 7,
+        "syllabus_supplement": 1,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 8,
+        "essay": 2
+      }
+    },
+    {
+      "code": "35",
+      "title": "四环素类抗生素和氯霉素",
+      "teaching_mode": "lecture",
+      "hours": 1,
+      "target_total": 10,
+      "actual_total": 10,
+      "objective": 8,
+      "subjective": 2,
+      "by_mastery": {
+        "master": 7,
+        "familiar": 2,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 6,
+        "application": 4
+      },
+      "by_origin": {
+        "source_bank": 6,
+        "syllabus_supplement": 2,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 7,
+        "judge": 1,
+        "term": 1,
+        "essay": 1
+      }
+    },
+    {
+      "code": "36",
+      "title": "人工合成抗菌药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 18,
+      "actual_total": 18,
+      "objective": 15,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 13,
+        "familiar": 3,
+        "understand": 2
+      },
+      "by_ability": {
+        "knowledge": 9,
+        "application": 9
+      },
+      "by_origin": {
+        "source_bank": 14,
+        "ability_extension": 2,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 12,
+        "multiple_choice": 2,
+        "judge": 1,
+        "fill_blank": 1,
+        "essay": 2
+      }
+    },
+    {
+      "code": "37",
+      "title": "抗结核药和抗麻风药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 15,
+      "actual_total": 15,
+      "objective": 12,
+      "subjective": 3,
+      "by_mastery": {
+        "master": 11,
+        "familiar": 3,
+        "understand": 1
+      },
+      "by_ability": {
+        "knowledge": 8,
+        "application": 7
+      },
+      "by_origin": {
+        "source_bank": 11,
+        "ability_extension": 2,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 10,
+        "multiple_choice": 2,
+        "essay": 3
+      }
+    },
+    {
+      "code": "38",
+      "title": "抗真菌药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "application": 3,
+        "knowledge": 2
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "syllabus_supplement": 2
+      },
+      "by_type": {
+        "single_choice": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "39",
+      "title": "抗病毒药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 3
+      },
+      "by_origin": {
+        "source_bank": 2,
+        "syllabus_supplement": 3
+      },
+      "by_type": {
+        "single_choice": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "40",
+      "title": "抗寄生虫药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 5,
+      "actual_total": 5,
+      "objective": 4,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 5
+      },
+      "by_ability": {
+        "application": 3,
+        "knowledge": 2
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "ability_extension": 1,
+        "syllabus_supplement": 1
+      },
+      "by_type": {
+        "single_choice": 4,
+        "essay": 1
+      }
+    },
+    {
+      "code": "41",
+      "title": "抗恶性肿瘤药",
+      "teaching_mode": "lecture",
+      "hours": 2,
+      "target_total": 18,
+      "actual_total": 18,
+      "objective": 15,
+      "subjective": 3,
+      "by_mastery": {
+        "understand": 2,
+        "master": 13,
+        "familiar": 3
+      },
+      "by_ability": {
+        "knowledge": 11,
+        "application": 7
+      },
+      "by_origin": {
+        "source_bank": 10,
+        "syllabus_supplement": 6,
+        "ability_extension": 2
+      },
+      "by_type": {
+        "single_choice": 15,
+        "essay": 3
+      }
+    },
+    {
+      "code": "42",
+      "title": "金属和氰化物中毒解毒药",
+      "teaching_mode": "self_study",
+      "hours": 1,
+      "target_total": 4,
+      "actual_total": 4,
+      "objective": 3,
+      "subjective": 1,
+      "by_mastery": {
+        "master": 4
+      },
+      "by_ability": {
+        "knowledge": 2,
+        "application": 2
+      },
+      "by_origin": {
+        "source_bank": 3,
+        "ability_extension": 1
+      },
+      "by_type": {
+        "multiple_choice": 1,
+        "single_choice": 2,
+        "essay": 1
+      }
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

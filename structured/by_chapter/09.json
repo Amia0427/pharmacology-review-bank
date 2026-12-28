@@ -1,0 +1,1812 @@
+{
+  "chapter": {
+    "chapter_num": 9,
+    "code": "09",
+    "title": "第九章 麻醉药",
+    "short_title": "麻醉药",
+    "page": 41,
+    "source_file": "chapters/09_第九章_麻醉药.md",
+    "line_count": 332,
+    "kp_count": 8,
+    "question_count": 49,
+    "answered_count": 49,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 24,
+      "multiple_choice": 8,
+      "judge": 4,
+      "fill_blank": 5,
+      "essay": 8
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch09-kp-001",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "一、局部麻醉药"
+      ],
+      "heading": "局部麻醉药",
+      "content": "1. 局部麻醉药 是一类能阻止神经冲动的发生与传导，主要用于手术野或创伤面，使局部痛觉暂时消失以利于手术进行的药物。包括普鲁卡因和丁卡因为代表的酯类和以利多卡因、布比卡因和罗哌卡因代表的酰胺类。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-002",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "一、局部麻醉药"
+      ],
+      "heading": "局部麻醉药作用机制",
+      "content": "2. 局部麻醉药作用机制 局部麻醉药呈电压依赖性和时间依赖性阻滞神经细胞膜上的电压门控性钠通道，干扰神经动作电位的形成和大小，从而影响神经冲动沿神经纤维的传导，产生局部麻醉作用。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-003",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "一、局部麻醉药"
+      ],
+      "heading": "局部麻醉药的不良反应",
+      "content": "3. 局部麻醉药的不良反应 ①中枢神经系统：先兴奋后抑制；②心血管系统：降低心脏兴奋性，收缩性减弱，传导减慢。③变态反应：荨麻疹、支气管痉挛等，重者出现急性过敏性休克，以普鲁卡因最常见，应用前应先进行皮试。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-004",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "一、局部麻醉药"
+      ],
+      "heading": "常用吸入麻醉药的特点",
+      "content": "4. 常用吸入麻醉药的特点 ①普鲁卡因穿透力弱，作用弱、起效慢，持续时间短，毒性小，偶见过敏反应。用于除表面麻醉以外的各种局部麻醉方法。②利多卡因穿透力强，作用及毒性均比普鲁卡因大，作用快而持久。用于各种局部麻醉方法，有“全能麻醉药”之称。还可用于抗心律失常。③丁卡因穿透力强，作用及毒性比利多卡因大，作用慢而持久，用于除浸润麻醉以外的各种局部麻醉方法。④布比卡因作用较利多卡因强，毒性大，用于除表面麻醉以外的各种局部麻醉方法。⑤罗哌卡因对心脏的毒性明显低于布比卡因，对子宫和胎盘血流几乎无影响，故适用于产科手术麻醉和围手术期止痛。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-005",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "二、全身麻醉药"
+      ],
+      "heading": "全身麻醉药",
+      "content": "1. 全身麻醉药 是一类能抑制中枢神经系统功能，使意识、感觉和反射暂时消失，有利于外科手术进行的药物。包括吸入麻醉药和静脉麻醉药两类。其作用机制是通过干扰神经细胞膜上的配体门控离子通道而发挥作用，其中 $GABA_{A}^{-}$ 氯通道可能是全身麻醉药的作用靶点，通过易化 GABA 对 $GABA_{A}$ 受体作用，使氯通道内流增加，细胞膜超级化，增强抑制性突触传递，达到麻醉作用。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-006",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "二、全身麻醉药"
+      ],
+      "heading": "常用吸入麻醉药的特点",
+      "content": "2. 常用吸入麻醉药的特点 ①乙醚安全范围大，毒性反应小，但易燃易爆，麻醉诱导期和苏醒期长，已极少使用。②氧化亚氮（笑气）为气体麻醉药，无刺激性、性质稳定、不易燃易爆、不在体内代谢，麻醉效价强度低，但镇痛作用强。③各种氟烷化合物均具有不易燃易爆、作用强、麻醉诱导迅速、停药后苏醒快等特点。氟烷麻醉效价强度高，麻醉诱导期短，停药后苏醒快，有心血管抑制和肝毒性，禁用于难产或剖宫产患者。异氟烷和恩氟烷理化性质稳定，麻醉效价强度低于氟烷，但麻醉诱导期短而平稳，心血管抑制作用低于氟烷，异氟烷可致惊厥，恩氟烷刺激呼吸道。七氟烷麻醉诱导期短、平稳，停药后苏醒快，心血管抑制作用低于异氟烷和恩氟烷，临床适合于小儿和门诊手术麻醉。地氟烷麻醉效价强度低，麻醉诱导期短，苏醒快，骨骼肌松弛作用也比其他含氟吸入麻醉药强，刺激呼吸道。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-007",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "二、全身麻醉药"
+      ],
+      "heading": "吸入麻醉药麻醉作用比较",
+      "content": "3. 吸入麻醉药麻醉作用比较 在麻醉稳定状态时，机体各组织内麻醉药的分压相等，脑内麻醉药浓度相当于肺泡内麻醉药浓度，吸入麻醉药的效价强度常用肺泡气最低有效浓度（MAC）表示。MAC值越小，麻醉作用越强，因此吸入麻醉药麻醉作用强度依次为氟烷（0.78）>异氟烷（1.2）>恩氟烷（1.63）>七氟烷（1.8）>乙醚（2.0）>地氟烷（6.5）>氧化亚氮（104）。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch09-kp-008",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "section_path": [
+        "内容提要",
+        "二、全身麻醉药"
+      ],
+      "heading": "常用静脉麻醉药的特点",
+      "content": "4. 常用静脉麻醉药的特点 ①内泊酚室温下呈油状，快速诱导麻醉，作用时间短，苏醒迅速，对呼吸道无刺激性，有呼吸和心血管抑制。用于诱导麻醉，也可作维持麻醉及强化监护期患者镇静。②硫喷妥钠起效快，作用时间短，抑制呼吸，多用于诱导麻醉或基础麻醉。③氯胺酮产生分离麻醉，麻醉起效快，持续时间短，苏醒期较长，镇痛作用强。用药后可使心率加快，血压和颅内压升高。④依托咪酯起效快，持续时间短，苏醒迅速，无明显镇痛作用。缺点为注射部位疼痛和肌肉阵挛，恢复期恶心、呕吐发生率高达50%，抑制肾上腺皮质激素合成。",
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch09-sc-001",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "局部麻醉药的作用原理是阻滞细胞膜（）",
+      "options": {
+        "A": "钾通道",
+        "B": "钙通道",
+        "C": "氯通道",
+        "D": "钠通道",
+        "E": "镁通道"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "局麻药的作用机制主要是阻断电压门控型 钠通道，使传导阻滞，产生局麻作用。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-002",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        31,
+        33
+      ],
+      "answer_source_lines": [
+        242,
+        244
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-002",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "最可能增强局部麻醉药的心脏抑制作用的药物是（）",
+      "options": {
+        "A": "哌唑嗪",
+        "B": "奎尼丁",
+        "C": "阿托品",
+        "D": "麻黄碱",
+        "E": "可乐定"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "局部麻醉药对心脏的毒性主要是传导减慢、有效不应期延长，高浓度则可引起心动过速、心律失常，而备选项药物中奎尼丁的心脏毒性明显。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-003",
+        "ch09-kp-002"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        35,
+        37
+      ],
+      "answer_source_lines": [
+        246,
+        246
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-003",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "在遗传性胆碱酯酶功能低下的患者中作用增强的药物是（）",
+      "options": {
+        "A": "利多卡因",
+        "B": "布比卡因",
+        "C": "普鲁卡因",
+        "D": "丁卡因",
+        "E": "C + D"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "普鲁卡因在血浆中能被酯酶水解，转变为对氨苯甲酸和二乙氨基乙醇，因此在遗传性胆碱酯酶功能低下的患者，其血浆浓度增高，作用增强。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-004",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        39,
+        41
+      ],
+      "answer_source_lines": [
+        247,
+        247
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-004",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "效价强度最低的局部麻醉药是（）",
+      "options": {
+        "A": "普鲁卡因",
+        "B": "丁卡因",
+        "C": "利多卡因",
+        "D": "布比卡因",
+        "E": "依替卡因"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "普鲁卡因、丁卡因、利多卡因、布比卡因、依替卡因相对强度比值分别为1、10、2、6、8。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-004",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        43,
+        45
+      ],
+      "answer_source_lines": [
+        248,
+        248
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-005",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "为了延长局麻药作用时间，减少其吸收中毒，常在局麻药中加入适量（）",
+      "options": {
+        "A": "麻黄碱",
+        "B": "去甲肾上腺素",
+        "C": "肾上腺素",
+        "D": "异丙肾上腺素",
+        "E": "多巴胺"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "局部麻醉药中加入适量肾上腺素，因其收缩血管作用可减慢局麻药从作用部位的吸收，降低血内局麻药的浓度，延长局麻药的作用时间，减少全身的不良反应。",
+      "related_kp_ids": [
+        "ch09-kp-002",
+        "ch09-kp-008"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        47,
+        48
+      ],
+      "answer_source_lines": [
+        249,
+        249
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-006",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "普鲁卡因不宜用于表面麻醉的原因是（）",
+      "options": {
+        "A": "刺激性大",
+        "B": "毒性大",
+        "C": "黏膜穿透力弱",
+        "D": "扩散力强",
+        "E": "以上都不对"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "普鲁卡因穿透力弱，作用弱、起效慢，持续时间短，毒性小，用于除表面麻醉以外的各种局部麻醉方法。",
+      "related_kp_ids": [
+        "ch09-kp-004",
+        "ch09-kp-001",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        50,
+        53
+      ],
+      "answer_source_lines": [
+        250,
+        250
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-007",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "丁卡因常用于表面麻醉是因为（）",
+      "options": {
+        "A": "局麻效力强",
+        "B": "毒性较大",
+        "C": "黏膜穿透力强",
+        "D": "作用持久",
+        "E": "比较安全"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "丁卡因穿透力强，作用及毒性比利多卡因大，作用慢而持久，用于除浸润麻醉以外的各种局部麻醉方法。",
+      "related_kp_ids": [
+        "ch09-kp-004",
+        "ch09-kp-006",
+        "ch09-kp-007"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        55,
+        58
+      ],
+      "answer_source_lines": [
+        251,
+        251
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-008",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "局麻药液中加入肾上腺素禁用于（）",
+      "options": {
+        "A": "面部手术",
+        "B": "指、趾末端手术",
+        "C": "头部手术",
+        "D": "腹部手术",
+        "E": "颈部手术"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "手指、脚趾、耳、鼻和阴茎等肢端的浸润麻醉不宜加用肾上腺素，以免局部血管强烈收缩，导致组织缺血和坏死。",
+      "related_kp_ids": [],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        60,
+        63
+      ],
+      "answer_source_lines": [
+        252,
+        252
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-009",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "可用于抗心律失常的局麻药是（）",
+      "options": {
+        "A": "普鲁卡因",
+        "B": "丁卡因",
+        "C": "利多卡因",
+        "D": "布比卡因",
+        "E": "可卡因"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "利多卡因穿透力强，作用及毒性均比普鲁卡因大，作用快而持久，用于各种局部麻醉方法，有“全能麻醉药”之称。还可用于抗心律失常。",
+      "related_kp_ids": [
+        "ch09-kp-004",
+        "ch09-kp-001",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        65,
+        68
+      ],
+      "answer_source_lines": [
+        253,
+        253
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-010",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "可出现过敏反应，需作皮肤过敏试验的局麻药是（）",
+      "options": {
+        "A": "普鲁卡因",
+        "B": "利多卡因",
+        "C": "丁卡因",
+        "D": "布比卡因",
+        "E": "罗哌卡因"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "局麻药可引起荨麻疹、支气管痉挛等变态反应，重者出现急性过敏性休克，以普鲁卡因常见，故应用前应先进行皮试。",
+      "related_kp_ids": [
+        "ch09-kp-004",
+        "ch09-kp-001",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        70,
+        73
+      ],
+      "answer_source_lines": [
+        254,
+        254
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-011",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "浸润麻醉时局麻药中加入肾上腺素的目的是（）",
+      "options": {
+        "A": "预防过敏性休克",
+        "B": "防止麻醉过程中产生血压下降",
+        "C": "增强局麻药的扩张血管作用",
+        "D": "延长局麻药作用持续时间",
+        "E": "完善对神经深层阻滞"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "局部麻醉药中加入适量肾上腺素的目的是利用其收缩血管作用减慢局麻药从作用部位的吸收，降低血内局麻药的浓度，延长局麻药的作用时间，减少全身的不良反应。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-003",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        75,
+        80
+      ],
+      "answer_source_lines": [
+        255,
+        255
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-012",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "下列可降低磺胺类药物疗效的麻醉药是( )",
+      "options": {
+        "A": "普鲁卡因",
+        "B": "利多卡因",
+        "C": "布比卡因",
+        "D": "罗哌卡因",
+        "E": "依替卡因"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "普鲁卡因在血浆中能被酯酶水解，转变为对氨苯甲酸和二乙氨基乙醇，前者可对抗磺胺类药物的抗菌作用，故与磺胺类药物和用时可降低后者疗效。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-004",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        82,
+        85
+      ],
+      "answer_source_lines": [
+        256,
+        256
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-013",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "“分离麻醉”现象最常见于（）",
+      "options": {
+        "A": "氯胺酮",
+        "B": "普鲁卡因",
+        "C": "硫喷妥钠",
+        "D": "异氟烷",
+        "E": "利多卡因"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "氯胺酮为中枢兴奋性氨基酸递质NMDA受体的特异性阻断药，能阻断痛觉冲动向丘脑和新皮层传导，同时又能兴奋脑干及边缘系统。引起意识模糊、短暂性记忆缺失及满意的镇痛效果，但意识并未完全消失，常有梦幻、肌张力增加、血压上升，此状态又称为分离麻醉。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-001",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        87,
+        90
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-014",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "主要用于诱导麻醉和基础麻醉的药物是（）",
+      "options": {
+        "A": "氧化亚氮",
+        "B": "丁卡因",
+        "C": "利多卡因",
+        "D": "硫喷妥钠",
+        "E": "氟烷"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "硫喷妥钠为超短时作用的巴比妥类药物。脂溶性高，静脉注射后几秒钟即可进入脑组织。麻醉作用迅速，无兴奋期。但由于此药在体内迅速重新分布，从脑组织转运到肌肉和脂肪组织，因而作用维持时间短。其镇痛效应差，肌肉松弛不完全，临床主要用于诱导麻醉、基础麻醉等短时手术。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-001",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        92,
+        95
+      ],
+      "answer_source_lines": [
+        258,
+        258
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-015",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "麻醉效价强度最高的药物是（）",
+      "options": {
+        "A": "恩氟烷",
+        "B": "氟烷",
+        "C": "异氟烷",
+        "D": "乙醚",
+        "E": "氧化亚氮"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "在麻醉稳定状态时，机体各组织内麻醉药的分压相等，脑内麻醉药浓度相当于肺泡内麻醉药浓度，吸入麻醉药的效价强度常用肺泡气最低有效浓度（MAC）表示。MAC值越小，麻醉作用越强，因此吸入麻醉药麻醉作用强度依次为氟烷（0.78）＞异氟烷（1.2）＞恩氟烷（1.63）＞七氟烷（1.8）＞乙醚（2.0）＞地氟烷（6.5）＞氧化亚氮（104）。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-007",
+        "ch09-kp-001"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        97,
+        99
+      ],
+      "answer_source_lines": [
+        260,
+        260
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-016",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "骨骼肌松弛作用最差的药物是（）",
+      "options": {
+        "A": "恩氟烷",
+        "B": "异氟烷",
+        "C": "地氟烷",
+        "D": "七氟烷",
+        "E": "氧化亚氮"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "氧化亚氮的骨骼肌松弛作用最差，乙醚很好，氟烷差，恩氟烷、异氟烷、地氟烷、七氟烷好。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-007"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        101,
+        103
+      ],
+      "answer_source_lines": [
+        262,
+        262
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-017",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "下列麻醉药中易燃易爆的是（）",
+      "options": {
+        "A": "氟烷",
+        "B": "异氟烷",
+        "C": "乙醚",
+        "D": "氧化亚氮",
+        "E": "七氟烷"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "乙醚为无色澄明易挥发的液体，有特异臭味，易燃易爆，易氧化生成过氧化物及乙醛，毒性增加。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-007",
+        "ch09-kp-001"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        105,
+        107
+      ],
+      "answer_source_lines": [
+        264,
+        264
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-018",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 18,
+      "stem": "硫喷妥钠麻醉作用特点是（）",
+      "options": {
+        "A": "麻醉作用快",
+        "B": "维持时间短",
+        "C": "意识丧失而镇痛不全",
+        "D": "存在明显的药物再分布",
+        "E": "以上均是"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "硫喷妥钠为超短时作用的巴比妥类药物。脂溶性高，静脉注射后几秒钟即可进入脑组织。麻醉作用迅速，无兴奋期。但由于此药在体内迅速重新分布，从脑组织转运到肌肉和脂肪组织，因而作用维持时间短。其镇痛效应差，肌肉松弛不完全，临床主要用于诱导麻醉、基础麻醉等短时手术。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-004",
+        "ch09-kp-005"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        109,
+        114
+      ],
+      "answer_source_lines": [
+        266,
+        266
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-019",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 19,
+      "stem": "评价全身麻醉药麻醉强度的最佳指标是（）",
+      "options": {
+        "A": "血/气分布系数",
+        "B": "脑/血分布系数",
+        "C": "最小肺泡浓度",
+        "D": "A+B",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "在一个大气压下，能使50%患者痛觉消失的肺泡气体中全麻药的浓度称为最小肺泡浓度（MAC），各种吸入性全麻药都有恒定的MAC数值，某药的MAC数值越低，反映出该药的麻醉作用越强。",
+      "related_kp_ids": [
+        "ch09-kp-005",
+        "ch09-kp-007",
+        "ch09-kp-006"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        116,
+        119
+      ],
+      "answer_source_lines": [
+        268,
+        268
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-020",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 20,
+      "stem": "局麻药过量最重要的不良反应是（）",
+      "options": {
+        "A": "皮肤发红",
+        "B": "肾衰竭",
+        "C": "惊厥",
+        "D": "坏疽",
+        "E": "支气管收缩"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "局麻药对中枢神经系统的作用是先兴奋后抑制，初期表现为眩晕、惊恐不安、多言、震颤和焦虑，严重者发生神志错乱和阵挛性惊厥。",
+      "related_kp_ids": [
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        121,
+        123
+      ],
+      "answer_source_lines": [
+        270,
+        270
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-021",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 21,
+      "stem": "最常见“分离麻醉”现象的药物是（）",
+      "options": {
+        "A": "氯胺酮",
+        "B": "普鲁卡因",
+        "C": "硫喷妥钠",
+        "D": "异氟烷",
+        "E": "氟烷"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "氯胺酮为中枢兴奋性氨基酸递质NMDA受体的特异性阻断药，能阻断痛觉冲动向丘脑和新皮层的传导，同时又兴奋脑干及边缘系统，从而产生分离麻醉现象。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-001",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        125,
+        128
+      ],
+      "answer_source_lines": [
+        272,
+        272
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-022",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 22,
+      "stem": "不能用于表面麻醉的局部麻醉药物（）",
+      "options": {
+        "A": "利多卡因",
+        "B": "布比卡因",
+        "C": "普鲁卡因",
+        "D": "丁卡因",
+        "E": "氟烷"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "普鲁卡因属短效酯类局麻药，亲脂性低，对黏膜的穿透力弱，一般不用于表面麻醉。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-004",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        130,
+        133
+      ],
+      "answer_source_lines": [
+        274,
+        274
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-023",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 23,
+      "stem": "易燃易爆的麻醉药是（）",
+      "options": {
+        "A": "氟烷",
+        "B": "异氟烷",
+        "C": "乙醚",
+        "D": "氧化亚氮",
+        "E": "恩氟烷"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "乙醚为无色澄明易挥发的液体有特殊臭味，易燃易爆。氟烷、异氟烷、氧化亚氮、恩氟烷均不燃不爆。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-007",
+        "ch09-kp-001"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        135,
+        137
+      ],
+      "answer_source_lines": [
+        276,
+        276
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-sc-024",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 24,
+      "stem": "有关硫喷妥钠作用特点的叙述中，错误的是（）",
+      "options": {
+        "A": "对呼吸循环影响小",
+        "B": "镇痛效果较差",
+        "C": "无诱导兴奋现象",
+        "D": "维持时间短",
+        "E": "肌松作用差"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "硫喷妥钠麻醉作用迅速，无兴奋期，作用维持时间短，镇痛效应差，肌肉松弛不完全，对呼吸中枢有明显抑制作用。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-006",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        139,
+        142
+      ],
+      "answer_source_lines": [
+        278,
+        278
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-001",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "在局麻药溶液中加用肾上腺素的主要目的有（）",
+      "options": {
+        "A": "延缓局麻药吸收",
+        "B": "降低血内局麻药浓度",
+        "C": "完善对神经深层阻滞",
+        "D": "延长局麻药麻醉时间",
+        "E": "减少全身性不良反应"
+      },
+      "shared_options": null,
+      "answer": "ADE",
+      "explanation": "局部麻醉药中加入适量肾上腺素，因其收缩血管作用可减慢局麻药从作用部位的吸收，降低血内局麻药的浓度，延长局麻药的作用时间，减少全身的不良反应。",
+      "related_kp_ids": [
+        "ch09-kp-003",
+        "ch09-kp-007",
+        "ch09-kp-005"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        146,
+        151
+      ],
+      "answer_source_lines": [
+        282,
+        282
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-002",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 2,
+      "stem": "局麻药的不良反应包括（ ）",
+      "options": {
+        "A": "心血管系统抑制",
+        "B": "特异质反应",
+        "C": "变态反应",
+        "D": "肝肾毒性",
+        "E": "局部组织损伤"
+      },
+      "shared_options": null,
+      "answer": "ABCE",
+      "explanation": "局部麻醉药的不良反应包括中枢神经系统：先兴奋后抑制；心血管系统：降低心脏兴奋性，收缩性减弱，传导减慢；变态反应：荨麻疹、支气管痉挛等，重者出现急性过敏性休克。",
+      "related_kp_ids": [
+        "ch09-kp-003",
+        "ch09-kp-006",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        153,
+        153
+      ],
+      "answer_source_lines": [
+        284,
+        284
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-003",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 3,
+      "stem": "乙醚的作用特点有（）",
+      "options": {
+        "A": "对呼吸功能和血压几无影响",
+        "B": "对心肝肾毒性较小",
+        "C": "不易燃易爆",
+        "D": "麻醉诱导期较长",
+        "E": "麻醉苏醒期较长"
+      },
+      "shared_options": null,
+      "answer": "ABDE",
+      "explanation": "乙醚安全范围大，毒性反应小，但易燃易爆，麻醉诱导期和苏醒期长，已极少使用。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-008",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        155,
+        160
+      ],
+      "answer_source_lines": [
+        285,
+        285
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-004",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 4,
+      "stem": "氧化亚氮的作用特点有（）",
+      "options": {
+        "A": "麻醉效能高",
+        "B": "诱导期短、苏醒快",
+        "C": "对呼吸和肾功能无不良影响",
+        "D": "不易燃易爆",
+        "E": "镇痛作用差"
+      },
+      "shared_options": null,
+      "answer": "BCD",
+      "explanation": "氧化亚氮（笑气）为气体麻醉药，无刺激性、性质稳定、不易燃易爆、不在体内代谢，麻醉效价强度低，诱导期短、苏醒快，但镇痛作用强。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-008",
+        "ch09-kp-007"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        162,
+        167
+      ],
+      "answer_source_lines": [
+        286,
+        286
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-005",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 5,
+      "stem": "地氟烷的特点是（）",
+      "options": {
+        "A": "油气分配系数小，麻醉效能低",
+        "B": "血/气分配系数小，诱导和苏醒快",
+        "C": "气味好，不刺激气道，适于小儿麻醉诱导",
+        "D": "骨骼肌松弛作用较强",
+        "E": "有冠脉窃血现象"
+      },
+      "shared_options": null,
+      "answer": "ABD",
+      "explanation": "地氟烷具有最小的血/气分配系数、脑/血和油/气分配系数，但麻醉效价强度相对较低，麻醉诱导期短，苏醒快，骨骼肌松弛作用也比其他含氟吸入麻醉药强，对心血管功能的影响也比较小，缺点为刺激呼吸道。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-008",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        169,
+        174
+      ],
+      "answer_source_lines": [
+        288,
+        288
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-006",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 6,
+      "stem": "氟烷的优点是（）",
+      "options": {
+        "A": "醉效价强度高",
+        "B": "诱导快",
+        "C": "不增加心肌对儿茶酚胺的敏感性",
+        "D": "肝毒性小",
+        "E": "镇痛作用强"
+      },
+      "shared_options": null,
+      "answer": "AB",
+      "explanation": "氟烷麻醉效价强度高，麻醉诱导期短，停药后苏醒快，但镇痛作用和骨骼肌松弛作用弱，有心血管抑制作用，增加心肌对儿茶酚胺的敏感性，有肝毒性。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-007",
+        "ch09-kp-008"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        176,
+        181
+      ],
+      "answer_source_lines": [
+        290,
+        290
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-007",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 7,
+      "stem": "依托咪酯的特点是（ ）",
+      "options": {
+        "A": "起效快",
+        "B": "无刺激性",
+        "C": "对心血管影响轻微",
+        "D": "不影响肝肾功能，不释放组胺",
+        "E": "不抑制肾上腺皮质功能"
+      },
+      "shared_options": null,
+      "answer": "ACD",
+      "explanation": "依托咪酯起效快，持续时间短，苏醒迅速，无明显镇痛作用。缺点为注射部位疼痛和肌肉阵挛，恢复期恶心、呕吐发生率高达50%，抑制肾上腺皮质激素合成。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-006",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        183,
+        188
+      ],
+      "answer_source_lines": [
+        292,
+        292
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-mc-008",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 8,
+      "stem": "丙泊酚的特点是（）",
+      "options": {
+        "A": "易溶于水",
+        "B": "起效快",
+        "C": "对循环抑制轻",
+        "D": "对呼吸抑制轻",
+        "E": "苏醒迅速完全"
+      },
+      "shared_options": null,
+      "answer": "BE",
+      "explanation": "丙泊酚室温下呈油状，快速诱导麻醉，作用时间短，苏醒迅速，对呼吸道无刺激，有呼吸和心血管抑制。",
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-006",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        190,
+        193
+      ],
+      "answer_source_lines": [
+        294,
+        294
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-jg-001",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "利多卡因可降低磺胺类药物的疗效。",
+      "options": null,
+      "shared_options": null,
+      "answer": "×",
+      "explanation": "普鲁卡因在血浆中能被酯酶水解，转变为对氨苯甲酸和二乙氨基乙醇，前者可对抗磺胺类药物的抗菌作用，故与磺胺类药物和用时可降低后者疗效。",
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        211,
+        211
+      ],
+      "answer_source_lines": [
+        306,
+        306
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-jg-002",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 2,
+      "stem": "普鲁卡因的作用原理是阻断细胞膜钙通道。",
+      "options": null,
+      "shared_options": null,
+      "answer": "×",
+      "explanation": "局麻药普鲁卡因的作用机制主要是阻断电压门控型钠通道，使传导阻滞，产生局麻作用。",
+      "related_kp_ids": [
+        "ch09-kp-005",
+        "ch09-kp-001",
+        "ch09-kp-002"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        213,
+        214
+      ],
+      "answer_source_lines": [
+        308,
+        308
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-jg-003",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 3,
+      "stem": "吸入麻醉剂的肺泡气最低有效浓度越小,麻醉作用越强。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "在一个大气压下，能使 50% 患者痛觉消失的肺泡气体中全麻药的浓度称为肺泡气最低有效浓度（MAC），各种吸入性全麻药都有恒定的 MAC 数值，某药的 MAC 数值越低，反映出 该药的麻醉作用越强。",
+      "related_kp_ids": [
+        "ch09-kp-007",
+        "ch09-kp-004",
+        "ch09-kp-006"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        216,
+        216
+      ],
+      "answer_source_lines": [
+        310,
+        312
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-jg-004",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 4,
+      "stem": "麻醉效价强度最低的药物是乙醚。",
+      "options": null,
+      "shared_options": null,
+      "answer": "×",
+      "explanation": "吸入麻醉药的效价强度常用肺泡气最低有效浓度（MAC）表示，MAC值越小，麻醉作用越强，因此，吸入麻醉药麻醉作用强度依次为氟烷（0.78）＞异氟烷（1.2）＞恩氟烷（1.63）＞七氟烷（1.8）＞乙醚（2.0）＞地氟烷（6.5）＞氧化亚氮（104）。",
+      "related_kp_ids": [
+        "ch09-kp-006",
+        "ch09-kp-007",
+        "ch09-kp-001"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        218,
+        218
+      ],
+      "answer_source_lines": [
+        314,
+        314
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-fb-001",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "局部麻醉药按化学结构分为____和____两类。",
+      "options": null,
+      "shared_options": null,
+      "answer": "酯类 酰胺类",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-002",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        197,
+        197
+      ],
+      "answer_source_lines": [
+        298,
+        298
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-fb-002",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "不同部位达到麻醉所需的药物浓度依次为: ____ < ____ < ____ < ____ < ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "坐骨神经丛 臂丛 硬膜外腔 骶管 肋间",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-007",
+        "ch09-kp-005",
+        "ch09-kp-001"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        199,
+        201
+      ],
+      "answer_source_lines": [
+        299,
+        299
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-fb-003",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "恶性高热是麻醉期间罕见的严重并发症，以和合用引起者最多。",
+      "options": null,
+      "shared_options": null,
+      "answer": "氟烷 琥珀胆碱",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-002",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        203,
+        203
+      ],
+      "answer_source_lines": [
+        300,
+        300
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-fb-004",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "丙泊酚诱导时最明显的副作用是____和____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "呼吸抑制 心血管系统抑制",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-008"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        205,
+        205
+      ],
+      "answer_source_lines": [
+        301,
+        301
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-fb-005",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 5,
+      "stem": "全身麻醉药的 MAC 越小，则麻醉效能____；血/气分布系数越小，则麻醉诱导期____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "越强 越短",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-005",
+        "ch09-kp-006",
+        "ch09-kp-008"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        207,
+        207
+      ],
+      "answer_source_lines": [
+        302,
+        302
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-001",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "举例说明局部麻醉药的临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "例如普鲁卡因的亲脂性低，对黏膜的穿透力弱，常局部注射用于浸润麻醉、传导麻醉、蛛网膜下腔麻醉和硬膜外麻醉。也可用于损伤部位的局部封闭。利多卡因可用于多种形式的局部麻醉，主要用于传导麻醉和硬膜外麻醉。丁卡因对黏膜的穿透力强，常用于表面麻醉，也用于传导麻醉、腰麻和硬膜外麻醉，因毒性大，一般不用于浸润麻醉。布比卡因作用持续时间长，主要用于浸润麻醉、传导麻醉和硬膜外麻醉。罗哌卡因阻断疼痛的作用强而对运动的作用较弱，作用时间短，有明显的收缩血管作用，适用于硬膜外、臂丛阻滞和局部浸润麻醉。依替卡因起效迅速，对运动神经阻滞较感觉神经更为显著。主要适用于浸润麻醉、神经阻滞及硬膜外阻滞。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-003",
+        "ch09-kp-002"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        222,
+        222
+      ],
+      "answer_source_lines": [
+        318,
+        318
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-002",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "局部麻醉药中加入肾上腺素的目的。",
+      "options": null,
+      "shared_options": null,
+      "answer": "局部麻醉药中加入适量肾上腺素,因其收缩血管作用可减慢局麻药从作用部位的吸收,降低血内局麻药的浓度,延长局麻药的作用时间,减少全身的不良反应。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-001",
+        "ch09-kp-002",
+        "ch09-kp-003"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        223,
+        223
+      ],
+      "answer_source_lines": [
+        320,
+        320
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-003",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 3,
+      "stem": "吸入麻醉药的不良反应。",
+      "options": null,
+      "shared_options": null,
+      "answer": "吸入麻醉药的不良反应：①抑制呼吸、循环；②心律失常；③恶性高热；④吸入性肺炎；⑤肝损害；⑥致手术室工作人员头痛、警觉性降低和孕妇流产。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-003",
+        "ch09-kp-004",
+        "ch09-kp-006"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        224,
+        224
+      ],
+      "answer_source_lines": [
+        322,
+        322
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-004",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 4,
+      "stem": "吸入性麻醉药与血/气分配系数和脑/血分配系数的关系。",
+      "options": null,
+      "shared_options": null,
+      "answer": "麻醉药在血液中的溶解度通常用血/气分布系数表示（血中药物浓度与吸入气体中药物浓度的比值）。血/气分布系数大的药物，在血液中溶解度大，说明药物在血液中容量大，肺泡、血中和脑内的药物分压上升会较慢，因而麻醉诱导时间长。脑/血分配系数小，药物进入脑组织的量则小。脑/血分配系数较低的药物易被血液带走和排出，苏醒快。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-004",
+        "ch09-kp-006",
+        "ch09-kp-007"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        226,
+        226
+      ],
+      "answer_source_lines": [
+        324,
+        324
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-005",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 5,
+      "stem": "影响吸入麻醉药吸收和分布的因素有哪些?",
+      "options": null,
+      "shared_options": null,
+      "answer": "药物的吸收受药物在血中的溶解度（即血/气分配系数）、吸入气内药物浓度和肺通气量的影响。血/气分配系数大、吸入气内药物浓度越高和肺通气量越大，则药物被摄取率越高。血/气分配系数小，则随着吸入气内药物浓度增加和肺通气量增加，药物在血液中的分压上升越快，进入脑内的药物浓度增加，麻醉诱导期短。药物在各组织的分布与局部组织血流量、组织容积和在组织中的溶解度（即组织/血分配系数）有关。组织血流越快（如脑、心、肺和肝），分布越快；组织容积和组织/血分配系数越大，则组织对药物的摄取能力越高。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-004",
+        "ch09-kp-006",
+        "ch09-kp-007"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        228,
+        228
+      ],
+      "answer_source_lines": [
+        326,
+        326
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-006",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 6,
+      "stem": "静脉麻醉药与吸入麻醉药相比具有哪些优缺点？",
+      "options": null,
+      "shared_options": null,
+      "answer": "静脉麻醉药的优点：①使用方便，不需要特殊设备；②不刺激呼吸道，患者乐于接受；③无燃烧、爆炸危险；④不污染手术室空气；⑤起效快，甚至在一次臂-脑循环时间内起效。静脉麻醉药的缺点：①麻醉作用不完善，均无肌松作用，除氯胺酮外，其他药物无明显镇痛作用；②消除有赖于肺外器官，剂量过大难以迅速排除，多有蓄积作用，全麻深度不易控制，苏醒较慢，术后有倦怠和嗜睡；③全麻分期不明显，表现不典型，不易识别。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-004",
+        "ch09-kp-006"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        230,
+        230
+      ],
+      "answer_source_lines": [
+        328,
+        328
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-007",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 7,
+      "stem": "氯胺酮的作用特点。",
+      "options": null,
+      "shared_options": null,
+      "answer": "氯胺酮的作用特点是能产生明显的分离麻醉；麻醉起效快，持续时间短；给药初期对心血管系统有兴奋作用。",
+      "explanation": null,
+      "related_kp_ids": [],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        232,
+        232
+      ],
+      "answer_source_lines": [
+        330,
+        330
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch09-es-008",
+      "chapter_num": 9,
+      "chapter_title": "第九章 麻醉药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 8,
+      "stem": "举例说明复合麻醉药的用药目的。",
+      "options": null,
+      "shared_options": null,
+      "answer": "复合麻醉是指同时或先后应用两种以上麻醉药或其他辅助药物，以达到完善的手术中和术后镇痛及满意的外科手术条件。目前各种全麻药单独应用都不够理想，为克服其不足，常采用联合用药或辅助以其他药物及复合麻醉。如神经安定镇痛术，常用氟哌利多及芬太尼按50：1制成的合剂作静脉注射，使患者达到意识蒙眬、自主动作停止、痛觉消失，适用于外科小手术。如同时加用氧化亚氮及肌松药则可达到满意的外科麻醉，称为神经安定麻醉。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch09-kp-008",
+        "ch09-kp-003",
+        "ch09-kp-004"
+      ],
+      "source_file": "chapters/09_第九章_麻醉药.md",
+      "source_lines": [
+        234,
+        234
+      ],
+      "answer_source_lines": [
+        332,
+        332
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

@@ -1,0 +1,1180 @@
+{
+  "chapter": {
+    "chapter_num": 37,
+    "code": "37",
+    "title": "第三十七章 人工合成抗菌药",
+    "short_title": "人工合成抗菌药",
+    "page": 142,
+    "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+    "line_count": 291,
+    "kp_count": 7,
+    "question_count": 31,
+    "answered_count": 31,
+    "needs_review_count": 0,
+    "dedup_removed_count": 13,
+    "question_type_counts": {
+      "single_choice": 14,
+      "multiple_choice": 5,
+      "judge": 3,
+      "fill_blank": 5,
+      "essay": 4
+    },
+    "notes": "patched from structured/reports/pdf_gap_audit.json"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch37-kp-001",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "一、喹诺酮类抗菌药"
+      ],
+      "heading": "分类",
+      "content": "1. 分类 喹诺酮类是 4-喹诺酮衍生物，包括一、二、三、四代，第一、二代目前已淘汰。第一代：萘啶酸；第二代：吡哌酸；第三代氟喹诺酮类：如诺氟沙星、培氟沙星、环丙沙星、氧氟沙星、左氧氟沙星、洛美沙星、氟罗沙星、司帕沙星、洛美沙星、克林沙星等，除诺氟沙星抗菌谱较窄外，其余均为广谱抗菌，且某些品种对铜绿假单胞菌、支原体、衣原体、结核分枝杆菌等也有抗菌活性；第四代氟喹诺酮类：如莫西沙星等，抗菌谱进一步扩大，抗菌活性增强。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch37-kp-002",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "一、喹诺酮类抗菌药"
+      ],
+      "heading": "共性",
+      "content": "2. 共性 ①氟喹诺酮类口服吸收良好,分布广泛,血浆半衰期较长,有肝、肾两种消除方式,培氟沙星主要由肝代谢、胆汁排泄为主;氧氟沙星、左氧氟沙星、洛美沙星主要(80%以上)以原形经过肾脏排泄;环丙沙星经肝、肾两种方式代谢排泄。②喹诺酮类药物主要通过抑制革兰氏阴性菌拓扑异构酶Ⅱ(DNA回旋酶)、革兰氏阳性菌拓扑异构酶Ⅳ抑制细菌DNA复制发挥杀菌作用。③氟喹诺酮类为广谱杀菌剂。某些品种对包括厌氧菌、铜绿假单胞菌、结核分枝杆菌在内的多种细菌均具有显著的抗菌活性,对衣原体、支原体、军团菌均敏感。④药物结合靶位结构改变、细菌胞质膜通透性降低、细菌主动外排系统功能增强、细菌生成生物被膜等。⑤临床可用于敏感菌引起的泌尿生殖系统、呼吸系统、肠道感染等的治疗。⑥不良反应有胃肠道反应、神经系统兴奋性增高、皮疹及光敏反应、软骨损害和跟腱损伤、心脏毒性、肝肾功能损伤等。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch37-kp-003",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "一、喹诺酮类抗菌药"
+      ],
+      "heading": "常用的喹诺酮类药物",
+      "content": "3. 常用的喹诺酮类药物 诺氟沙星口服吸收易受食物影响，对革兰氏阴性菌及革兰氏阳性菌抗菌活性明显优于吡哌酸，对厌氧菌作用差，对衣原体、支原体、军团菌、结核分枝杆菌无效；可用于敏感菌引起的肠道、呼吸道、泌尿道感染。环丙沙星对多种细菌的体外抗菌活性高于多种氟喹诺酮类药物，对铜绿假单胞菌、肠球菌、葡萄球菌、淋球菌、军团菌、流感杆菌有效，对氨基糖苷类和第三代头孢菌素的耐药菌株仍有抗菌活性；主要用于敏感菌引起的肠道、呼吸道、泌尿道感染及铜绿假单胞菌的感染；可诱发跟腱炎和跟腱撕裂。氧氟沙星抗菌活性强，对革兰氏阳性菌（包括MRSA）和革兰氏阴性菌（包括铜绿假单胞菌）具有很好的抗菌活性，对支原体、厌氧菌、结核分枝杆菌也有效；口服生物利用度95%；主要用于敏感菌所致的肠道、呼吸道、泌尿道感染；主要不良反应有胃肠道反应、肝肾损伤、中枢神经系统兴奋性增高、跟腱炎、跟腱撕裂等。左氧氟沙星水溶性高，抗菌活性是氧氟沙星的2倍，抗菌谱与氧氟沙星相似，但不良反应发生率低，主要为胃肠道反应。洛美沙星生物利用度接近98%，抗菌谱与氧氟沙星相似，但对厌氧菌的抗菌活性低于氧氟沙星；可用于敏感菌引起的感染；诱发光敏感应和跟腱毒性的频率较高。氟罗沙星生物利用度可达100%；广谱、高效、长效；但不良反应发生率高达20%，主要为胃肠道反应、神经系统反应和光敏反应。莫西沙星是第四代喹诺酮类药物，具有广谱、高效的特点，不良反应发生率相对较低；主要用于敏感菌引起严重感染的治疗。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch37-kp-004",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "二、磺胺类药抗菌药"
+      ],
+      "heading": "磺胺类药物分类",
+      "content": "1. 磺胺类药物分类 有外用、肠道用和全身用三类。全身应用的磺胺类代表药物有磺胺嘧啶、磺胺甲噁唑等。此类药物口服吸收迅速完全，体内分布广泛，磺胺嘧啶可透过血脑屏障在脑脊液中达有效治疗浓度。经肝代谢，代谢产物及部分原形药物经肾排泄。磺胺类药物及其代谢产物在碱性尿液中溶解度高、在酸性尿中易析出结晶造成肾损伤，可加服碳酸氢钠预防。磺胺类药物与PABA竞争二氢叶酸合成酶，抑制叶酸合成而发挥较强的抑菌作用。抗菌谱广，对革兰氏阳性菌和革兰氏阴性菌都有良好的抗菌作用，对衣原体、放线菌和原虫也有效，但对立克次体、病毒无效。临床用于诺卡菌属引起的感染，与乙胺嘧啶联合治疗弓形虫病，也可用于敏感菌所致的感染的治疗。不良反应有肾损伤、过敏反应、溶血性贫血、粒细胞减少及肝损害。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch37-kp-005",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "二、磺胺类药抗菌药"
+      ],
+      "heading": "常用磺胺类药物",
+      "content": "2. 常用磺胺类药物 磺胺嘧啶（SD）为中效全身应用的磺胺类药物，口服易吸收，蛋白结合率约 25%，易透过血脑屏障；可作为治疗流行性脑脊髓膜炎的首选药物，还可用于治疗诺卡菌属感染的引起的化脓性感染，与乙胺嘧啶合用治疗弓形虫病；使用时因其在尿中易形成结晶，需大量饮水、碱化尿液。磺胺甲噁唑为中效全身应用的磺胺类药物，血浆蛋白结合率高于 SD；脑脊液中浓度虽低于 SD 但仍能达到有效治疗浓度；可用于敏感菌引起的感染。柳氮磺吡啶为肠道难吸收磺胺类药物，口服难吸收，在肠道内分成为磺胺吡啶和 5-氨基水杨酸发挥作用；前者发挥弱的抗菌作用，后者发挥抗炎、抗免疫作用；临床可用于治疗急性或慢性溃疡性结肠炎、节段性会肠炎、溃疡性直肠炎等疾病治疗。磺胺嘧啶银为局部外用的磺胺类药物，抗菌谱广，对铜绿假单胞菌有较强的抗菌活性，银盐还具有收敛作用，可用于烧伤创面感染。磺胺米隆为局部外用的磺胺类药物，抗菌谱广，不受脓液和坏死组织以及 PABA 影响，局部刺激性强，可用于烧伤或大面积创伤后感染。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch37-kp-006",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "三、其他合成抗菌药"
+      ],
+      "heading": "抗菌增效剂",
+      "content": "1. 抗菌增效剂 甲氧苄啶可与多种抗菌药物合用，增强其抗菌活性，故称抗菌增效剂。甲氧苄啶通过抑制二氢叶酸还原酶，降低细菌体内四氢叶酸水平而阻碍细菌核酸合成，发挥抑菌作用；抗菌谱与磺胺类药物相似，但单用细菌易耐药，常与磺胺类药物合用双重阻断叶酸代谢；甲氧苄啶毒性减少，某些敏感患者可能导致巨幼细胞贫血。复方磺胺甲噁唑（复方新诺明）是磺胺甲噁唑与甲氧苄啶制成的复方制剂，其联合应用的药理学基础是药代动力学参数相近，可在体内保持最佳抗菌浓度比；双重阻断叶酸代谢（SMZ抑制二氢叶酸合成酶、TMP抑制二氢叶酸还原酶），抗菌作用增强；抗菌谱扩大，并可减少耐药菌株产生。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch37-kp-007",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "section_path": [
+        "内容提要",
+        "三、其他合成抗菌药"
+      ],
+      "heading": "硝基呋喃类药物",
+      "content": "2. 硝基呋喃类药物 呋喃妥因为广谱抗菌药，在尿液中药物浓度高，酸化尿液可增强其抗菌作用，可用于敏感菌引起的泌尿系统感染。呋喃唑酮（痢特灵）口服不易吸收，肠内浓度高，可用于肠炎的治疗。",
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch37-sc-001",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "下列药物中对胆道感染疗效最好的是（）",
+      "options": {
+        "A": "penicillin G",
+        "B": "streptomycin",
+        "C": "ofloxacin",
+        "D": "clindamycin",
+        "E": "SD"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "ofloxacin 即氧氟沙星，为氟喹诺酮类杀菌药，对敏感菌引起的胆道感染效果好。",
+      "related_kp_ids": [
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        31,
+        33
+      ],
+      "answer_source_lines": [
+        223,
+        223
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-002",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "关于 norfloxacin 作用机制的叙述正确的是（）",
+      "options": {
+        "A": "抑制细菌的转肽酶而影响细菌黏肽合成",
+        "B": "抑制细菌二氢叶酸合成酶",
+        "C": "抑制细菌 DNA 回旋酶，阻碍 DNA 复制",
+        "D": "抑制细菌蛋白合成",
+        "E": "以上都不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "norfloxacin 即诺氟沙星，是氟喹诺酮类抗菌药，可通过抑制 DNA 回旋酶发挥抗革兰氏阴性菌的作用、抑制拓扑异构酶Ⅳ而发挥抗革兰氏阳性菌的作用。",
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-002",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        35,
+        40
+      ],
+      "answer_source_lines": [
+        225,
+        225
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-003",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "下列关于氧氟沙星的叙述正确的是（）",
+      "options": {
+        "A": "抗菌活性强",
+        "B": "抗菌谱窄",
+        "C": "对结核分枝杆菌无效",
+        "D": "可阻断叶酸代谢",
+        "E": "血浆半衰期为 15 小时"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "氧氟沙星口服生物利用度高达95%，半衰期为5～7小时，为广谱杀菌药，对大多数革兰阳性菌和革兰阴性菌均有很好的抗菌活性，作用机制为抑制DNA复制。",
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-002",
+        "ch37-kp-001"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        42,
+        45
+      ],
+      "answer_source_lines": [
+        227,
+        227
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-004",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "下列药物不属抗生素类的是（）",
+      "options": {
+        "A": "penicillin G",
+        "B": "红霉素",
+        "C": "链霉素",
+        "D": "氯霉素",
+        "E": "TMP"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "抗生素是由各种微生物产生的、能抑制其他微生物生长并最终消灭他们的物质，可分为天然和人工半合成的。上述药物中前四者均为抗生素，TMP 是人工合成抗菌药。",
+      "related_kp_ids": [],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        47,
+        49
+      ],
+      "answer_source_lines": [
+        229,
+        229
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-005",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "下列药物中对结核分枝杆菌抗菌活性最低的是（）",
+      "options": {
+        "A": "洛美沙星",
+        "B": "左氧氟沙星",
+        "C": "氧氟沙星",
+        "D": "诺氟沙星",
+        "E": "莫西沙星"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "诺氟沙星对结核分枝杆菌无效。",
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-001",
+        "ch37-kp-002"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        51,
+        52
+      ],
+      "answer_source_lines": [
+        231,
+        231
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-006",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "磺胺类抗菌药物的作用机制是（）",
+      "options": {
+        "A": "抑制二氢叶酸还原酶",
+        "B": "抑制二氢叶酸合成酶",
+        "C": "抑制 DNA 多聚酶",
+        "D": "抑制 RNA 多聚酶",
+        "E": "抑制肽酰基转移酶"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "磺胺类药物的抗菌作用机制是抑制二氢叶酸合成酶。",
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-004",
+        "ch37-kp-005"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        54,
+        58
+      ],
+      "answer_source_lines": [
+        233,
+        233
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-007",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "下列药物中用于治疗烧伤并发铜绿假单胞菌感染的药物是（）",
+      "options": {
+        "A": "青霉素 G",
+        "B": "四环素",
+        "C": "磺胺嘧啶银盐（SD-Ag）",
+        "D": "甲氧苄啶",
+        "E": "红霉素"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "磺胺嘧啶银盐（SD-Ag）对铜绿假单胞菌有效，且可渗透到焦痂以下，能更好地杀灭细菌，同时银离子还有收敛作用，可促进创面结痂、愈合。",
+      "related_kp_ids": [
+        "ch37-kp-005",
+        "ch37-kp-003",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        60,
+        63
+      ],
+      "answer_source_lines": [
+        235,
+        235
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-008",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "患者，女性，40岁，上呼吸道感染服用磺胺嘧啶时加服碳酸氢钠的目的是（）",
+      "options": {
+        "A": "增强抗菌疗效",
+        "B": "加快药物吸收速度",
+        "C": "防止过敏反应",
+        "D": "防止药物排泄过快",
+        "E": "增加药物及代谢产物的溶解度"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "磺胺类药物及其代谢产物在中性或者酸性尿液中易析出结晶，导致肾脏损伤，所以在用药过程中要碱化尿液、增加药物的溶解度，同时大量饮水加速药物的排泄，减轻肾损害。",
+      "related_kp_ids": [
+        "ch37-kp-004",
+        "ch37-kp-005",
+        "ch37-kp-002"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        65,
+        66
+      ],
+      "answer_source_lines": [
+        237,
+        237
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-009",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "患者，女性，8岁，确诊为暴发型流行性脑脊髓膜炎，宜首选（）",
+      "options": {
+        "A": "红霉素",
+        "B": "磺胺嘧啶",
+        "C": "头孢唑林",
+        "D": "头孢呋辛",
+        "E": "复方新诺明"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "磺胺嘧啶血浆蛋白结合率低、血脑屏障透过率高，在脑脊液中可达血药浓度的 50%～80%，对脑膜炎奈瑟菌敏感，是流行性脑脊髓膜炎治疗的首选药物之一。",
+      "related_kp_ids": [
+        "ch37-kp-005",
+        "ch37-kp-004",
+        "ch37-kp-006"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        68,
+        69
+      ],
+      "answer_source_lines": [
+        239,
+        239
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-010",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "下列物质能与磺胺类药竞争二氢叶酸合成酶的是（）",
+      "options": {
+        "A": "PABA",
+        "B": "GABA",
+        "C": "TMP",
+        "D": "SM",
+        "E": "5-FU"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "磺胺类药物化学结构与 PABA 相似，通过竞争性二氢叶酸合成酶结合位点而抑制细菌二氢叶酸合成。",
+      "related_kp_ids": [
+        "ch37-kp-004",
+        "ch37-kp-006",
+        "ch37-kp-005"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        71,
+        73
+      ],
+      "answer_source_lines": [
+        241,
+        241
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-011",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "诺卡菌引起的肺脓肿可以选用的治疗药物是（）",
+      "options": {
+        "A": "青霉素 G",
+        "B": "氨苄西林",
+        "C": "头孢氨苄",
+        "D": "头孢呋辛",
+        "E": "磺胺嘧啶"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "诺卡菌属所致感染宜选用磺胺嘧啶进行治疗。",
+      "related_kp_ids": [
+        "ch37-kp-004",
+        "ch37-kp-005",
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        75,
+        76
+      ],
+      "answer_source_lines": [
+        243,
+        243
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-012",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "化脓性感染灶最不宜选用的药物是（）",
+      "options": {
+        "A": "青霉素 G",
+        "B": "环丙沙星",
+        "C": "氧氟沙星",
+        "D": "复方 SMZ",
+        "E": "头孢拉定"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "化脓性感染灶脓液或坏死组织中含有大量的 PABA，可竞争磺胺类药物的二氢叶酸合成酶结合位点使其抗菌活性降低，因此最不宜选用的抗菌药物是复方 SMZ。",
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-002",
+        "ch37-kp-001"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        78,
+        80
+      ],
+      "answer_source_lines": [
+        245,
+        245
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-013",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "下列药物对支原体感染治疗无效的是( )",
+      "options": {
+        "A": "SMZ",
+        "B": "erythromycin",
+        "C": "tetracycline",
+        "D": "chlormycetin",
+        "E": "moxifloxacin"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "磺胺类药物对支原体、立克次体、螺旋体无效。",
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-002",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        150,
+        153
+      ],
+      "answer_source_lines": [
+        247,
+        247
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-sc-014",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "下列药物对尿路感染效果不好的是（）",
+      "options": {
+        "A": "环丙沙星",
+        "B": "头孢唑啉",
+        "C": "SMZ+TMP",
+        "D": "阿米卡星",
+        "E": "柳氮磺吡啶"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "柳氮磺吡啶为肠道用磺胺类抗菌药，其主要在肠道内发挥作用，对泌尿系统感染无效。",
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-005",
+        "ch37-kp-002"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        155,
+        157
+      ],
+      "answer_source_lines": [
+        249,
+        249
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-mc-001",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "细菌对磺胺类药物产生耐药性的主要原因是（）",
+      "options": {
+        "A": "产生水解酶",
+        "B": "产生钝化酶",
+        "C": "改变代谢途径",
+        "D": "改变细胞膜通透性",
+        "E": "合成过量的 PABA"
+      },
+      "shared_options": null,
+      "answer": "CDE",
+      "explanation": "细菌可以通过降低胞质膜通透性、改变代谢途径直接摄取外源性叶酸、合成过量的PABA竞争磺胺类药物的结合位点而使细菌对磺胺类药物产生耐药性。",
+      "related_kp_ids": [
+        "ch37-kp-004",
+        "ch37-kp-005",
+        "ch37-kp-006"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        161,
+        164
+      ],
+      "answer_source_lines": [
+        253,
+        253
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-mc-002",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 2,
+      "stem": "甲氧苄啶与磺胺甲噁唑制成复方制剂的药理学基础是（）",
+      "options": {
+        "A": "促进吸收",
+        "B": "扩大抗菌谱",
+        "C": "增强抗菌活性",
+        "D": "能相互提高血药浓度",
+        "E": "药代动力学参数相似，可维持最佳抗菌浓度比"
+      },
+      "shared_options": null,
+      "answer": "BCE",
+      "explanation": "甲氧苄啶与磺胺甲噁唑制成复方制剂的药理学基础是双重阻断叶酸代谢而增强抗菌活性，扩大抗菌谱，半衰期相似，可维持恒定浓度比。",
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-005",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        166,
+        169
+      ],
+      "answer_source_lines": [
+        255,
+        255
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-mc-003",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 3,
+      "stem": "磺胺嘧啶给予后可能导致的不良反应有（）",
+      "options": {
+        "A": "药疹",
+        "B": "溶血反应",
+        "C": "肾损伤",
+        "D": "嗜睡",
+        "E": "过敏反应"
+      },
+      "shared_options": null,
+      "answer": "ABCE",
+      "explanation": "磺胺类药物可导致肾损伤、过敏反应如药疹，可导致血液系统反应如血细胞减少，特异质患者可发生溶血性贫血，还可引起消化系统反应和神经系统不良反应。",
+      "related_kp_ids": [
+        "ch37-kp-004",
+        "ch37-kp-003",
+        "ch37-kp-005"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        171,
+        173
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-mc-004",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 4,
+      "stem": "可通过抑制蛋白合成发挥抗菌作用的药物是（）",
+      "options": {
+        "A": "SMZ",
+        "B": "红霉素",
+        "C": "四环素",
+        "D": "氯霉素",
+        "E": "克林霉素"
+      },
+      "shared_options": null,
+      "answer": "BCDE",
+      "explanation": "上述药物中除磺胺类药物通过抑制叶酸代谢发挥抗菌作用外，其余4种均通过抑制蛋白质合成发挥抗菌作用。",
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-005",
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        175,
+        177
+      ],
+      "answer_source_lines": [
+        259,
+        259
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-mc-005",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 5,
+      "stem": "左氧氟沙星的抗菌机制是（）",
+      "options": {
+        "A": "抑制 DNA 聚合酶",
+        "B": "抑制 DNA 依赖的 RNA 多聚酶",
+        "C": "抑制拓扑异构酶Ⅳ",
+        "D": "抑制 DNA 回旋酶",
+        "E": "抑制肽酰基转移酶"
+      },
+      "shared_options": null,
+      "answer": "CD",
+      "explanation": "喹诺酮类药物的共同作用机制是通过抑制 DNA 回旋酶而发挥抗革兰阴性菌作用，通过抑制拓扑异构酶Ⅳ发挥抗革兰阳性菌作用。",
+      "related_kp_ids": [
+        "ch37-kp-002",
+        "ch37-kp-003",
+        "ch37-kp-001"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        179,
+        184
+      ],
+      "answer_source_lines": [
+        261,
+        261
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-jg-001",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "磺胺类药物不宜用于化脓性感染灶的抗感染治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "磺胺嘧啶银盐（SD-Ag）对铜绿假单胞菌有效，且可渗透到焦痂以下，能更好地杀灭细菌，同时银离子还有收敛作用，可促进创面结 痂、愈合。",
+      "related_kp_ids": [
+        "ch37-kp-005",
+        "ch37-kp-004",
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        200,
+        200
+      ],
+      "answer_source_lines": [
+        275,
+        277
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-jg-002",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 2,
+      "stem": "TMP 和 SMZ 可合用治疗某些轻中度细菌感染。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "TMP 和 SMZ 合用可扩大抗菌谱，增强抗菌效应，可用于敏感菌引起的感染。",
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-002",
+        "ch37-kp-005"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        202,
+        202
+      ],
+      "answer_source_lines": [
+        279,
+        279
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-jg-003",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 3,
+      "stem": "呋喃唑酮可用于敏感菌所致的尿路感染。",
+      "options": null,
+      "shared_options": null,
+      "answer": "×",
+      "explanation": "呋喃唑酮口服不吸收，主要用于肠道感染的治疗。",
+      "related_kp_ids": [
+        "ch37-kp-007",
+        "ch37-kp-003",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        204,
+        205
+      ],
+      "answer_source_lines": [
+        281,
+        281
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-fb-001",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "请写出下列药物的抗菌作用机制磺胺嘧啶 ____；甲氧苄啶 ____ 氧氟沙星 ____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抑制二氢叶酸合成酶 抑制二氢叶酸还原酶抑制 DNA 回旋酶 抑制拓扑异构酶 IV",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-004",
+        "ch37-kp-005",
+        "ch37-kp-006"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        188,
+        188
+      ],
+      "answer_source_lines": [
+        265,
+        265
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-fb-002",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "与 SMZ 半衰期最接近的抗菌增效剂是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "TMP（甲氧苄啶）",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-002",
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        190,
+        190
+      ],
+      "answer_source_lines": [
+        267,
+        267
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-fb-003",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "服用磺胺类药物进行抗感染治疗时可通过减少肾脏的损伤。",
+      "options": null,
+      "shared_options": null,
+      "answer": "碱化尿液和大量饮水",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-005",
+        "ch37-kp-004",
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        192,
+        192
+      ],
+      "answer_source_lines": [
+        269,
+        269
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-fb-004",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "喹诺酮类药物中体外抗铜绿假单胞菌活性最强的是。",
+      "options": null,
+      "shared_options": null,
+      "answer": "环丙沙星",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-002",
+        "ch37-kp-005"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        194,
+        194
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-fb-005",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 5,
+      "stem": "抑制二氢叶酸还原酶的化学治疗药物有____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "甲氧苄啶（TMP） 甲氨蝶呤（MTX） 乙胺嘧啶",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        196,
+        196
+      ],
+      "answer_source_lines": [
+        271,
+        271
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-es-001",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述喹诺酮类药物的发展及代表药物。",
+      "options": null,
+      "shared_options": null,
+      "answer": "第一代：20世纪60年代，代表药物为萘啶酸，因其副作用大，现已很少使用。第二代：20世纪70年代：代表药物为吡啶酸，口服易吸收，对大多数革兰氏阴性菌有效，血药浓度低而尿药浓度高，可用于尿路感染和肠道感染，因不良反应发生率高现已少用。第三代：20世纪80年代，氟喹诺酮类，代表药物包括有诺氟沙星、环丙沙星、氧氟沙星、左氧氟沙星等，广谱抗菌，是临床应用最多的氟喹诺酮类。第四代：20世纪90年代，新氟喹诺酮类，代表药物有莫西沙星等，抗菌谱更广，抗菌活性更强。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-004",
+        "ch37-kp-002"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        209,
+        209
+      ],
+      "answer_source_lines": [
+        285,
+        285
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-es-002",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述左氧氟沙星的抗菌原理及抗菌谱。",
+      "options": null,
+      "shared_options": null,
+      "answer": "左氧氟沙星的抗菌原理：通过抑制 DNA 回旋酶而发挥抗革兰氏阴性菌作用，通过抑制拓扑异构酶Ⅳ发挥抗革兰氏阳性菌作用。抗菌谱广：对革兰氏阳性菌如金黄色葡萄球菌、链球菌，革兰氏阴性菌如大肠杆菌、铜绿假单胞菌都有很好的抗菌活性；对厌氧菌、支原体、衣原体、结核分枝杆菌也有良好的抗菌活性。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-003",
+        "ch37-kp-001",
+        "ch37-kp-002"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        211,
+        211
+      ],
+      "answer_source_lines": [
+        287,
+        287
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-es-003",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 3,
+      "stem": "简述 SMZ+TMP 联合使用的药理依据。",
+      "options": null,
+      "shared_options": null,
+      "answer": "SMZ 和 TMP 的主要药代学参数相似，可在体内保持恒定的浓度比，保存最佳抗菌活性比例；可以双重阻断叶酸代谢，SMZ 阻断二氢叶酸合成酶，TMP 阻断二氢叶酸还原酶，两者协同阻断细菌四氢叶酸合成，抗菌活性是两药单独应用的数倍至数十倍，甚至呈现杀菌作用。两药合用还可扩大抗菌谱，并减少耐药菌耐药性。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-003"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        213,
+        213
+      ],
+      "answer_source_lines": [
+        289,
+        289
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch37-es-004",
+      "chapter_num": 37,
+      "chapter_title": "第三十七章 人工合成抗菌药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 4,
+      "stem": "列举三种二氢叶酸还原酶抑制剂并简述临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "甲氨蝶呤：细胞毒类的抗恶性肿瘤药物，是抗恶性肿瘤药物中抗代谢药的一种。在 S 期竞争性抑制二氢叶酸还原酶而干扰肿瘤细胞叶酸代谢使 DNA 合成受阻。对儿童急性淋巴细胞白血病疗效较好。甲氧苄啶：人工合成抗菌药。甲氧苄啶单独应用易产生耐药性，主要与其他抗菌药物联合应用，增强疗效，也称为抗菌增效剂。可与磺胺甲噁唑制成复方制剂用于敏感菌所致感染的治疗。乙胺嘧啶：抗疟疾药，主要发挥病因性预防作用。通过抑制叶酸代谢使疟原虫合成四氢叶酸受阻，从而抑制疟原虫的繁殖。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch37-kp-006",
+        "ch37-kp-004"
+      ],
+      "source_file": "chapters/37_第三十七章_人工合成抗菌药.md",
+      "source_lines": [
+        215,
+        215
+      ],
+      "answer_source_lines": [
+        291,
+        291
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

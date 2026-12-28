@@ -1,0 +1,1775 @@
+{
+  "chapter": {
+    "chapter_num": 17,
+    "code": "17",
+    "title": "第十七章 抗高血压药",
+    "short_title": "抗高血压药",
+    "page": 74,
+    "source_file": "chapters/17_第十七章_抗高血压药.md",
+    "line_count": 294,
+    "kp_count": 10,
+    "question_count": 46,
+    "answered_count": 46,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 30,
+      "multiple_choice": 1,
+      "judge": 2,
+      "fill_blank": 8,
+      "essay": 5
+    },
+    "notes": "line 37: split trailing subtype 'A1型题' from header"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch17-kp-001",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "一、抗高血压药物的分类"
+      ],
+      "heading": "抗高血压药物的分类",
+      "content": "利尿药、交感神经抑制药（中枢性降压药，神经节阻断药，去甲肾上腺素能神经末梢阻滞药，肾上腺素受体阻断药： $\\alpha_{1}$ 受体阻断药、 $\\beta$ 受体阻断药等）、肾素-血管紧张素系统抑制药（血管紧张素转化酶抑制药、血管紧张素Ⅱ受体阻断药、肾素抑制药）、钙拮抗药、血管扩张药。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-002",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "二、常用抗高血压药物"
+      ],
+      "heading": "利尿药",
+      "content": "1. 利尿药 常用噻嗪类，具有价格低廉、降压作用可靠、耐受性良好的特点。降压机制：用药初期，利尿排钠使血容量下降；长期用药使体内轻度缺 $Na^{+}$ ， $Na^{+}-Ca^{2+}$ 交换减少；血管壁细胞内 $Ca^{2+}$ 浓度降低，血管平滑肌舒张，且对缩血管物质的反应性减弱。临床上是基础降压药之一，单用治疗轻度高血压，常与其他降压药合用治疗中、重度高血压。不良反应有电解质、脂质代谢紊乱，如低血钠、低血钾，高血脂，降低糖耐量（详见利尿药章节）。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-003",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "二、常用抗高血压药物"
+      ],
+      "heading": "血管紧张素转换酶抑制药（ACEI）常用药物有卡托",
+      "content": "2. 血管紧张素转换酶抑制药（ACEI）常用药物有卡托普利、依那普利等。作用机制：①抑制血管紧张素转化酶（ACE），抑制循环中 RAAS 及局部组织中 Ang II 生成，扩张血管，减少醛固酮的分泌。②减少缓激肽（BK）的降解从而激发 NO 释放和前列环素合成，舒张血管。临床适用于各型高血压，降压而不伴反射性心率加快；并可逆转血管壁增生和心肌肥厚。长期应用不引起电解质、脂代谢障碍。不良反应较少，常见刺激性干咳，发生率 10%～20%；最严重的是血管神经性水肿。孕妇、肾动脉狭窄、高血钾患者禁用。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-004",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "二、常用抗高血压药物"
+      ],
+      "heading": "血管紧张素Ⅱ受体阻断药（ARB）氯沙坦、缬沙坦、",
+      "content": "3. 血管紧张素Ⅱ受体阻断药（ARB）氯沙坦、缬沙坦、厄贝沙坦、坎地沙坦等。作用机制是选择性阻断 $\\mathrm{AT}_{1}$ 受体，抑制Ang II的效应，能逆转重构肥厚的心血管组织细胞。与ACEI相比，具有以下优点：作用选择性更强，不影响BK的降解，无刺激性干咳反应；通过 $\\mathrm{AT}_{1}$ 受体阻断，对Ang II的拮抗作用更完全，可阻断非ACE途径产生的Ang II的效应；同时保留了 $\\mathrm{AT}_{2}$ 的作用，并能逆转肥大的心肌及血管平滑肌\n细胞。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        15,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-005",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "二、常用抗高血压药物"
+      ],
+      "heading": "$\\beta$",
+      "content": "4. $\\beta$ 受体阻断药 降压作用与 $\\beta$ 受体阻断作用密切相关。①阻断心脏 $\\beta_{1}$ 受体，减少心排血量。②阻断肾脏 $\\beta_{1}$ 受体，抑制肾素分泌。③阻断NA能神经突触前膜的 $\\beta_{2}$ 受体，抑制其正反馈作用，减少NA分泌，降低外周交感神经活性。④阻断中枢 $\\beta$ 受体，使外周交感神经功能降低。⑤增加 $\\mathrm{PGI}_2$ 的合成及改变压力感受器的敏感性。临床用于轻、中度高血压，伴高肾素性、心绞痛、脑血管病、快速型心律失常者尤佳。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-006",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "二、常用抗高血压药物"
+      ],
+      "heading": "钙拮抗药",
+      "content": "5. 钙拮抗药 主要是二氢吡啶类,与其他类型的钙通道阻滞药相比,血管选择性较高,而心脏抑制作用较弱。作用机制是阻滞钙通道,松弛血管平滑肌,降低心肌收缩力,使血压下降。其降压作用不影响重要器官血流量,也不影响脂质和糖代谢,是其突出优点。单用或与利尿药、 $\\beta$ 受体阻断药合用治疗轻、中、重度高血压。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-007",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "三、其他经典抗高血压药物"
+      ],
+      "heading": "交感神经抑制药",
+      "content": "1. 交感神经抑制药 ①中枢性降压药：可乐定降压作用中等偏强，同时抑制胃肠道分泌和运动，具有镇痛作用。其降压机制为选择性激活延髓背侧孤束核突触后膜的 $\\alpha_{2}$ 受体以及延髓腹外侧区的 $\\mathrm{I}_{1}$ 咪唑啉受体，降低外周交感神经张力而降压；激动外周交感神经突触前膜的 $\\alpha_{2}$ 受体，其负反馈作用使NA的释放减少。用于中度高血压。特别适用于高血压伴有胃溃疡的患者；也可用于吗啡类麻醉药品戒毒。不良反应较多，如口干、嗜睡、鼻塞、阳痿、反跳、抑郁等，现已少用。甲基多巴激动 $\\alpha_{2}$ 受体，降压作用中等偏强；降压同时不减少肾血流量和肾小球滤过率，适用于伴肾功能不良的高血压患者。莫索尼定对咪唑啉受体（ $\\mathrm{I}_{1}$ ）选择性强，对 $\\alpha_{2}-\\mathrm{R}$ 作用弱，口干、嗜睡等不良反应少。②神经节阻断药：代表药物为美加明、樟磺咪芬等，因作用过于广泛，副作用多，已少用。③去甲肾上腺素能神经末梢阻滞药：代表药物为利血平、胍乙啶，因不良反应多，现已少用。④肾上腺素受体阻断药：哌唑嗪为 $\\alpha_{1}$ 受体阻断药，降压作用中等，主要舒张小动脉及小静脉，降低外周阻力而降压。不影响肾血流量，无 $\\alpha_{2}$ 受体阻断作用，不引起反射性心率加快。用于中度高血压及并发肾功能不良者。有首剂效应，可剂量减半或睡前服或饭后服用。拉贝洛尔为 $\\alpha$ 、 $\\beta$ 受体阻断药，降压作用温和，用药后不引起心率加快。用于各型高血压，也可静脉注射用于高血压危象。不良反应少。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-008",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "三、其他经典抗高血压药物"
+      ],
+      "heading": "血管平滑肌扩张药",
+      "content": "2. 血管平滑肌扩张药 ①直接舒张血管药：直接松弛血管平滑肌，降低外周阻力，一般作用较强，主要用于中、重度高血压。但久用可使肾素活性增高。因降压而反射性引起交感兴奋可使心率加快，心收缩力加强，增强心肌耗氧量。常与利尿药、β受体阻断药合用以消除以上不良反应。肼屈嗪口服吸收良好，扩张小动脉。很少单用，可引起心悸、水钠潴留、全身性红斑狼疮样综合征。硝普钠为NO供体，在血管平滑肌细胞内释放NO，舒张小动脉和小静脉，以小静脉扩张更为明显。降压迅速，静脉给药，作用快而短暂。主要用于高血压危象及难治性心力衰竭。本品性质不稳定，应于用前新鲜配制，避光输注。②钾通道开放药：促进血管平滑肌细胞膜上ATP敏感的钾通道开放，K+外流增多，细胞膜超极化，使电压依赖的钙通道难以激活，Ca2+内流减少；促进Na+-Ca2+交换使细胞内Ca2+外流；使细胞内Ca2+库中的Ca2+释放减少。米诺地尔作用强，用于重度高血压。有多毛症不良反应，可用于脱发治疗。二氮嗪强效、速效，主要以静脉给药用于高血压危象和高血压脑病。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-009",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "四、抗高血压药物应用原则"
+      ],
+      "heading": "根据高血压程度选药",
+      "content": "1. 根据高血压程度选药 ①轻度:非药物治疗（体育活动、控制体重、低盐低脂饮食），无效时，首选利尿药。②中度：轻度基础上加用或单用其他药物，如β受体阻断药、钙拮抗药、ACEI等。③重度：上述基础上，改用或加用胍乙啶、米诺地尔等。④高血压危象、高血压脑病：静脉给药，如硝普钠。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch17-kp-010",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "section_path": [
+        "内容提要",
+        "四、抗高血压药物应用原则"
+      ],
+      "heading": "根据合并症选药",
+      "content": "2. 根据合并症选药 ①合并窦性心动过速者：宜用β受体阻断药。②合并消化性溃疡者：宜用可乐定，禁用利血平。③伴有抑郁者：不用利血平或甲基多巴。④合并心力衰竭者：宜用氢氯噻嗪、氨氯地平、ACEI等。⑤合并肾功能不良者：宜用ACEI、硝苯地平、甲基多巴、哌唑嗪。⑥合并支气管哮喘者：不用β受体阻断药。⑦合并痛风、糖尿病者：不用噻嗪类利尿药。",
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        33,
+        33
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch17-sc-001",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "长期使用利尿药的降压机制是（）",
+      "options": {
+        "A": "增加血浆肾素活性",
+        "B": "降低血浆肾素活性",
+        "C": "抑制醛固酮的分泌",
+        "D": "减少血管平滑肌细胞内 $\\mathrm{Na}^{+}-\\mathrm{Ca}^{2+}$ 交换",
+        "E": "排 $\\mathrm{Na}^{+}$ 、利尿、血容量减少"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "长期使用利尿药使血管平滑肌内 $Na^{+}$ 含量降低， $Na^{+}-Ca^{2+}$ 交换减少，扩张血管而降压。",
+      "related_kp_ids": [
+        "ch17-kp-002",
+        "ch17-kp-008",
+        "ch17-kp-003"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        39,
+        41
+      ],
+      "answer_source_lines": [
+        203,
+        203
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-002",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "常用于抗高血压的利尿药是（）",
+      "options": {
+        "A": "噻嗪类",
+        "B": "呋塞米",
+        "C": "乙酰唑胺",
+        "D": "氨苯蝶啶",
+        "E": "螺内酯"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "中效利尿药降压作用温和持久，是基础降压药。",
+      "related_kp_ids": [
+        "ch17-kp-002",
+        "ch17-kp-001",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        43,
+        45
+      ],
+      "answer_source_lines": [
+        205,
+        205
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-003",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "与普萘洛尔的降压机制无关的是（）",
+      "options": {
+        "A": "减少心排血量",
+        "B": "抑制肾素释放",
+        "C": "抑制中枢交感活性",
+        "D": "增加前列环素合成",
+        "E": "直接舒张血管"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "普萘洛尔阻断心脏、肾、中枢β受体而减少心排血量、抑制肾素释放、抑制中枢交感活性，并促进前列环素合成而发挥降压作用。",
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-005",
+        "ch17-kp-008"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        47,
+        50
+      ],
+      "answer_source_lines": [
+        207,
+        207
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-004",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "增加钠盐的摄入会使下列何药的降压作用明显减弱（）",
+      "options": {
+        "A": "可乐定",
+        "B": "哌唑嗪",
+        "C": "普萘洛尔",
+        "D": "硝苯地平",
+        "E": "氢氯噻嗪"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "氢氯噻嗪的降压作用是通过排钠作用减少血管平滑肌内 $Na^{+}-Ca^{2+}$ 交换，而扩张血管，若增加钠盐的摄入会使其降压作用明显减弱。",
+      "related_kp_ids": [
+        "ch17-kp-010",
+        "ch17-kp-007",
+        "ch17-kp-002"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        52,
+        53
+      ],
+      "answer_source_lines": [
+        209,
+        209
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-005",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "卡托普利降血压原理是由于（）",
+      "options": {
+        "A": "提高肾素活性",
+        "B": "使血管紧张素Ⅱ灭活",
+        "C": "使缓激肽灭活",
+        "D": "抑制血管紧张素Ⅰ转化酶",
+        "E": "阻断血管紧张素Ⅱ受体"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "卡托普利降血压原理是抑制血管紧张素Ⅰ转化酶，从而使血管紧张素Ⅱ减少，并抑制缓激肽降解，使缓激肽增多。",
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-004",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        55,
+        59
+      ],
+      "answer_source_lines": [
+        211,
+        211
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-006",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "其降解代谢可被卡托普利抑制的是（）",
+      "options": {
+        "A": "缓激肽",
+        "B": "阿片肽",
+        "C": "$PGI_{2}$",
+        "D": "$PGE_{2}$",
+        "E": "EDRF"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "血管紧张素Ⅰ转化酶即激肽酶，故卡托普利可抑制缓激肽降解。",
+      "related_kp_ids": [
+        "ch17-kp-003"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        61,
+        62
+      ],
+      "answer_source_lines": [
+        213,
+        213
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-007",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "药理作用原理与 NO 有关的是（）",
+      "options": {
+        "A": "硝普钠",
+        "B": "硝苯地平",
+        "C": "可乐定",
+        "D": "肼屈嗪",
+        "E": "卡托普利"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "硝普钠的降压机制是分解释放出 NO，从而舒张血管平滑肌。",
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-008",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        64,
+        66
+      ],
+      "answer_source_lines": [
+        215,
+        215
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-008",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "能明显抑制肾素分泌的是（）",
+      "options": {
+        "A": "可乐定",
+        "B": "哌唑嗪",
+        "C": "普萘洛尔",
+        "D": "硝普钠",
+        "E": "依那普利"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "普萘洛尔阻断肾小球旁细胞 $\\beta$ 受体而抑制肾素分泌。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-003",
+        "ch17-kp-005"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        68,
+        70
+      ],
+      "answer_source_lines": [
+        217,
+        217
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-009",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "在降低血压时能明显引起反射性心率加快的药物是（）",
+      "options": {
+        "A": "可乐定",
+        "B": "肼屈嗪",
+        "C": "哌唑嗪",
+        "D": "依那普利",
+        "E": "普萘洛尔"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "腓屈嗪直接舒张小动脉，降低外周阻力，反射性兴奋交感神经，引起心率加快。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-008",
+        "ch17-kp-003"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        72,
+        73
+      ],
+      "answer_source_lines": [
+        219,
+        219
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-010",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "下列药物中最易诱发冠心患者心绞痛发作的是（）",
+      "options": {
+        "A": "可乐定",
+        "B": "哌唑嗪",
+        "C": "利血平",
+        "D": "肼屈嗪",
+        "E": "卡托普利"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "胼屈嗪直接舒张小动脉，降低外周阻力，反射性兴奋交感神经，引起心率加快、心肌耗氧增大而易诱发冠心患者心绞痛发作。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-010",
+        "ch17-kp-003"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        75,
+        77
+      ],
+      "answer_source_lines": [
+        221,
+        221
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-011",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "氯沙坦明显轻于卡托普利的不良反应是（）",
+      "options": {
+        "A": "低血钾",
+        "B": "低血压",
+        "C": "皮疹",
+        "D": "干咳",
+        "E": "眩晕"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "氯沙坦不影响缓激肽代谢，故无缓激肽升高所致的干咳。",
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-004",
+        "ch17-kp-002"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        79,
+        81
+      ],
+      "answer_source_lines": [
+        223,
+        223
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-012",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "用药后患者容易出现干咳的是（）",
+      "options": {
+        "A": "卡托普利",
+        "B": "硝苯地平",
+        "C": "可乐定",
+        "D": "氢氯噻嗪",
+        "E": "普萘洛尔"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "卡托普利抑制缓激肽降解，缓激肽水平升高而引起干咳。",
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-010",
+        "ch17-kp-007"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        83,
+        85
+      ],
+      "answer_source_lines": [
+        225,
+        225
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-013",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "具有“首剂现象”的降压药是（）",
+      "options": {
+        "A": "硝苯地平",
+        "B": "氢氯噻嗪",
+        "C": "肼屈嗪",
+        "D": "美托洛尔",
+        "E": "哌唑嗪"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "哌唑嗪选择性阻断 $\\alpha_{1}$ 受体而扩张血管，降压作用强，首次给药出现直立性低血压。",
+      "related_kp_ids": [
+        "ch17-kp-010",
+        "ch17-kp-007",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        87,
+        88
+      ],
+      "answer_source_lines": [
+        227,
+        227
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-014",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "高血压合并肾功能不良者最不宜使用的药物是（）",
+      "options": {
+        "A": "$\\alpha$ -甲基多巴",
+        "B": "卡托普利",
+        "C": "硝苯地平",
+        "D": "胍乙啶",
+        "E": "普萘洛尔"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "胍乙啶易引起肾、脑血流量减少及水钠潴留。",
+      "related_kp_ids": [
+        "ch17-kp-010",
+        "ch17-kp-007",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        90,
+        91
+      ],
+      "answer_source_lines": [
+        229,
+        229
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-015",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "下列药物中对伴心绞痛的高血压治疗效果较好的是（）",
+      "options": {
+        "A": "$\\alpha_{1}$ 受体阻断药",
+        "B": "$\\beta_{1}$ 受体阻断药",
+        "C": "M 受体阻断药",
+        "D": "AT $_{1}$ 受体阻断药",
+        "E": "N $_{N}$ (N $_{1}$ ) 受体阻断药"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "$\\beta_{1}$ 受体阻断药既有抗心绞痛作用又有降压 作用。",
+      "related_kp_ids": [
+        "ch17-kp-004",
+        "ch17-kp-005",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        93,
+        94
+      ],
+      "answer_source_lines": [
+        231,
+        233
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-016",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "伴心绞痛的高血压患者最好选用的降压药是（）",
+      "options": {
+        "A": "氢氯噻嗪",
+        "B": "利血平",
+        "C": "哌唑嗪",
+        "D": "硝苯地平",
+        "E": "可乐定"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "硝苯地平既有抗心绞痛作用又有降压作用。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-010",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        96,
+        98
+      ],
+      "answer_source_lines": [
+        235,
+        235
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-017",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "伴变异型心绞痛的高血压宜选用（）",
+      "options": {
+        "A": "哌唑嗪",
+        "B": "普萘洛尔",
+        "C": "硝苯地平",
+        "D": "氢氯噻嗪",
+        "E": "胼屈嗪"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "硝苯地平扩张冠状动脉、对变异型心绞痛有效，扩张外周血管而降低血压。",
+      "related_kp_ids": [
+        "ch17-kp-010",
+        "ch17-kp-007",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        100,
+        101
+      ],
+      "answer_source_lines": [
+        237,
+        237
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-018",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 18,
+      "stem": "高血压合并消化性溃疡者宜选用（）",
+      "options": {
+        "A": "甲基多巴",
+        "B": "可乐定",
+        "C": "肼屈嗪",
+        "D": "利血平",
+        "E": "氢氯噻嗪"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "可乐定既有较强的降压作用，又能抑制胃酸分泌。",
+      "related_kp_ids": [
+        "ch17-kp-010",
+        "ch17-kp-007",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        103,
+        104
+      ],
+      "answer_source_lines": [
+        239,
+        239
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-019",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 19,
+      "stem": "高血压伴冠心病患者不宜用（）",
+      "options": {
+        "A": "利血平",
+        "B": "胼屈嗪",
+        "C": "氢氯噻嗪",
+        "D": "甲基多巴",
+        "E": "普萘洛尔"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "肼屈嗪反射性兴奋交感神经，引起心率加快、心肌耗氧增大而易诱发冠心患者心绞痛发作。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-010",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        106,
+        107
+      ],
+      "answer_source_lines": [
+        241,
+        241
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-020",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 20,
+      "stem": "对高肾素活性的高血压患者宜选用（）",
+      "options": {
+        "A": "利血平",
+        "B": "哌唑嗪",
+        "C": "可乐定",
+        "D": "卡托普利",
+        "E": "肼屈嗪"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "卡托普利抑制血管紧张素Ⅰ转化酶，使血管紧张素Ⅱ减少，进而阻止醛固酮分泌，减轻水钠潴留。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-003",
+        "ch17-kp-008"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        109,
+        111
+      ],
+      "answer_source_lines": [
+        243,
+        243
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-021",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 21,
+      "stem": "对肾素增高性高血压最宜选用的治疗药是（）",
+      "options": {
+        "A": "肼屈嗪",
+        "B": "哌唑嗪",
+        "C": "可乐定",
+        "D": "普萘洛尔",
+        "E": "氢氯噻嗪"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "普萘洛尔阻断肾小球旁细胞 $\\beta$ 受体而抑制肾素分泌。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-010",
+        "ch17-kp-008"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        113,
+        115
+      ],
+      "answer_source_lines": [
+        245,
+        245
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-022",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 22,
+      "stem": "高血压合并抑郁症的患者，不宜使用的药物是（）",
+      "options": {
+        "A": "氢氯噻嗪",
+        "B": "ACEI",
+        "C": "美托洛尔",
+        "D": "哌唑嗪",
+        "E": "利血平"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "利血平有中枢抑制作用，可诱发精神抑郁。",
+      "related_kp_ids": [
+        "ch17-kp-010",
+        "ch17-kp-007",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        117,
+        119
+      ],
+      "answer_source_lines": [
+        247,
+        247
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-023",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 23,
+      "stem": "高血压危象的患者宜选用（）",
+      "options": {
+        "A": "利血平",
+        "B": "硝普钠",
+        "C": "氢氯噻嗪",
+        "D": "普萘洛尔",
+        "E": "可乐定"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "硝普钠分解释放 NO，扩张动静脉，降压作用强，起效快，是高血压危象首选药。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-009",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        121,
+        122
+      ],
+      "answer_source_lines": [
+        249,
+        249
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-024",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A2",
+      "number": 24,
+      "stem": "请问此患者最好应服（）",
+      "options": {
+        "A": "氢氯噻嗪",
+        "B": "硝苯地平",
+        "C": "美加明",
+        "D": "氯沙坦",
+        "E": "可定乐"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "氯沙坦竞争性拮抗 AT $_{1}$ 受体（即血管紧张素Ⅱ受体），对抗血管紧张素Ⅱ对心血管的作用，在降低血压的同时可阻遏或逆转心血管重构和肥厚。",
+      "related_kp_ids": [
+        "ch17-kp-004",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        129,
+        131
+      ],
+      "answer_source_lines": [
+        253,
+        253
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-025",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A2",
+      "number": 25,
+      "stem": "该药物属于（）",
+      "options": {
+        "A": "钙拮抗药",
+        "B": "利尿药",
+        "C": "神经节阻断药",
+        "D": "中枢性降压药",
+        "E": "血管紧张素Ⅱ受体拮抗药"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "氯沙坦竞争性拮抗 AT $_{1}$ 受体（即血管紧张素Ⅱ受体），对抗血管紧张素Ⅱ对心血管的作用，在降低血压的同时可阻遏或逆转心血管重构和肥厚。",
+      "related_kp_ids": [
+        "ch17-kp-001",
+        "ch17-kp-004",
+        "ch17-kp-006"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        133,
+        136
+      ],
+      "answer_source_lines": [
+        253,
+        253
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-026",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 26,
+      "stem": "高血压伴甲状腺功能亢进者宜选用（）",
+      "options": null,
+      "shared_options": {
+        "A": "$\\beta$ 受体阻断药",
+        "B": "尼莫地平",
+        "C": "利血平",
+        "D": "硝苯地平",
+        "E": "氢氯噻嗪"
+      },
+      "answer": "A",
+      "explanation": "β受体阻断药减少心排血量、抑制肾素释放而降低血压，同时可改善甲亢所致的心率加快、心收缩力增强等交感兴奋症状，并减少T₃生成，故高血压伴甲状腺功能亢进者宜选用。尼莫地平是钙通道阻滞药，可扩张外周血管，降低血压，同时能显著舒张脑血管，增加脑血流量，用于伴有脑血管病的高血压。β受体阻断药抑制肾素释放，适用于伴血浆肾素活性增高的高血压。利血平具有中枢抑制作用，诱发抑郁，故不宜用于伴精神抑郁的高血压。氢氯噻嗪影响糖、脂代谢，引起高血糖和高脂血症，故不宜用于伴血脂异常的高血压。",
+      "related_kp_ids": [
+        "ch17-kp-005",
+        "ch17-kp-010",
+        "ch17-kp-004"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        144,
+        144
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-027",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 27,
+      "stem": "高血压伴脑缺血者宜选用（）",
+      "options": null,
+      "shared_options": {
+        "A": "$\\beta$ 受体阻断药",
+        "B": "尼莫地平",
+        "C": "利血平",
+        "D": "硝苯地平",
+        "E": "氢氯噻嗪"
+      },
+      "answer": "B",
+      "explanation": "β受体阻断药减少心排血量、抑制肾素释放而降低血压，同时可改善甲亢所致的心率加快、心收缩力增强等交感兴奋症状，并减少T₃生成，故高血压伴甲状腺功能亢进者宜选用。尼莫地平是钙通道阻滞药，可扩张外周血管，降低血压，同时能显著舒张脑血管，增加脑血流量，用于伴有脑血管病的高血压。β受体阻断药抑制肾素释放，适用于伴血浆肾素活性增高的高血压。利血平具有中枢抑制作用，诱发抑郁，故不宜用于伴精神抑郁的高血压。氢氯噻嗪影响糖、脂代谢，引起高血糖和高脂血症，故不宜用于伴血脂异常的高血压。",
+      "related_kp_ids": [
+        "ch17-kp-005",
+        "ch17-kp-004",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        145,
+        145
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-028",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 28,
+      "stem": "高血压伴血浆肾素活性增高者宜选用（）",
+      "options": null,
+      "shared_options": {
+        "A": "$\\beta$ 受体阻断药",
+        "B": "尼莫地平",
+        "C": "利血平",
+        "D": "硝苯地平",
+        "E": "氢氯噻嗪"
+      },
+      "answer": "A",
+      "explanation": "β受体阻断药减少心排血量、抑制肾素释放而降低血压，同时可改善甲亢所致的心率加快、心收缩力增强等交感兴奋症状，并减少T₃生成，故高血压伴甲状腺功能亢进者宜选用。尼莫地平是钙通道阻滞药，可扩张外周血管，降低血压，同时能显著舒张脑血管，增加脑血流量，用于伴有脑血管病的高血压。β受体阻断药抑制肾素释放，适用于伴血浆肾素活性增高的高血压。利血平具有中枢抑制作用，诱发抑郁，故不宜用于伴精神抑郁的高血压。氢氯噻嗪影响糖、脂代谢，引起高血糖和高脂血症，故不宜用于伴血脂异常的高血压。",
+      "related_kp_ids": [
+        "ch17-kp-005",
+        "ch17-kp-004",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        146,
+        146
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-029",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 29,
+      "stem": "高血压伴抑郁患者不宜选用（）",
+      "options": null,
+      "shared_options": {
+        "A": "$\\beta$ 受体阻断药",
+        "B": "尼莫地平",
+        "C": "利血平",
+        "D": "硝苯地平",
+        "E": "氢氯噻嗪"
+      },
+      "answer": "C",
+      "explanation": "β受体阻断药减少心排血量、抑制肾素释放而降低血压，同时可改善甲亢所致的心率加快、心收缩力增强等交感兴奋症状，并减少T₃生成，故高血压伴甲状腺功能亢进者宜选用。尼莫地平是钙通道阻滞药，可扩张外周血管，降低血压，同时能显著舒张脑血管，增加脑血流量，用于伴有脑血管病的高血压。β受体阻断药抑制肾素释放，适用于伴血浆肾素活性增高的高血压。利血平具有中枢抑制作用，诱发抑郁，故不宜用于伴精神抑郁的高血压。氢氯噻嗪影响糖、脂代谢，引起高血糖和高脂血症，故不宜用于伴血脂异常的高血压。",
+      "related_kp_ids": [
+        "ch17-kp-005",
+        "ch17-kp-010",
+        "ch17-kp-004"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        147,
+        147
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-sc-030",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 30,
+      "stem": "高血压伴血脂异常者不宜选用（）",
+      "options": null,
+      "shared_options": {
+        "A": "$\\beta$ 受体阻断药",
+        "B": "尼莫地平",
+        "C": "利血平",
+        "D": "硝苯地平",
+        "E": "氢氯噻嗪"
+      },
+      "answer": "E",
+      "explanation": "β受体阻断药减少心排血量、抑制肾素释放而降低血压，同时可改善甲亢所致的心率加快、心收缩力增强等交感兴奋症状，并减少T₃生成，故高血压伴甲状腺功能亢进者宜选用。尼莫地平是钙通道阻滞药，可扩张外周血管，降低血压，同时能显著舒张脑血管，增加脑血流量，用于伴有脑血管病的高血压。β受体阻断药抑制肾素释放，适用于伴血浆肾素活性增高的高血压。利血平具有中枢抑制作用，诱发抑郁，故不宜用于伴精神抑郁的高血压。氢氯噻嗪影响糖、脂代谢，引起高血糖和高脂血症，故不宜用于伴血脂异常的高血压。",
+      "related_kp_ids": [
+        "ch17-kp-005",
+        "ch17-kp-004",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        149,
+        149
+      ],
+      "answer_source_lines": [
+        257,
+        257
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-mc-001",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "可乐定的药理作用包括（）",
+      "options": {
+        "A": "激动外周突触前膜 $\\alpha_{2}$ 受体",
+        "B": "激动中枢抑制性神经元突触后膜 $\\alpha_{2}$ 受体",
+        "C": "激动 $\\alpha_{1}$ 受体",
+        "D": "抑制胃酸分泌",
+        "E": "中枢镇痛"
+      },
+      "shared_options": null,
+      "answer": "ABDE",
+      "explanation": "可乐定药理作用包括激动中枢抑制性神经元突触后膜 $\\alpha_{2}$ 受体和咪唑啉受体，激动外周突触前膜 $\\alpha_{2}$ 受体而发挥降压作用，另外还有抑制胃酸分泌和中枢镇痛作用。",
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-005",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        153,
+        157
+      ],
+      "answer_source_lines": [
+        261,
+        261
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch17-jg-001",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "ACEI 的药理作用涉及减少血管紧张素Ⅱ的生成和阻遏缓激肽的降解。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "ACE 既是血管紧张素转化酶，促进血管紧张素Ⅱ的生成，又是缓激肽降解酶，促进缓激肽的降解。",
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-004",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        179,
+        179
+      ],
+      "answer_source_lines": [
+        280,
+        280
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-jg-002",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 2,
+      "stem": "哌唑嗪是α受体阻断药。",
+      "options": null,
+      "shared_options": null,
+      "answer": "×",
+      "explanation": "哌唑嗪是选择性 $\\alpha_{1}$ 受体阻断药，对 $\\alpha_{2}$ 受体无阻断作用。",
+      "related_kp_ids": [
+        "ch17-kp-004",
+        "ch17-kp-007",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        181,
+        181
+      ],
+      "answer_source_lines": [
+        282,
+        282
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-001",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "卡托普利通过 ____ 而产生降压作用；氯沙坦通过 ____ 而产生降压作用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抑制 ACE 阻断 AT $_{1}$",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-004"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        161,
+        161
+      ],
+      "answer_source_lines": [
+        265,
+        265
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-002",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "有 “首剂现象” 的降压药是 ____；采取 ____ 或 ____ 方法可避免。",
+      "options": null,
+      "shared_options": null,
+      "answer": "哌唑嗪 首剂减半 睡前服药",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-001",
+        "ch17-kp-007"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        163,
+        163
+      ],
+      "answer_source_lines": [
+        267,
+        267
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-003",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "可通过调整滴速而调节血压水平的降压药是____；可使体内缓激肽增加的降压药是____；通过延髓背侧孤束核突触后膜的 $\\alpha_{2}$ 受体和延髓腹外侧区的咪唑啉受体共同作用的降压药是____；通过阻断 $AT_{1}$ 受体而产生降压作用的降压药是____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "硝普钠 卡托普利 可乐定 氯沙坦",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-007",
+        "ch17-kp-001",
+        "ch17-kp-004"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        165,
+        165
+      ],
+      "answer_source_lines": [
+        269,
+        269
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-004",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "拉贝洛尔通过阻断 ____ 和 ____ 受体而发挥降压效应。",
+      "options": null,
+      "shared_options": null,
+      "answer": "$\\alpha$ $\\beta$",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-004",
+        "ch17-kp-007",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        167,
+        167
+      ],
+      "answer_source_lines": [
+        271,
+        271
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-005",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 5,
+      "stem": "血管紧张素转化酶抑制剂的主要适应证是 ____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "高血压 充血性心力衰竭",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-003",
+        "ch17-kp-004",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        169,
+        169
+      ],
+      "answer_source_lines": [
+        273,
+        273
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-006",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 6,
+      "stem": "卡托普利是 ____ 酶的抑制剂；由此，减少生成，并阻止被降解。",
+      "options": null,
+      "shared_options": null,
+      "answer": "ACE Ang II 缓激肽",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-003"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        171,
+        171
+      ],
+      "answer_source_lines": [
+        274,
+        274
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-007",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 7,
+      "stem": "高血压伴有支气管哮喘不宜选用 ____ 抗高血压药。",
+      "options": null,
+      "shared_options": null,
+      "answer": "$\\beta$ 受体阻断药",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-001",
+        "ch17-kp-009",
+        "ch17-kp-007"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        173,
+        173
+      ],
+      "answer_source_lines": [
+        275,
+        275
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-fb-008",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 8,
+      "stem": "哌唑嗪治疗高血压时应注意的不良反应是____，措施为____或____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "首剂现象 首剂减半 睡前服药",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-009",
+        "ch17-kp-007",
+        "ch17-kp-001"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        175,
+        175
+      ],
+      "answer_source_lines": [
+        276,
+        276
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-es-001",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "列举四种不同类型的治疗高血压的药物，并简 述其治疗原理。",
+      "options": null,
+      "shared_options": null,
+      "answer": "①利尿药，如氢氯噻嗪，降压原理是早期排钠利尿、血容量减少，持续用药则使血管平滑肌内 $\\mathrm{Na}^{+}-\\mathrm{Ca}^{2+}$ 交换减少而直接扩张血管。②β受体阻断药，如普萘洛尔，降压原理是阻断心脏的β受体，抑制心收缩力，心排血量下降；阻断肾小球旁细胞的β受体，肾素分泌减少；阻断外周交感神经突触前膜β受体使NA释放减少；阻断血管运动中枢β受体；促进PGI释放。③扩血管药，如硝普钠，降压原理是分解释放NO，激活血管平滑肌鸟苷酸环化酶，cGMP升高，扩张小动脉、小静脉。④血管紧张素I转化酶抑制药，如卡托普利，降压原理是抑制ACE，阻断AngⅡ生物合成，抑制缓激肽的降解。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-009",
+        "ch17-kp-001",
+        "ch17-kp-006"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        185,
+        187
+      ],
+      "answer_source_lines": [
+        286,
+        286
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-es-002",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述利尿药、普萘洛尔、哌唑嗪及硝苯地平抗高血压的作用机制。",
+      "options": null,
+      "shared_options": null,
+      "answer": "利尿药降压机制：早期排钠利尿、血容量减少，持续用药则使血管平滑肌内 $Na^{+}-Ca^{2+}$ 交换减少而直接扩张血管。普萘洛尔降压机制：阻断心脏的 $\\beta_{1}$ 受体，抑制心收缩力，心排血量下降；阻断肾小球旁细胞的 $\\beta_{1}$ 受体，使肾素分泌减少；阻断外周交感神经突触前膜 $\\beta_{2}$ 受体使 NA 释放减少；阻断血管运动中枢 $\\beta$ 受体；促进 $PGI_{2}$ 释放。哌唑嗪：选择性阻断突触后膜 $\\alpha_{1}$ 受体，扩张小动脉、小静脉。硝苯地平降压机制：阻滞血管平滑肌细胞膜钙通道， $Ca^{2+}$ 内流减少，扩张小动脉。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-002",
+        "ch17-kp-001",
+        "ch17-kp-009"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        189,
+        189
+      ],
+      "answer_source_lines": [
+        288,
+        288
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-es-003",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 3,
+      "stem": "简述卡托普利和氯沙坦的作用原理及临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "卡托普利作用原理是抑制 ACE，阻断 Ang II 生物合成，抑制缓激肽的降解；临床用于抗高血压和治疗慢性心力衰竭。氯沙坦作用原理是阻断 $AT_{1}$ 受体，对抗 Ang II 的作用；临床用于抗高血压和治疗慢性心力衰竭。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-004",
+        "ch17-kp-003"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        191,
+        191
+      ],
+      "answer_source_lines": [
+        290,
+        290
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-es-004",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 4,
+      "stem": "从药理学角度出发，分析 ACEI 类药物和 AT $_{1}$ 受体阻断药临床应用时潜在的可能危险。",
+      "options": null,
+      "shared_options": null,
+      "answer": "ACEI 类药物抑制 ACE，阻断 Ang II 生物合成，从而取消 Ang II 缩血管、刺激醛固酮释放的作用，可引起低血压、高血钾，其次抑制缓激肽的降解可致咳嗽、血管神经性水肿，含—SH 化学结构 ACEI 类药物可引起皮疹、味觉障碍、脱发及胎儿畸形。AT $_{1}$ 受体阻断药只对抗 Ang II 的作用，对缓激肽无作用，故不良反应较少，应用时注意避免低血压和高血钾，孕妇禁用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-004",
+        "ch17-kp-009",
+        "ch17-kp-010"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        193,
+        193
+      ],
+      "answer_source_lines": [
+        292,
+        292
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch17-es-005",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 5,
+      "stem": "什么叫哌唑嗪的首剂现象？如何克服这种首剂现象？",
+      "options": null,
+      "shared_options": null,
+      "answer": "哌唑嗪的首剂现象是指首次给药出现直立性低血压，采取首剂减半，睡前服用可避免。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch17-kp-007"
+      ],
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        195,
+        195
+      ],
+      "answer_source_lines": [
+        294,
+        294
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 17,
+      "chapter_title": "第十七章 抗高血压药",
+      "question_id": "ch17-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/17_第十七章_抗高血压药.md",
+      "source_lines": [
+        153,
+        157
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "可乐定的药理作用包括（）"
+    }
+  ]
+}

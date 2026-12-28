@@ -1,0 +1,1196 @@
+/* ==========================================================================
+   reader.css — Editorial Chapter Study Guide, Compendiums, Tables & Math
+   100% aligned with views/{chapters,compendiums}.js & richtext.js
+   Zero horizontal overflow on mobile (390px)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Chapter Study Guide Reader
+   -------------------------------------------------------------------------- */
+
+.reader-container {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding-bottom: 84px;
+}
+
+@media (min-width: 768px) {
+  .reader-container {
+    padding-bottom: 16px;
+  }
+}
+
+/* Sticky Sub-Navigation Pill Strip */
+.chapter-subnav {
+  position: sticky;
+  top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px) + 4px);
+  z-index: var(--z-sticky);
+  border-radius: var(--r-md);
+  background: var(--glass-heavy);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-xs);
+  padding: 7px 10px;
+}
+
+.chapter-subnav-scroll {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chapter-subnav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.subnav-pill {
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+}
+
+.subnav-pill:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.subnav-pill.is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Editorial Chapter Hero */
+.reader-hero {
+  padding: 22px 20px;
+  border-radius: var(--r-xl);
+  background: linear-gradient(155deg, var(--bg-elevated) 0%, var(--bg-surface) 70%, var(--accent-softer) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .reader-hero {
+    padding: 28px 30px;
+  }
+}
+
+.reader-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.reader-title {
+  font-size: clamp(22px, 3.2vw, 29px);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.reader-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  padding-top: 4px;
+}
+
+/* Reader Sections */
+.reader-section {
+  scroll-margin-top: calc(var(--topbar-h) + 64px);
+  padding: 20px 18px;
+  border-radius: var(--r-xl);
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .reader-section {
+    padding: 24px 28px;
+  }
+}
+
+.reader-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.reader-section-head-split {
+  justify-content: space-between;
+}
+
+.reader-section-head-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reader-sec-num {
+  font-family: var(--font-serif);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--r-xs);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.reader-section-title {
+  font-size: 18.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.reader-sec-count {
+  margin-left: auto;
+  font-size: 12.5px;
+  color: var(--text-tertiary);
+}
+
+/* Syllabus Outline Grids */
+.outline-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 11px;
+}
+
+@media (min-width: 640px) {
+  .outline-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.outline-highlights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 11px;
+}
+
+@media (min-width: 640px) {
+  .outline-highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.outline-block {
+  padding: 13px 14px;
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.outline-block-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.outline-count {
+  font-size: 11.5px;
+  color: var(--text-tertiary);
+}
+
+.outline-list {
+  padding-left: 16px;
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: calc(var(--fs-base) * 0.91);
+  color: var(--text-secondary);
+  line-height: 1.62;
+}
+
+/* Rich Text & Bookish Prose (aligned with richtext.js .rt-* classes) */
+.reader-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--text-primary);
+  font-size: var(--fs-base);
+  line-height: var(--lh-base);
+  word-break: break-word;
+}
+
+.rt-p {
+  margin: 0;
+  line-height: inherit;
+}
+
+.rt-p + .rt-p {
+  margin-top: 8px;
+}
+
+.rt-ul,
+.rt-ol,
+.rt-list {
+  margin: 6px 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rt-ul {
+  list-style: disc;
+}
+
+.rt-ol {
+  list-style: decimal;
+}
+
+.rt-sublist {
+  margin-top: 4px;
+  padding-left: 18px;
+  list-style: circle;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rt-code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Trap Comparison Cards */
+.traps-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trap-card {
+  padding: 14px 15px;
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.trap-card-head {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+
+.trap-index {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: var(--r-xs);
+  background: var(--trap-soft);
+  color: var(--trap);
+  flex-shrink: 0;
+}
+
+.trap-topic {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.trap-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .trap-compare-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.trap-col {
+  padding: 11px 13px;
+  border-radius: var(--r-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.trap-col-confusion {
+  background: var(--trap-soft);
+  border: 1px solid var(--trap-border);
+}
+
+.trap-col-clarification {
+  background: var(--correct-soft);
+  border: 1px solid var(--correct-border);
+}
+
+.trap-col-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.trap-col-confusion .trap-col-label { color: var(--trap); }
+.trap-col-clarification .trap-col-label { color: var(--correct); }
+
+.trap-col-body {
+  font-size: calc(var(--fs-base) * 0.93);
+  color: var(--text-primary);
+  line-height: 1.68;
+}
+
+/* Mnemonic Cards & Blur/Hide Self-Test (.is-masked) */
+.mnemonics-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mnemonic-card {
+  padding: 15px 16px;
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.mnemonic-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.mnemonic-index {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: var(--r-xs);
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.mnemonic-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.mnemonic-formula,
+.sprint-formula {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: calc(var(--fs-base) * 1.07);
+  font-weight: 700;
+  color: var(--accent);
+  padding: 10px 13px;
+  border-radius: var(--r-sm);
+  background: var(--accent-softer);
+  border: 1px solid var(--accent-border);
+  line-height: 1.55;
+}
+
+.mnemonic-breakdown-wrap,
+.sprint-focus-wrap {
+  padding: 9px 11px;
+  border-radius: var(--r-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mnemonic-breakdown-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+}
+
+.mnemonic-peek-hint {
+  font-weight: 500;
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease-out);
+}
+
+.mnemonic-breakdown-wrap.is-masked .mnemonic-peek-hint {
+  opacity: 1;
+  color: var(--accent);
+}
+
+.mnemonic-breakdown,
+.sprint-focus-text {
+  font-size: calc(var(--fs-base) * 0.93);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  transition: filter var(--dur-med) var(--ease-out),
+              opacity var(--dur-med) var(--ease-out);
+}
+
+/* Masked Self-Test Blur State */
+.mnemonic-breakdown-wrap.is-masked,
+.sprint-focus-wrap.is-masked {
+  cursor: pointer;
+}
+
+.mnemonic-breakdown-wrap.is-masked .mnemonic-breakdown,
+.sprint-focus-wrap.is-masked .sprint-focus-text,
+.mnemonic-breakdown.is-masked {
+  filter: blur(7px);
+  opacity: 0.45;
+  user-select: none;
+}
+
+.mnemonic-breakdown-wrap.is-masked:hover .mnemonic-breakdown,
+.sprint-focus-wrap.is-masked:hover .sprint-focus-text {
+  opacity: 0.68;
+}
+
+/* Twist Pattern Cards */
+.twists-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.twist-card {
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.twist-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.twist-index {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: var(--r-xs);
+  background: var(--gold-soft);
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.twist-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.twist-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.twist-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  border-radius: var(--r-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.twist-tag {
+  align-self: flex-start;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 1px 8px;
+  border-radius: var(--r-pill);
+}
+
+.twist-tag-pit {
+  background: var(--trap-soft);
+  color: var(--trap);
+}
+
+.twist-tag-counter {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.twist-text {
+  font-size: calc(var(--fs-base) * 0.93);
+  color: var(--text-secondary);
+  line-height: 1.68;
+}
+
+/* Textbook Knowledge Points Accordion Appendix */
+.kp-accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.kp-accordion-item {
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.kp-accordion-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.kp-accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.kp-summary-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.kp-section-path {
+  font-size: 11.5px;
+  color: var(--text-tertiary);
+}
+
+.kp-heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.kp-accordion-body {
+  padding: 0 14px 14px;
+  border-top: 1px dashed var(--border-subtle);
+  padding-top: 11px;
+  font-size: calc(var(--fs-base) * 0.94);
+  color: var(--text-secondary);
+}
+
+/* Prev / Next Chapter Nav & Sticky Quiz CTA */
+.chapter-prev-next {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px;
+}
+
+.prev-next-link {
+  padding: 11px 13px;
+  border-radius: var(--r-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.prev-next-link:hover:not(.is-disabled) {
+  border-color: var(--accent-border);
+}
+
+.prev-next-link.is-next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.prev-next-link.is-disabled {
+  opacity: 0.5;
+  justify-content: center;
+}
+
+.prev-next-dir {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.prev-next-title {
+  font-size: 14px;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.reader-sticky-cta {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px) + 8px);
+  z-index: var(--z-sticky);
+  padding: 10px 14px;
+  border-radius: var(--r-lg);
+  background: var(--glass-heavy);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+@media (min-width: 768px) {
+  .reader-sticky-cta {
+    position: sticky;
+    left: auto;
+    right: auto;
+    bottom: 14px;
+  }
+}
+
+.reader-sticky-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.reader-sticky-chapter {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reader-sticky-stat {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+/* --------------------------------------------------------------------------
+   Compendiums: Toolbar, Sprint Top 15, Bonus, Cross-Tables & Pattern Atlas
+   -------------------------------------------------------------------------- */
+
+.comp-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px;
+}
+
+.comp-system-pills {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.comp-system-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.sprint-deck-section,
+.cross-tables-section,
+.atlas-section {
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sprint-deck-head,
+.cross-tables-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sprint-deck-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.sprint-top15-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .sprint-top15-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sprint-card {
+  padding: 14px 15px;
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sprint-card-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.sprint-rank {
+  min-width: 28px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: var(--r-pill);
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sprint-topic {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sprint-focus-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+}
+
+.sprint-card-foot {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* Bonus 5 Anchors */
+.sprint-bonus-box {
+  padding: 14px 15px;
+  border-radius: var(--r-md);
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sprint-bonus-title {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.sprint-bonus-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sprint-bonus-item {
+  padding: 10px 12px;
+  border-radius: var(--r-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sprint-bonus-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.sprint-bonus-formula {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Compendium Full Sections by System & Chapter */
+.comp-full-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.comp-system-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comp-system-heading {
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--accent);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.comp-chapter-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: var(--r-lg);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.comp-chapter-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.comp-chapter-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.comp-chapter-title {
+  font-size: 15.5px;
+  font-weight: 700;
+}
+
+.comp-chapter-jumps {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Cross-Chapter Responsive Reflow Tables (ZERO horizontal overflow on mobile!) */
+.cross-table-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cross-table-subtitle {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+}
+
+.cross-table-note {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 9px 12px;
+  border-radius: var(--r-sm);
+  background: var(--bg-surface);
+  border-left: 3px solid var(--gold);
+}
+
+.responsive-table-wrap {
+  width: 100%;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.comp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: calc(var(--fs-base) * 0.9);
+  line-height: 1.6;
+  background: var(--bg-elevated);
+}
+
+.comp-table thead th {
+  text-align: left;
+  padding: 11px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--bg-muted);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.comp-table tbody td {
+  padding: 11px 13px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.comp-table tbody td:first-child {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.comp-table tbody tr:nth-child(even) {
+  background: var(--bg-surface);
+}
+
+/* Mobile Reflow (< 768px): Table turns into crisp vertical cards */
+@media (max-width: 767.98px) {
+  .responsive-table-wrap {
+    border: none;
+    overflow: visible;
+  }
+
+  .responsive-card-table,
+  .responsive-card-table tbody,
+  .responsive-card-table tr,
+  .responsive-card-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .responsive-card-table {
+    background: transparent;
+  }
+
+  .responsive-card-table thead {
+    display: none;
+  }
+
+  .responsive-card-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .responsive-card-table tbody tr,
+  .responsive-card-table tbody tr:nth-child(even) {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--r-md);
+    padding: 12px 14px;
+    box-shadow: var(--shadow-xs);
+  }
+
+  .responsive-card-table tbody td {
+    padding: 6px 0;
+    border-bottom: 1px dashed var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .responsive-card-table tbody td:first-child {
+    padding-top: 0;
+    font-size: 15px;
+    color: var(--accent);
+  }
+
+  .responsive-card-table tbody td:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .responsive-card-table tbody td[data-label]::before {
+    content: attr(data-label);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-tertiary);
+  }
+}
+
+/* Six Twist Pattern Atlas Accordions */
+.atlas-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.atlas-accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.atlas-item {
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.atlas-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.atlas-summary::-webkit-details-marker {
+  display: none;
+}
+
+.atlas-summary-left {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.atlas-code-chip {
+  padding: 2px 8px;
+  border-radius: var(--r-xs);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.atlas-name {
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.atlas-body {
+  padding: 12px 15px 15px;
+  border-top: 1px dashed var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.atlas-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: calc(var(--fs-base) * 0.93);
+  color: var(--text-secondary);
+}
+
+.atlas-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-tertiary);
+}
+
+.atlas-label.is-accent {
+  color: var(--accent);
+}
+
+.atlas-hot-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* --------------------------------------------------------------------------
+   Offline Pharmacology Math & Chemical Formula Typography (.math-inline)
+   Sub/Sup never distort line height!
+   -------------------------------------------------------------------------- */
+
+.math-inline {
+  font-family: "Times New Roman", "Cambria Math", "STIX Two Math", Georgia, var(--font-sans);
+  font-size: 1.02em;
+  letter-spacing: 0.01em;
+  color: inherit;
+  white-space: nowrap;
+  display: inline;
+}
+
+.math-inline sub,
+.math-inline sup {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
+.math-inline sup {
+  top: -0.44em;
+  margin-left: 0.04em;
+}
+
+.math-inline sub {
+  bottom: -0.24em;
+  margin-left: 0.04em;
+}
+
+.math-inline .math-rm {
+  font-style: normal;
+  font-family: var(--font-sans);
+  font-size: 0.94em;
+}
+
+.math-inline .math-xarrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0 3px;
+  font-family: var(--font-sans);
+}
+
+.math-inline .math-xarrow-label {
+  font-size: 0.78em;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--bg-muted);
+  color: var(--text-secondary);
+}

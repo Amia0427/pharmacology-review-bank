@@ -1,0 +1,118 @@
+{
+  "chapter": {
+    "chapter_num": 39,
+    "code": "39",
+    "title": "第三十九章 抗真菌药",
+    "short_title": "抗真菌药",
+    "page": 149,
+    "source_file": "chapters/39_第三十九章_抗真菌药.md",
+    "line_count": 23,
+    "kp_count": 6,
+    "question_count": 0,
+    "answered_count": 0,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {},
+    "notes": "相关内容见 “第四十章 抗病毒药” 的试题部分。"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch39-kp-001",
+      "chapter_num": 39,
+      "chapter_title": "第三十九章 抗真菌药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "抗真菌药分为抗浅表真菌药、抗深部真菌药和广谱抗真",
+      "content": "抗真菌药分为抗浅表真菌药、抗深部真菌药和广谱抗真菌药。",
+      "source_file": "chapters/39_第三十九章_抗真菌药.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch39-kp-002",
+      "chapter_num": 39,
+      "chapter_title": "第三十九章 抗真菌药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "灰黄霉素",
+      "content": "1. 灰黄霉素 结构似鸟嘌呤,能竞争性抑制鸟嘌呤进入 DNA 发挥抗真菌作用。口服治疗头癣、体癣、股癣、手足癣、甲癣等浅表真菌病，油脂食物和超微粒制剂增加吸收；局部用药无效。",
+      "source_file": "chapters/39_第三十九章_抗真菌药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch39-kp-003",
+      "chapter_num": 39,
+      "chapter_title": "第三十九章 抗真菌药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "两性霉素",
+      "content": "2. 两性霉素 B 和制霉菌素 为多烯类抗深部真菌药，可选择性与真菌细胞膜的麦角固醇结合，破坏膜通透性而杀菌，对细菌和浅表真菌无效。两性霉素 B 口服、肌内注射难吸收，需静脉滴注，真菌性脑膜炎需鞘内注射。该药排泄慢，不良反应多，滴注时可致寒战、高热、恶心呕吐，有明显的心、肝、肾毒性。制霉菌素毒性更大，口服治疗消化道真菌感染，局部用于口腔、皮肤、阴道念珠菌感染。",
+      "source_file": "chapters/39_第三十九章_抗真菌药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch39-kp-004",
+      "chapter_num": 39,
+      "chapter_title": "第三十九章 抗真菌药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "唑类抗真菌药",
+      "content": "3. 唑类抗真菌药 抑制真菌细胞色素 P450 依赖酶，减少细胞膜麦角固醇合成，改变膜通透性使真菌死亡。克霉唑口服吸收差，不良反应多，仅用于局部浅表真菌病或皮肤黏膜的念珠菌病。咪康唑口服难吸收，不易透过血脑屏障，静脉滴注治疗多种深部真菌病，局部用于皮肤黏膜真菌感染。可致静脉炎、恶心呕吐、发热、心律失常等。酮康唑口服易吸收，但抗酸药、M受体阻断药、 $H_{2}$ 受体阻断药影响其吸收。分布广，不易透过血脑屏障。抗菌谱广，口服用于浅表真菌感染和念珠菌病。有肝毒性、过敏反应、性激素紊乱。氟康唑为三唑类，广谱高效，生物利用度高，可进入脑脊液，主要用于念珠菌病、隐球菌病，不良反应少。伊曲康唑亲脂性高，食物促进其吸收，治疗浅表性真菌病和深部真菌病，不良反应少。",
+      "source_file": "chapters/39_第三十九章_抗真菌药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch39-kp-005",
+      "chapter_num": 39,
+      "chapter_title": "第三十九章 抗真菌药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "特比萘芬",
+      "content": "4. 特比萘芬 选择性抑制不依赖色素 P450 的角鲨烯环化酶，影响麦角固醇合成。属丙烯胺类抗真菌药，广谱，对皮肤真菌有杀灭作用，对念珠菌有抑菌作用，不良反应轻。",
+      "source_file": "chapters/39_第三十九章_抗真菌药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch39-kp-006",
+      "chapter_num": 39,
+      "chapter_title": "第三十九章 抗真菌药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "氟胞嘧啶",
+      "content": "5. 氟胞嘧啶 在真菌细胞内转变为氟尿嘧啶抑制胸苷酸合成酶干扰 DNA 合成。口服吸收好，可进入脑脊液，治疗念珠菌病、隐球菌病。单用易耐药，与两性霉素 B 有协同作用。",
+      "source_file": "chapters/39_第三十九章_抗真菌药.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [],
+  "anomalies": []
+}

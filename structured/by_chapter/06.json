@@ -1,0 +1,2261 @@
+{
+  "chapter": {
+    "chapter_num": 6,
+    "code": "06",
+    "title": "第六章 拟胆碱药和抗胆碱药",
+    "short_title": "拟胆碱药和抗胆碱药",
+    "page": 21,
+    "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+    "line_count": 501,
+    "kp_count": 16,
+    "question_count": 58,
+    "answered_count": 58,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 37,
+      "multiple_choice": 2,
+      "judge": 4,
+      "fill_blank": 8,
+      "essay": 7
+    },
+    "notes": "patched from structured/reports/pdf_gap_audit.json"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch06-kp-001",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "M 胆碱受体激动药"
+      ],
+      "heading": "M 胆碱受体激动药",
+      "content": "毛果芸香碱（匹鲁卡品）直接激动 M 胆碱受体，尤其对眼和腺体作用明显。\n（1）对眼的作用：①缩瞳：本药可激动瞳孔括约肌的 M 胆碱受体，使瞳孔括约肌收缩，瞳孔缩小；②降低眼压：毛果芸香碱通过缩瞳作用可使虹膜向中心拉动，虹膜根部变薄，而使处于虹膜周围的前房角间隙扩大，房水易于经滤帘进入巩膜静脉窦，使眼压下降；③调节痉挛：毛果芸香碱激动睫状肌 M 受体使环状肌纤维向瞳孔中心方向收缩，造成悬韧带放松，晶状体由于本身弹性变凸，屈光度增加，此时只适合于视近物，而难以看清远物。这种作用称为调节痉挛。\n（2）对腺体的作用：毛果芸香碱（10～15mg 皮下注射）可明显增加汗腺、唾液腺的分泌。此外，其他腺体如泪腺、胃腺、胰腺、小肠腺体和呼吸道腺体分泌亦增加。\n临床主要用于：①青光眼：闭角型和开角型青光眼；②虹膜炎：与扩瞳药交替使用，可防止粘连，但是临床少用；③其他：口腔干燥症。不良反应为副交感神经系统M胆碱受体过度兴奋的表现，可用阿托品拮抗治疗。滴眼时应压迫内眦。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        9,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-002",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "二、抗胆碱酯酶药和胆碱酯酶复活药"
+      ],
+      "heading": "抗胆碱酯酶药和胆碱酯酶复活药",
+      "content": "胆碱酯酶可分为乙酰胆碱酯酶（AChE）和假性胆碱酯酶两类，前者亦称真性胆碱酯酶，主要存在于胆碱能神经末梢突触间隙，后者胆碱酯酶对乙酰胆碱特异性较低。一般所讲主要是前者——乙酰胆碱酯酶（AChE），乙酰胆碱与AChE结合，形成乙酰胆碱与AChE复合物，该复合物裂解为胆碱和乙酰化AChE，乙酰化AChE迅速水解，分离出乙酸，使酶的活性恢复。抗胆碱酯酶药与乙酰胆碱一样也能与AChE结合，但结合较牢固，水解较慢，使AChE活性受抑制，从而导致胆碱能神经末梢释放的乙酰胆碱堆积，产生拟胆碱作用。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-003",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）易逆性抗胆碱酯酶药"
+      ],
+      "heading": "易逆性抗胆碱酯酶药药理作用",
+      "content": "1. 易逆性抗胆碱酯酶药药理作用 ①骨骼肌神经肌肉接头：大多数强效抗 AChE 药对骨骼肌主要作用是通过其抑制神经肌肉接头 AChE 活性，但亦有一定的直接兴奋作用。一般认为抗 AChE 药可逆转由竞争性神经肌肉阻断剂引起的肌肉松弛，但并不能有效拮抗由除极化型肌松药引起的肌肉麻痹。②平滑肌：不同的抗 AChE 药对胃肠道平滑肌具不同作用。新斯的明可促进胃的收缩及增加胃酸分泌，其作用主要为阻碍了乙酰胆碱水解所致。此外，新斯的明尚可促进小肠、大肠（尤其是结肠）的活动，促进肠内容排出。③眼：收缩瞳孔括约肌和睫状肌，而引起缩瞳和调节痉挛，促使眼房水回流，从而使眼压下降。④腺体：使许多腺体分泌增加。⑤心血管系统：作用较复杂。⑥其他：中枢兴奋。临床应用：①重症肌无力；②腹气胀和尿潴留；③青光眼；④非除极化型肌松药过量中毒的解救；⑤阿尔茨海默病。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-004",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）易逆性抗胆碱酯酶药"
+      ],
+      "heading": "新斯的明",
+      "content": "2. 新斯的明 化学结构为季铵盐，口服吸收不规则，不容易透过血脑屏障和眼角膜。药理作用是抑制 AChE 活性，促进胆碱能神经末梢释放乙酰胆碱，此外尚能直接激动骨骼肌运动终板上的 $N_{2}$ 受体。其作用特点为对腺体、眼、心血管及支气管平滑肌作用弱，对骨骼肌及胃肠平滑肌兴奋作用较强。临床应用于重症肌无力；腹气胀和尿潴留；阵发性室上性心动过速；非除极化型肌松药过量中毒的解救。不良反应是与胆碱能神经过度兴奋症状相似，包括流涎、恶心、呕吐、腹痛、腹泻。过量时可导致胆碱能危象，禁用于机械性肠梗阻或泌尿道梗阻患者。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-005",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）易逆性抗胆碱酯酶药"
+      ],
+      "heading": "毒扁豆碱",
+      "content": "3. 毒扁豆碱 化学结构为叔胺盐，口服容易吸收，容易透过血脑屏障和眼角膜。作用与新斯的明相似，但无直接激动受体作用。眼内局部应用时，作用类似于毛果芸香碱，但较强而持久。临床主要用于治疗青光眼。与毛果芸香碱相比，本药奏效较快，刺激性亦较强，长期给药时，患者不易耐受，可先用本药滴眼数次后，改用毛果芸香碱维持疗效。本药全身毒性反应较新斯的明严重，大剂量给药时可致呼吸麻痹。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-006",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（二）难逆性抗胆碱酯酶药——有机磷酸酯类"
+      ],
+      "heading": "中毒机制",
+      "content": "1. 中毒机制 与 AChE 牢固结合, 形成难以水解的磷酰化 AChE, 使 AChE 失去水解乙酰胆碱的能力, 造成体内乙酰胆碱大量积聚而引起一系列中毒症状。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-007",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（二）难逆性抗胆碱酯酶药——有机磷酸酯类"
+      ],
+      "heading": "中毒表现",
+      "content": "2. 中毒表现 急性中毒主要表现为对胆碱能神经突触、神经肌肉接头、中枢性神经系统（CNS）的影响；慢性中毒表现为血胆碱酯酶活性下降，神经衰弱、多汗、瞳孔缩小等。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        33,
+        33
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-008",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（二）难逆性抗胆碱酯酶药——有机磷酸酯类"
+      ],
+      "heading": "中毒防治",
+      "content": "3. 中毒防治 去除毒物，防止继续吸收中毒；联合使用解毒药物阿托品和 AChE 复活药。阿托品能迅速对抗体内乙酰胆碱的毒蕈碱样作用，应尽量早期给药，并根据中毒情况采用较大剂量，直至 M 胆碱受体兴奋症状消失或出现阿托品轻度中毒症状（阿托品化）。AChE 复活药是一类能使被有机磷酸酯类抑制的 AChE 恢复活性的药物，常用药物有碘解磷定、氯解磷定和双复磷。解毒机制是与 AChE 生成磷酸化 AChE 和解磷定的复合物，后者进一步裂解为磷酰化解磷定，同时 AChE 游离出来，恢复其水解乙酰胆碱的活性。碘解磷定对骨骼肌的作用最为明显，能迅速控制肌束颤动，对自主神经系统功能的恢复较差，对中枢神经系统的中毒症状也有一定改善作用，但不能直接对抗体内积聚的乙酰胆碱的作用，应与阿托品合用。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        35,
+        35
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-009",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）阿托品和阿托品生物碱"
+      ],
+      "heading": "阿托品",
+      "content": "1. 阿托品 竞争性阻断 M 胆碱受体。药理作用根据各器官对阿托品的敏感性不一样，从高到低的次序为腺体、眼、胃肠及膀胱平滑肌、心率、CNS。\n药理作用：①腺体分泌减少：敏感性由大到小为唾液腺、汗腺＞泪腺、呼吸道腺体。②眼：扩瞳、眼压升高、调节麻痹。③平滑肌松弛：尤其是过度活动或痉挛的平滑肌。胃肠道平滑肌痉挛＞膀胱逼尿肌＞支气管平滑肌＞胆管、输尿管平滑肌＞子宫平滑肌。④心脏：与迷走神经张力有关，小剂量和治疗量心率减慢，较大剂量使心率加快。⑤血管和血压：治疗量阿托品单用对血管和血压无明显影响，与胆碱合用可拮抗胆碱引起的外周血管扩张和血压下降。大剂量引起血管扩张。⑥中枢神经系统：治疗量作用不明显，较大剂量兴奋大脑，再大剂量中枢由兴奋转入抑制。\n临床应用：①解除平滑肌痉挛：胃肠解痉，膀胱刺激征，胆绞痛和肾绞痛，遗尿症；②抑制腺体分泌：麻醉前给药，严重的流涎；③眼科：虹膜睫状体炎，眼底检查，验光配镜；④治疗缓慢型心律失常：迷走神经过度兴奋所致的窦房阻滞、房室阻滞等缓慢型心律失常；⑤抗休克：大剂量用于多种感染性休克；⑥解除有机磷酸酯类中毒。\n不良反应：治疗量时为口干、皮肤干燥、瞳孔扩大、视物模糊、便秘、心悸、眩晕、皮肤潮红等；过量时上述症状加重，还可出现呼吸加深加快、高热、谵妄、幻觉、惊厥等中枢中毒症状。严重中毒时中枢兴奋由兴奋转为抑制，出现昏迷和呼吸麻痹等。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        41,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-010",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）阿托品和阿托品生物碱"
+      ],
+      "heading": "山莨菪碱",
+      "content": "2. 山莨菪碱 特点是：①穿透力差，不易进入中枢，故中枢兴奋作用弱；②抑制腺体分泌和扩瞳作用比阿托品弱；③对血管和内脏平滑肌解痉作用选择性相对较高，临床主要用于感染性休克和内脏平滑肌绞痛。不良反应和禁忌证同阿托品相似，但毒性低。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-011",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）阿托品和阿托品生物碱"
+      ],
+      "heading": "东莨菪碱",
+      "content": "3. 东莨菪碱 特点是：①外周作用与阿托品相似，但其抑制腺体分泌（强于阿托品）、扩瞳和调节麻痹作用较强；②对平滑肌和心血管作用弱；③中枢作用主要为抑制，主要是镇静和催眠作用。临床应用于麻醉前给药、晕动病、帕金森病、妊娠呕吐及放射病呕吐、中药麻醉。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        51,
+        51
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-012",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（二）阿托品的合成代用品"
+      ],
+      "heading": "合成扩瞳药",
+      "content": "1. 合成扩瞳药 包括后马托品、托吡卡胺和尤卡托品，特点是作为短效 M 受体阻断药，扩瞳和调节麻痹作用都较阿托品明显短暂，适用于一般眼科检查和验光。但其调节麻痹作用弱，故儿童验光仍用阿托品。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        55,
+        55
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-013",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（二）阿托品的合成代用品"
+      ],
+      "heading": "合成解痉药",
+      "content": "2. 合成解痉药 ①溴丙胺太林（普鲁本辛）口服不易吸收。对胃肠道 M 受体的选择性较高，治疗量时抑制胃肠平滑肌的作用强而持久，同时可明显减少胃液分泌。用于胃十二指肠溃疡、胃肠痉挛和泌尿道痉挛。②贝那替嗪（胃复康）：能缓解平滑肌痉挛，抑制胃液分泌，此外尚有安定作用，适用于兼有焦虑症的患者。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-014",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）神经节阻断药"
+      ],
+      "heading": "（一）神经节阻断药",
+      "content": "美加明、咪噻吩：过去曾用于高血压的治疗，但因降压过于剧烈，且不良反应较多，如直立性低血压、口干、便秘、视物模糊等，已少用。\n（二）骨骼肌松弛药",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        63,
+        65
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-015",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）神经节阻断药"
+      ],
+      "heading": "除极化型肌松药——琥珀胆碱",
+      "content": "1. 除极化型肌松药——琥珀胆碱 药理作用是激动 $N_{M}$ 受体，先出现短暂的肌束震颤，很快转为松弛，2 分钟达高峰，4～5 分钟后肌松作用消失。临床应用于麻醉辅助用药；气管内插管；气管镜、食管镜检查等短时操作。不良反应为呼吸肌麻痹，不能用新斯的明解救。肌束震颤，眼压升高，血钾升高，遗传性假性胆碱酯酶活性低的特异质患者及有机磷中毒患者对其高度敏感，氨基糖苷类抗生素和多肽类抗生素与其有协同作用。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        67,
+        67
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch06-kp-016",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "section_path": [
+        "内容提要",
+        "（一）神经节阻断药"
+      ],
+      "heading": "非除极化型肌松药——筒箭毒碱",
+      "content": "2. 非除极化型肌松药——筒箭毒碱 药理作用是阻断 $N_{M}$ 受体，使骨骼肌松弛，作用维持时间较琥珀胆碱长。临床应用于麻醉辅助用药。不良反应为呼吸肌麻痹，可用新斯的明解救，重症肌无力患者慎用。吸入性麻醉药如乙醚、氟烷等与之有协同作用，具有神经节阻断和促进 HA 释放作用。",
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        69,
+        69
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch06-sc-001",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "毛果芸香碱和毒扁豆碱的共同点不包括 ( )",
+      "options": {
+        "A": "均易进入中枢",
+        "B": "均抑制胆碱酯酶",
+        "C": "均能降低眼压",
+        "D": "均能缩瞳",
+        "E": "均能调节痉挛"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "毛果芸香碱激动 M 胆碱受体，毒扁豆碱是可逆性胆碱酯酶抑制剂，起到拟乙酰胆碱作用。",
+      "related_kp_ids": [
+        "ch06-kp-005",
+        "ch06-kp-001",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        77,
+        81
+      ],
+      "answer_source_lines": [
+        369,
+        369
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-002",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "pilocarpine 对眼睛的作用是（）",
+      "options": {
+        "A": "缩瞳、降低眼压和调节痉挛",
+        "B": "缩瞳、降低眼压和调节麻痹",
+        "C": "缩瞳、升高眼压和调节痉挛",
+        "D": "散瞳、升高眼压和调节麻痹",
+        "E": "散瞳、升高眼压和调节痉挛"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "pilocarpine（毛果芸香碱）是 M 胆碱受体激动药，对眼的作用包括缩瞳、降低眼压、调节痉挛。",
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-003",
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        83,
+        88
+      ],
+      "answer_source_lines": [
+        371,
+        371
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-003",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "毛果芸香碱(匹罗卡品)激动的受体是( )",
+      "options": {
+        "A": "M 受体",
+        "B": "N 受体",
+        "C": "$\\alpha_{1}$ 受体",
+        "D": "$\\beta_{1}$ 受体",
+        "E": "多巴胺受体"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "毛果芸香碱（匹罗卡品）为生物碱类的 M 胆碱受体激动药。",
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        90,
+        93
+      ],
+      "answer_source_lines": [
+        373,
+        373
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-004",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "pilocarpine 引起调节痉挛是兴奋（）",
+      "options": {
+        "A": "瞳孔括约肌上的 M 受体",
+        "B": "晶状体上的 M 受体",
+        "C": "睫状肌上的 M 受体",
+        "D": "悬韧带上的 M 受体",
+        "E": "睫状肌上的 $N_{2}$ 受体"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "pilocarpine 引起调节痉挛的机制：兴奋睫状肌上的 M 受体，使其环状肌向瞳孔中心方向收缩，造成悬韧带放松，晶状体变凸，屈光度增加，只适合看近物，而难以看清远物，这种作用称为调节痉挛。",
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-003",
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        95,
+        100
+      ],
+      "answer_source_lines": [
+        375,
+        375
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-005",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "对毛果芸香碱叙述不正确的是（）",
+      "options": {
+        "A": "可用于开角型青光眼",
+        "B": "可用于闭角型青光眼",
+        "C": "缩瞳",
+        "D": "可用于虹膜炎",
+        "E": "调节麻痹"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "毛果芸香碱对眼的作用为缩瞳、降低眼压、调节痉挛，在临床上可用于青光眼的治疗（包括开角型和闭角型青光眼），与扩瞳药合用可用于虹膜炎治疗。",
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-005",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        102,
+        108
+      ],
+      "answer_source_lines": [
+        377,
+        377
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-006",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "治疗重症肌无力应首选（）",
+      "options": {
+        "A": "毛果芸香碱",
+        "B": "阿托品",
+        "C": "琥珀胆碱",
+        "D": "毒扁豆碱",
+        "E": "新斯的明"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "新斯的明除通过抑制胆碱酯酶发挥作用外，还能直接激动骨骼肌运动终板上的 $N_{2}$ 受体，并促进运动神经末梢释放乙酰胆碱，因此对骨骼肌的兴奋作用最强，重症肌无力可首选，能明显改善肌无力症状。",
+      "related_kp_ids": [
+        "ch06-kp-005",
+        "ch06-kp-004",
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        110,
+        113
+      ],
+      "answer_source_lines": [
+        379,
+        379
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-007",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "neostigmine 的禁忌证是（）",
+      "options": {
+        "A": "重症肌无力",
+        "B": "腹气胀和尿潴留",
+        "C": "阵发性室上性心动过速",
+        "D": "竞争性神经肌肉阻滞药中毒",
+        "E": "机械性肠梗阻"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "neostigmine（新斯的明）通过抑制胆碱酯酶，增加乙酰胆碱含量，使胃肠道平滑肌兴奋，蠕动增加。但是对机械性肠梗阻的患者，由于其梗阻来源于肠道器质性病变，单独增加肠道蠕动的频率和幅度，并不能改善患者的梗阻症状。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-007"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        115,
+        120
+      ],
+      "answer_source_lines": [
+        381,
+        381
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-008",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "新斯的明的作用特点不包括（）",
+      "options": {
+        "A": "抑制胆碱酯酶",
+        "B": "促进运动神经末梢释放乙酰胆碱",
+        "C": "直接激动 $N_{2}$ 受体",
+        "D": "易透过血脑屏障进入脑内",
+        "E": "对骨骼肌的作用最强"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "新斯的明的作用机制除通过抑制胆碱酯酶而发挥作用外，还能直接激动骨骼肌运动终板上的 $N_{2}$ 受体，并能促进运动神经末梢释放乙酰胆碱。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-002"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        122,
+        127
+      ],
+      "answer_source_lines": [
+        383,
+        383
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-009",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "新斯的明的作用原理是（）",
+      "options": {
+        "A": "抑制胆碱酯酶",
+        "B": "促进运动神经末梢释放乙酰胆碱",
+        "C": "直接激动 $N_{2}$ 受体",
+        "D": "同时具有抑制胆碱酯酶、促进乙酰胆碱释放、 直接激动 $N_{2}$ 受体作用",
+        "E": "直接激动 M 受体"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "新斯的明的作用原理是抑制胆碱酯酶、促进运动神经末梢释放乙酰胆碱，直接激动 $N_{2}$ 受体。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-002"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        129,
+        136
+      ],
+      "answer_source_lines": [
+        385,
+        385
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-010",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "不属于胆碱酯酶抑制药的适应证的是( )",
+      "options": {
+        "A": "青光眼",
+        "B": "房-室传导阻滞",
+        "C": "重症肌无力",
+        "D": "小儿麻痹后遗症",
+        "E": "手术后腹气胀和尿潴留"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "胆碱酯酶抑制药用于重症肌无力，术后腹气胀和尿潴留，青光眼，阵发性室上性心动过速和非除极化型（竞争型）肌松药中毒。",
+      "related_kp_ids": [
+        "ch06-kp-003",
+        "ch06-kp-004",
+        "ch06-kp-002"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        138,
+        143
+      ],
+      "answer_source_lines": [
+        387,
+        387
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-011",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "新斯的明的禁忌证是（）",
+      "options": {
+        "A": "重症肌无力",
+        "B": "腹气胀和尿潴留",
+        "C": "阵发性室上性心动过速",
+        "D": "竞争性神经肌肉阻滞药中毒",
+        "E": "机械性肠梗阻"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "重症肌无力、术后腹气胀和尿潴留、阵发性室上性心动过速和竞争性神经肌肉阻滞药中毒是新斯的明的适应证，而机械性肠梗阻或泌尿道梗阻是新斯的明的禁忌证。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-016"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        145,
+        150
+      ],
+      "answer_source_lines": [
+        389,
+        389
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-012",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "下列药物中毒可用新斯的明解救的是( )",
+      "options": {
+        "A": "琥珀胆碱",
+        "B": "敌百虫",
+        "C": "筒箭毒碱",
+        "D": "毒扁豆碱",
+        "E": "毛果芸香碱"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "新斯的明是可逆性胆碱酯酶抑制剂，激动乙酰胆碱受体，发挥拟乙酰胆碱的作用，而琥珀胆碱是除极化型肌松药，敌百虫是有机磷农药，亦是胆碱酯酶抑制药。毒扁豆碱是可逆性胆碱酯酶抑制剂，与新斯的明作用机制相同。毛果芸香碱是胆碱受体激动药，而筒箭毒碱是非除极化型肌松药，可结合胆碱受体，但对胆碱受体只有亲和力，而没有内在活性，故当其中毒时，可用新斯的明解救，激动胆碱受体。",
+      "related_kp_ids": [
+        "ch06-kp-005",
+        "ch06-kp-016",
+        "ch06-kp-004"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        152,
+        155
+      ],
+      "answer_source_lines": [
+        391,
+        391
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-013",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "毒扁豆碱和新斯的明的共同特点是（）",
+      "options": {
+        "A": "均口服易吸收",
+        "B": "均可激动 $N_{2}$ 受体",
+        "C": "均刺激运动神经纤维释放乙酰胆碱",
+        "D": "均可逆性抑制胆碱酯酶活性",
+        "E": "均易透过血脑屏障"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "毒扁豆碱和新斯的明均为胆碱酯酶抑制药。毒扁豆碱，口服易吸收，可进入中枢，新斯的明不易进入中枢。另外新斯的明还可直接激动 $N_{2}$ 胆碱受体，刺激运动神经纤维释放乙酰胆碱。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-005",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        157,
+        163
+      ],
+      "answer_source_lines": [
+        393,
+        393
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-014",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "有机磷酸酯类中毒时，主要产生的症状是（）",
+      "options": {
+        "A": "胆碱能危象",
+        "B": "去甲肾上腺素能危象",
+        "C": "5-HT 能危象",
+        "D": "多巴胺能危象",
+        "E": "以上均不正确"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "有机磷酸酯类中毒时，主要是胆碱酯酶活性降低，使乙酰胆碱堆积导致中毒。",
+      "related_kp_ids": [
+        "ch06-kp-008",
+        "ch06-kp-009",
+        "ch06-kp-004"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        165,
+        168
+      ],
+      "answer_source_lines": [
+        395,
+        395
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-015",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "碘解磷定治疗有机磷酸中毒的主要机制是（）",
+      "options": {
+        "A": "与结合在胆碱酯酶上的磷酰基结合，使失活的胆碱酯酶复活",
+        "B": "与胆碱酯酶结合，保护其不与有机磷酸酯结合",
+        "C": "与胆碱能受体结合，使其不受磷酸酯类抑制",
+        "D": "与乙酰胆碱结合，阻止其过度作用",
+        "E": "与游离的有机磷酸酯类结合，加速其排泄"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "碘解磷定与结合在胆碱酯酶上的磷酰基共价结合，生成磷酰化胆碱酯酶和解磷定复合物，再进一步裂解为磷酰化解磷定，同时使胆碱酯酶游离出来，恢复其水解乙酰胆碱的活性。",
+      "related_kp_ids": [
+        "ch06-kp-008",
+        "ch06-kp-002",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        170,
+        175
+      ],
+      "answer_source_lines": [
+        397,
+        397
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-016",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "使磷酰化胆碱酯酶复活的药物是（）",
+      "options": {
+        "A": "阿托品",
+        "B": "氯解磷定",
+        "C": "毛果芸香碱",
+        "D": "新斯的明",
+        "E": "毒扁豆碱"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "阿托品阻断 M 受体，氯解磷定是胆碱酯酶复活药，毛果芸香碱激动 M 受体，新斯的明和毒扁豆碱为抗胆碱酯酶药。 $$ \\mathrm{C} _ {\\circ} $$ $$ \\mathrm{D} _ {\\circ} $$",
+      "related_kp_ids": [
+        "ch06-kp-005",
+        "ch06-kp-004",
+        "ch06-kp-002"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        177,
+        180
+      ],
+      "answer_source_lines": [
+        399,
+        407
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-017",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "抢救有机磷酸酯类中毒，应当使用（）",
+      "options": {
+        "A": "阿托品",
+        "B": "碘解磷定",
+        "C": "A+B",
+        "D": "新斯的明",
+        "E": "以上都不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "阿托品解救 M 样症状，只能治标，而碘解磷定使胆碱酯酶复活，可以治本，故要合用。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-004",
+        "ch06-kp-008"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        182,
+        185
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-018",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 18,
+      "stem": "应尽早使用氯解磷定解救有机磷酸酯中毒的原因是避免（）",
+      "options": {
+        "A": "氯解磷定难以进入组织起效",
+        "B": "氯解磷定不易与磷酰化胆碱酯酶结合",
+        "C": "有机磷酸酯与胆碱酯酶形成共价键结合",
+        "D": "磷酰化胆碱酯酶出现降解",
+        "E": "胆碱酯酶合成受到抑制"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "有机磷酸酯类中毒若抢救不及时，AChE 可在几分钟或几小时内就“老化”，“老化”过程可能是磷酸化 AChE 的磷酸化基团上的一个烷氧基断裂，生成更为稳定的单烷氧基磷酰化 AChE。此时即使使用 AChE 复活药，也难以恢复酶的活性，必须等待新生的 AChE 出现，才可水解乙酰胆碱。此过程可能需要几周时间。",
+      "related_kp_ids": [
+        "ch06-kp-008",
+        "ch06-kp-002",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        187,
+        192
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-019",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 19,
+      "stem": "atropine 抢救有机磷酸酯类中毒时, 依然存在的中毒症状是 ( )",
+      "options": {
+        "A": "流涎",
+        "B": "出汗",
+        "C": "胸闷",
+        "D": "缩瞳",
+        "E": "肌震颤"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "atropine 是 M 胆碱受体阻断药，因此解救有机磷酸酯类中毒时，只能使 M 样症状消失，而不能使 N 样症状如肌震颤消失。",
+      "related_kp_ids": [
+        "ch06-kp-008",
+        "ch06-kp-009",
+        "ch06-kp-006"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        194,
+        196
+      ],
+      "answer_source_lines": [
+        409,
+        409
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-020",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 20,
+      "stem": "麻醉前为了抑制腺体分泌,保持呼吸道通畅, 可选用( )",
+      "options": {
+        "A": "毛果芸香碱",
+        "B": "新斯的明",
+        "C": "阿托品",
+        "D": "毒扁豆碱",
+        "E": "琥珀胆碱"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "阿托品阻断 M 胆碱受体，可减少呼吸道腺体及唾液腺分泌，防止分泌物阻塞呼吸道及吸入性肺炎的发生。",
+      "related_kp_ids": [
+        "ch06-kp-005",
+        "ch06-kp-009",
+        "ch06-kp-004"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        198,
+        202
+      ],
+      "answer_source_lines": [
+        411,
+        411
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-021",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 21,
+      "stem": "靶器官对 atropine 的敏感性顺序由高到低排列正确的是（）",
+      "options": {
+        "A": "肠平滑肌＞输尿管平滑肌＞血管平滑肌＞唾液腺",
+        "B": "输尿管平滑肌＞血管平滑肌＞唾液腺＞肠平滑肌",
+        "C": "血管平滑肌＞唾液腺＞肠平滑肌＞输尿管平",
+        "D": "唾液腺＞肠平滑肌＞输尿管平滑肌＞血管平滑肌",
+        "E": "肠平滑肌＞血管平滑肌＞输尿管平滑肌＞唾液腺"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "阿托品作用广泛，各器官对之敏感性亦不同。靶器官对阿托品的敏感性顺序由高到低排列是腺体、眼、平滑肌、心血管、中枢。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-004",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        204,
+        210
+      ],
+      "answer_source_lines": [
+        413,
+        413
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-022",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 22,
+      "stem": "阿托品对眼睛的作用是（）",
+      "options": {
+        "A": "扩瞳，升高眼压，视远物模糊",
+        "B": "扩瞳，升高眼压，视近物模糊",
+        "C": "扩瞳，降低眼压，视近物模糊",
+        "D": "扩瞳，降低眼压，视远物模糊",
+        "E": "以上均不对"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "阿托品是 M 胆碱受体阻断药，对眼的作用包括扩瞳、升高眼压、调节麻痹（视远物清楚，视近物模糊不清）。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-012"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        212,
+        217
+      ],
+      "answer_source_lines": [
+        415,
+        415
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-023",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 23,
+      "stem": "下列平滑肌对阿托品最不敏感的是（）",
+      "options": {
+        "A": "膀胱平滑肌",
+        "B": "支气管平滑肌",
+        "C": "胃肠平滑肌",
+        "D": "子宫平滑肌",
+        "E": "胆道平滑肌"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "阿托品对平滑肌的敏感性顺序是胃肠道平滑肌、尿道和膀胱逼尿肌、支气管平滑肌、胆管平滑肌、子宫平滑肌。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-004",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        219,
+        222
+      ],
+      "answer_source_lines": [
+        417,
+        417
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-024",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 24,
+      "stem": "对阿托品最敏感的靶器官是（）",
+      "options": {
+        "A": "唾液腺",
+        "B": "支气管平滑肌",
+        "C": "心肌",
+        "D": "子宫平滑肌",
+        "E": "眼"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "阿托品的作用广泛，对各器官的敏感性不同。总体对各靶器官的敏感性顺序是腺体、眼、平滑肌、心血管、中枢。其中对平滑肌的敏感性顺序是胃肠道平滑肌、尿道和膀胱逼尿肌、胆管平滑肌、子宫平滑肌。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-004",
+        "ch06-kp-001"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        224,
+        225
+      ],
+      "answer_source_lines": [
+        419,
+        419
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-025",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 25,
+      "stem": "与 atropine 阻断 M 受体无关的作用是 ( )",
+      "options": {
+        "A": "松弛平滑肌",
+        "B": "解除小血管痉挛",
+        "C": "加快心率",
+        "D": "抑制腺体分泌",
+        "E": "升高眼压"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "atropine（阿托品）阻断 M 胆碱受体后，产生如下效应：抑制腺体分泌、松弛内脏平滑肌、升高眼压，较大剂量导致心率加快，大剂量也可引起皮肤血管扩张，扩血管机制未明，但与其抗 M 胆碱作用无关，可能是机体对阿托品引起的体温升高的一种代偿反应。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-003",
+        "ch06-kp-001"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        227,
+        231
+      ],
+      "answer_source_lines": [
+        421,
+        421
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-026",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 26,
+      "stem": "阿托品对眼的调节作用的正确的描述是（）",
+      "options": {
+        "A": "睫状肌收缩，悬韧带放松，晶状体变扁平",
+        "B": "睫状肌松弛，悬韧带拉紧，晶状体变扁平",
+        "C": "睫状肌松弛，悬韧带放松，晶状体变凸",
+        "D": "睫状肌收缩，悬韧带放松，晶状体变凸",
+        "E": "睫状肌松弛，悬韧带放松，晶状体变扁平"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "阿托品对眼的作用是调节麻痹：使睫状肌松弛而退向外缘，使悬韧带拉紧，晶状体变为扁平，折光度降低，只适合看远物，而不能将近物清晰地成像于视网膜上。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        233,
+        238
+      ],
+      "answer_source_lines": [
+        423,
+        423
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-027",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 27,
+      "stem": "阿托品用于缓慢型心律失常所用的剂量是（）",
+      "options": {
+        "A": "最小有效量",
+        "B": "一般治疗量",
+        "C": "大剂量",
+        "D": "半数有效量",
+        "E": "极量"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "阿托品对心脏的主要作用为加快心率，但治疗量的阿托品在部分患者可出现短暂性轻度减慢。较大剂量的阿托品通过阻断窦房结 $M_{2}$ 受体而解除了迷走神经对心脏的抑制作用从而引起心率加快。加快的程度与迷走神经张力有关，在迷走神经张力高的，心率加快明显。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-008"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        240,
+        243
+      ],
+      "answer_source_lines": [
+        425,
+        425
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-028",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 28,
+      "stem": "下面关于阿托品作用的叙述，错误的是（）",
+      "options": {
+        "A": "其治疗作用和副作用可以互相转化",
+        "B": "通过阻断 M 受体而扩张血管",
+        "C": "可以升高眼压",
+        "D": "可以加快心率",
+        "E": "解痉作用与平滑肌功能状态有关"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "阿托品扩血管作用与其阻断 M 受体作用无关，可能是机体对阿托品引起的体温升高（由于出汗减少）后的代偿性散热反应，也可能是阿托品直接扩血管作用。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-010"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        245,
+        250
+      ],
+      "answer_source_lines": [
+        427,
+        427
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-029",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 29,
+      "stem": "阿托品抗休克的主要机制是（）",
+      "options": {
+        "A": "对抗迷走神经，使心跳加快",
+        "B": "兴奋中枢神经，改善呼吸",
+        "C": "舒张血管，改善微循环",
+        "D": "扩张支气管，增加肺通气量",
+        "E": "舒张冠状动脉及肾血管"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "大剂量阿托品能解除血管痉挛，舒张外周血管，改善微循环。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-008",
+        "ch06-kp-001"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        252,
+        258
+      ],
+      "answer_source_lines": [
+        429,
+        429
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-030",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 30,
+      "stem": "对阿托品最不敏感的靶器官是（）",
+      "options": {
+        "A": "唾液腺",
+        "B": "支气管平滑肌",
+        "C": "胃肠平滑肌",
+        "D": "子宫平滑肌",
+        "E": "瞳孔"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "阿托品的作用广泛，各器官对之敏感性亦不同。总体对各靶器官的敏感性顺序是腺体、眼、平滑肌、心血管、中枢。其中对平滑肌的敏感性顺序是胃肠道平滑肌、尿道和膀胱逼尿肌、胆管和输尿管平滑肌、子宫平滑肌。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-004",
+        "ch06-kp-001"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        260,
+        261
+      ],
+      "answer_source_lines": [
+        431,
+        431
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-031",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 31,
+      "stem": "具有明显镇静作用的 M 受体阻断药是 ( )",
+      "options": {
+        "A": "阿托品",
+        "B": "山莨菪碱",
+        "C": "东莨菪碱",
+        "D": "溴丙胺太林",
+        "E": "贝那替嗪"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "东莨菪碱在治疗剂量时即可引起中枢神经系统抑制，表现为中枢镇静作用，而其他 M 胆碱受体阻断药如阿托品、山莨菪碱、溴丙胺太林、贝那替嗪对中枢神经系统作用差。",
+      "related_kp_ids": [
+        "ch06-kp-011",
+        "ch06-kp-010",
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        263,
+        266
+      ],
+      "answer_source_lines": [
+        433,
+        433
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-032",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 32,
+      "stem": "山莨菪碱适用于治疗（）",
+      "options": {
+        "A": "创伤性休克",
+        "B": "失血性休克",
+        "C": "过敏性休克",
+        "D": "心源性休克",
+        "E": "感染性休克"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "由于山莨菪碱对血管痉挛的解痉作用的选择性较高，故主要用于感染性休克。",
+      "related_kp_ids": [
+        "ch06-kp-010",
+        "ch06-kp-011",
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        268,
+        271
+      ],
+      "answer_source_lines": [
+        435,
+        435
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-033",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 33,
+      "stem": "下列药物最易通过血脑屏障的是（）",
+      "options": {
+        "A": "新斯的明",
+        "B": "异丙肾上腺素",
+        "C": "去甲肾上腺素",
+        "D": "肾上腺素",
+        "E": "东莨菪碱"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "新斯的明为季铵类化合物，异丙肾上腺素、去甲肾上腺素和肾上腺素为儿茶酚胺类药物均不易通过血脑屏障，不易进入中枢。东莨菪碱为叔胺类化合物，可以透过血脑屏障，易进入中枢。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-011",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        273,
+        276
+      ],
+      "answer_source_lines": [
+        437,
+        437
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-034",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 34,
+      "stem": "东莨菪碱的特点是（）",
+      "options": {
+        "A": "中枢抑制，抑制腺体分泌作用强，心血管系统作用弱",
+        "B": "中枢抑制，抑制腺体分泌作用弱，心血管系统作用弱",
+        "C": "无中枢作用，抑制腺体分泌作用弱，心血管系统作用弱",
+        "D": "中枢兴奋，抑制腺体分泌作用强，心血管系统作用弱",
+        "E": "中枢兴奋，抑制腺体分泌作用弱，心血管系统作用弱"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "东莨菪碱外周作用与阿托品相似，仅在作用强度上略有差异，其中抑制腺体分泌作用较阿托品强，扩瞳和调节麻痹作用较阿托品弱，而对心血管系统作用较弱。东莨菪碱在治疗剂量时即有明显的中枢抑制作用。",
+      "related_kp_ids": [
+        "ch06-kp-011",
+        "ch06-kp-010",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        278,
+        283
+      ],
+      "answer_source_lines": [
+        439,
+        439
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-035",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 35,
+      "stem": "东莨菪碱与阿托品的作用相比较，两者最显著的差异是（）",
+      "options": {
+        "A": "抑制腺体分泌",
+        "B": "中枢抑制作用",
+        "C": "扩瞳，升高眼内压",
+        "D": "松弛支气管平滑肌",
+        "E": "松弛胃肠平滑肌"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "东莨菪碱与阿托品的作用相比较，两者最显著的区别在于东莨菪碱在治疗剂量时即可引起中枢神经系统抑制。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-011",
+        "ch06-kp-010"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        285,
+        290
+      ],
+      "answer_source_lines": [
+        441,
+        441
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-036",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 36,
+      "stem": "与阿托品相比，山莨菪碱的主要特点是（）",
+      "options": {
+        "A": "中枢抑制强",
+        "B": "腺体分泌抑制强",
+        "C": "血管解痉作用强",
+        "D": "胃肠解痉作用强",
+        "E": "对眼的作用强"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "阿托品与山莨菪碱的主要区别在于山莨菪碱对血管痉挛的解痉作用的选择性相对较高，其他作用比阿托品弱。",
+      "related_kp_ids": [
+        "ch06-kp-010",
+        "ch06-kp-009",
+        "ch06-kp-011"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        292,
+        295
+      ],
+      "answer_source_lines": [
+        443,
+        443
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-sc-037",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 37,
+      "stem": "属于竞争型骨骼肌松弛药的是（ ）",
+      "options": {
+        "A": "琥珀胆碱",
+        "B": "毒扁豆碱",
+        "C": "筒箭毒碱",
+        "D": "东莨菪碱",
+        "E": "山莨菪碱"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "琥珀胆碱为非竞争型骨骼肌松弛药，毒扁豆碱为抗胆碱酯酶药，筒箭毒碱为竞争型骨骼肌松弛药，东莨菪碱和山莨菪碱为 M 受体阻断药。",
+      "related_kp_ids": [
+        "ch06-kp-016",
+        "ch06-kp-005",
+        "ch06-kp-010"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        297,
+        297
+      ],
+      "answer_source_lines": [
+        445,
+        445
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-mc-001",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "青光眼患者禁用或慎用的药物是（）",
+      "options": {
+        "A": "阿托品",
+        "B": "丙米嗪",
+        "C": "氯丙嗪",
+        "D": "琥珀酰胆碱",
+        "E": "噻吗洛尔"
+      },
+      "shared_options": null,
+      "answer": "ABCD",
+      "explanation": "阿托品、丙咪嗪和氯丙嗪通过阻断 M 胆碱受体，导致眼压升高，故禁用于青光眼。噻吗洛尔减少房水生成，降低眼压，用于治疗原发性开角型青光眼。琥珀酰胆碱可短暂升高眼压，禁用于青光眼。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        301,
+        304
+      ],
+      "answer_source_lines": [
+        449,
+        449
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-mc-002",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 2,
+      "stem": "新斯的明的药理学特点有（）",
+      "options": {
+        "A": "可逆性抑制胆碱酯酶",
+        "B": "促进运动神经末梢释放乙酰胆碱",
+        "C": "激动 $N_{2}$ 受体",
+        "D": "不易透过血脑屏障",
+        "E": "可用于抢救骨骼肌松弛药琥珀酰胆碱过量中毒"
+      },
+      "shared_options": null,
+      "answer": "ABCD",
+      "explanation": "琥珀胆碱是除极化型肌松药，模拟乙酰胆碱的作用，持续激动 $N_{2}$ 胆碱受体产生持续性去极化，而导致骨骼肌产生强直性收缩致骨骼肌松弛，新斯的明是可逆性的胆碱酯酶抑制药，也可以激动胆碱受体，因此可以加重肌松作用。",
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-015"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        306,
+        311
+      ],
+      "answer_source_lines": [
+        451,
+        451
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-jg-001",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "毛果芸香碱使瞳孔缩小、降低眼压、调节痉挛。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "毛果芸香碱通过激动 M 胆碱受体，对眼的作用表现为缩瞳、降低眼压、调节痉挛。",
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-003",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        333,
+        334
+      ],
+      "answer_source_lines": [
+        473,
+        473
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-jg-002",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 2,
+      "stem": "毛果芸香碱是 M 受体激动药，可用于青光眼的治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "毛果芸香碱是M胆碱受体激动药，使瞳孔缩小，增加房水回流，而降低眼压，故可用于青光眼的治疗。",
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        336,
+        336
+      ],
+      "answer_source_lines": [
+        475,
+        475
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-jg-003",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 3,
+      "stem": "阿托品使瞳孔扩大、增高眼压、调节麻痹。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "阿托品通过阻断 M 胆碱受体，对眼的作用是扩瞳、升高眼压、调节麻痹。",
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-011"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        338,
+        339
+      ],
+      "answer_source_lines": [
+        477,
+        477
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-jg-004",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 4,
+      "stem": "东莨菪碱可用于预防晕动病的发生。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "东莨菪碱防晕作用可能与抑制前庭神经内耳功能或大脑皮质功能有关，可用于晕动病的治疗。",
+      "related_kp_ids": [
+        "ch06-kp-011",
+        "ch06-kp-010"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        341,
+        341
+      ],
+      "answer_source_lines": [
+        479,
+        479
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-001",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "毛果芸香碱对眼的作用是____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "缩瞳 降低眼压 调节痉挛",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        315,
+        315
+      ],
+      "answer_source_lines": [
+        455,
+        455
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-002",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "根据作用原理，新斯的明的主要靶器官是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "骨骼肌",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        317,
+        317
+      ],
+      "answer_source_lines": [
+        457,
+        457
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-003",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "东莨菪碱除具有阿托品相似的作用外,其中一个突出的特点是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "中枢抑制",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-011",
+        "ch06-kp-009",
+        "ch06-kp-010"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        319,
+        319
+      ],
+      "answer_source_lines": [
+        459,
+        459
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-004",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "阿托品对眼部的作用包括 ____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "扩瞳 升高眼压 调节麻痹",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-008"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        321,
+        321
+      ],
+      "answer_source_lines": [
+        461,
+        461
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-005",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 5,
+      "stem": "有机磷酸酯类中毒的机制是____；有机磷酸酯类中毒，用阿托品可对抗____症状，但不能使____，故需与解磷定合用；解磷定能____，但不能对抗____，故需要与____合用；解磷定解除____作用最为明显。",
+      "options": null,
+      "shared_options": null,
+      "answer": "有机磷酸酯类与 AChE 牢固结合抑制 AChE 活性 M 样 N 样症状消失 使 AChE 复活 体内积聚的乙酰胆碱作用 阿托品 N 样症状和中枢症状",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-008",
+        "ch06-kp-009",
+        "ch06-kp-001"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        323,
+        323
+      ],
+      "answer_source_lines": [
+        463,
+        463
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-006",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 6,
+      "stem": "阿托品禁用于 和 。",
+      "options": null,
+      "shared_options": null,
+      "answer": "青光眼 前列腺增生",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        325,
+        325
+      ],
+      "answer_source_lines": [
+        465,
+        465
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-007",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 7,
+      "stem": "阿托品对成年人的扩瞳作用通常为____代替。",
+      "options": null,
+      "shared_options": null,
+      "answer": "后马托品",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-012",
+        "ch06-kp-001"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        327,
+        327
+      ],
+      "answer_source_lines": [
+        467,
+        467
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-fb-008",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 8,
+      "stem": "可用于治疗青光眼的胆碱受体激动药是 ____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "毛果芸香碱",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-005",
+        "ch06-kp-003"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        329,
+        329
+      ],
+      "answer_source_lines": [
+        469,
+        469
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-001",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "试述毛果芸香碱的作用原理及临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "毛果芸香碱的作用原理: 直接作用于副交感神经（包括支配汗腺交感神经）节后纤维支配的效应器官的 M 胆碱受体，产生拟似乙酰胆碱的作用。临床应用于青光眼，包括闭角型青光眼或开角型青光眼早期。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        345,
+        345
+      ],
+      "answer_source_lines": [
+        483,
+        483
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-002",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述新斯的明的作用原理和临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "新斯的明为易逆性胆碱酯酶抑制剂,使胆碱酯酶对乙酰胆碱的水解能力减弱,而发挥拟似乙酰胆碱的作用,另外还能直接激动骨骼肌运动终板上的 $N_{2}$ 受体,并促进运动神经末梢释放乙酰胆碱。临床上主要用于重症肌无力,还可用于也常用于减轻手术或其他原因引起的腹气胀和尿潴留。此外尚可用于阵发性室上性心动过速和对抗竞争性神经肌肉阻滞药过量时的毒性反应。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-004",
+        "ch06-kp-003",
+        "ch06-kp-015"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        347,
+        347
+      ],
+      "answer_source_lines": [
+        485,
+        485
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-003",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 3,
+      "stem": "简述有机磷酸酯类中毒原理、临床表现和解救药物。",
+      "options": null,
+      "shared_options": null,
+      "answer": "有机磷酸酯类中毒原理: 有机磷酸酯类与胆碱酯酶牢固结合, 形成难以水解的磷酰化胆碱酯酶复合物, 使胆碱酯酶失去水解乙酰胆碱的能力, 造成体内大量乙酰胆碱积聚而引起一系列中毒症状。 临床表现：因乙酰胆碱的作用极其广泛，故中毒症状多样化，主要为毒蕈碱样（M样）和烟碱样（N样）症状。急性中毒主要表现为：①对胆碱能神经突触：瞳孔明显缩小、眼球疼痛、结膜充血、睫状肌痉挛、视物模糊；汗腺、泪腺、鼻腔腺体、唾液腺、支气管和胃肠道腺体分泌增加；支气管平滑肌收缩、胸腔紧缩感；胃肠道症状可出现厌食、恶心、呕吐、腹痛、腹泻等。严重中毒时：口吐白沫、呼吸困难、流泪、阴茎勃起、大汗淋漓、大小便失禁、心率减慢和血压下降。②胆碱能神经肌肉接头：表现为肌无力、不自主的肌束抽搐、震颤，并可导致明显的肌无力和麻痹，严重时可引起呼吸肌麻痹。③中枢神经系统：表现为先兴奋、不安，继而出现惊厥，后可转为抑制，出现意识模糊、共济失调、谵言、反射消失、昏迷、中枢性呼吸麻痹及延髓血管运动中枢和其他中枢抑制造成的血压下降。慢性中毒：主要表现为血中 AChE 活性持续下降，临床体征为神经衰弱症候群、腹胀，多汗、偶见肌束颤动和瞳孔缩小。解救药物：阿托品、解磷定。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-008",
+        "ch06-kp-009",
+        "ch06-kp-007"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        349,
+        349
+      ],
+      "answer_source_lines": [
+        487,
+        489
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-004",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 4,
+      "stem": "从腺体作用、胃肠和血管平滑肌作用以及中枢作用三方面比较阿托品、东莨菪碱和山莨菪碱的药理学特点与临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "阿托品：对腺体的抑制分泌作用强，对胃肠平滑肌也有明显的松弛作用，但对血管平滑肌和中枢作用弱。临床主要用于：①解除平滑肌痉挛：适用于各种内脏绞痛，对胃肠绞痛、膀胱刺激症状等疗效较好，但对肾绞痛或胆绞痛疗效较差，常与阿片类镇痛药合用。②制止腺体分泌：用于全身麻醉前给药，也可用于严重的盗汗和流涎症。③眼科：可用于虹膜睫状体炎、验光配镜等。④缓解心律失常：用于治疗迷走神经过度兴奋所致窦房阻滞、房室阻滞等缓慢型心律失常。⑤抗休克：对暴发型流行性脑脊髓膜炎、中毒性菌痢、中毒性肺炎等所致的感染性休克患者，可用大剂量阿托品治疗。⑥解救有机磷酸酯类中毒。山莨菪碱：中枢兴奋作用很弱。可对抗乙酰胆碱所致的平滑肌痉挛和抑制心血管作用，此作用与阿托品相似而稍弱，但其对血管痉挛的解痉作用的选择性相对较高，主要用于感染性休克，也可用于内脏平滑肌绞痛。 东莨菪碱：在治疗剂量时即可引起中枢抑制作用，此外尚有欣快作用。外周作用与阿托品相似，其中抑制腺体分泌作用较阿托品强，扩瞳及调节麻痹作用较阿托品稍弱，而对心血管系统作用较弱。临床用于：麻醉前给药（优于阿托品）晕动病、帕金森病、代替洋金花用于中药麻醉等。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-011",
+        "ch06-kp-009",
+        "ch06-kp-010"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        351,
+        351
+      ],
+      "answer_source_lines": [
+        491,
+        493
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-005",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 5,
+      "stem": "试述阿托品的作用机制及临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "阿托品的作用机制：与 M 胆碱受体结合阻断乙酰胆碱或胆碱受体激动药与受体结合，从而拮抗乙酰胆碱及拟胆碱药对 M 胆碱受体作用。临床应用：①解除平滑肌痉挛：适用于各种内脏绞痛，对胃肠绞痛、膀胱刺激症状等疗效较好，但对肾绞痛或胆绞痛疗效较差，常与阿片类镇痛药合用。②制止腺体分泌：用于全身麻醉前给药，也可用于严重的盗汗和流涎症。③眼科：可用于虹膜睫状体炎、验光配镜等。④缓解心律失常：用于治疗迷走神经过度兴奋所致窦房阻滞、房室阻滞等缓慢型心律失常。⑤抗休克：对暴发型流行性脑脊髓膜炎、中毒性菌痢、中毒性肺炎等所致的感染性休克患者，可用大剂量阿托品治疗。⑥解救有机磷酸酯类中毒。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-009",
+        "ch06-kp-001",
+        "ch06-kp-008"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        353,
+        353
+      ],
+      "answer_source_lines": [
+        495,
+        495
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-006",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 6,
+      "stem": "以受体作用理论解释阿托品和毛果芸香碱对眼的作用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "阿托品对眼的作用：①扩瞳：阿托品阻断 M 受体，瞳孔括约肌松弛，故使去甲肾上腺素能神经支配的瞳孔扩大肌功能占优势，使瞳孔扩大。②眼压升高：瞳孔扩大，虹膜退向四周外缘，前房角间隙变窄，阻碍房水回流入巩膜静脉窦，造成眼压升高。③调节麻痹：阻断 M 受体，使睫状肌松弛而退向外缘，使悬韧带拉紧，晶状体变为扁平，其折光度降低，只适合看远物，而不能将近物清晰地成像于视网膜上。造成视近物模糊不清，此为调节麻痹。 毛果芸香碱对眼的作用：①缩瞳：激动瞳孔括约肌的 M 受体，瞳孔括约肌收缩，表现为瞳孔缩小。②降低眼压：瞳孔缩小，使虹膜向中心拉动，虹膜根部变薄，从而使处于虹膜周围的前房角间隙扩大，房水易于经滤帘进入巩膜静脉窦，使眼压下降。③调节痉挛：激动睫状肌的 M 受体，使其环状肌向瞳孔中心方向收缩，造成悬韧带放松，晶状体由于本身弹性变凸，屈光度增加，此时只适合看近物，而难以看清远物，这种作用称为调节痉挛。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-001",
+        "ch06-kp-009",
+        "ch06-kp-005"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        355,
+        355
+      ],
+      "answer_source_lines": [
+        497,
+        499
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch06-es-007",
+      "chapter_num": 6,
+      "chapter_title": "第六章 拟胆碱药和抗胆碱药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 7,
+      "stem": "下列药物在哪些方面可取代阿托品的临床应用，为什么？ （1）山莨菪碱；（2）东莨菪碱；（3）后马托品； (4) 溴丙胺太林",
+      "options": null,
+      "shared_options": null,
+      "answer": "①山莨菪碱在感染性休克方面取代阿托品，因前者对血管痉挛的解痉作用的选择性相对较高。②东莨菪碱可代替阿托品用于麻醉前给药，因其不但能抑制腺体分泌，而且具有中枢抑制作用。③后马托品可代替阿托品用于一般的眼科检查，因为前者的扩瞳作用维持时间明显短于后者，对患者的正常生活和工作干扰小。④溴丙胺太林在胃、十二指肠溃疡、胃肠痉挛和泌尿道痉挛方面可代替阿托品，因为前者对胃肠道 M 受体的选择性较高。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch06-kp-011",
+        "ch06-kp-010",
+        "ch06-kp-009"
+      ],
+      "source_file": "chapters/06_第六章_拟胆碱药和抗胆碱药.md",
+      "source_lines": [
+        357,
+        361
+      ],
+      "answer_source_lines": [
+        501,
+        501
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

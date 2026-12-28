@@ -1,0 +1,1017 @@
+{
+  "chapter": {
+    "chapter_num": 26,
+    "code": "26",
+    "title": "第二十六章 性激素与作用于生殖系统的药物",
+    "short_title": "性激素与作用于生殖系统的药物",
+    "page": 106,
+    "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+    "line_count": 201,
+    "kp_count": 22,
+    "question_count": 18,
+    "answered_count": 18,
+    "needs_review_count": 0,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 14,
+      "fill_blank": 2,
+      "essay": 2
+    },
+    "notes": "line 3: normalized header '# 内容提要' -> '## 内容提要'; patched from structured/reports/pdf_gap_audit.json"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch26-kp-001",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "性激素为性腺分泌的一类甾体激素",
+      "content": "性激素为性腺分泌的一类甾体激素，根据其生理作用分为雌激素、孕激素和雄激素。临床多用其人工合成品及其衍生物。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-002",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）雌激素类药"
+      ],
+      "heading": "（一）雌激素类药",
+      "content": "雌激素类药包括雌二醇、雌三醇、雌酮、炔雌醇、炔雌醚、戊酸雌二醇、己烯雌酚。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-003",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）雌激素类药"
+      ],
+      "heading": "临床应用",
+      "content": "1. 临床应用 ①围绝经期综合征；②卵巢功能低下及闭经；③功能性子宫出血；④乳房胀痛及回乳；⑤乳腺癌；⑥前列腺癌；⑦避孕；⑧痤疮；⑨其他：可与雄激素合用治疗老年性骨质疏松，也可用于治疗放射性引起的白细胞降低症。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-004",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）雌激素类药"
+      ],
+      "heading": "不良反应",
+      "content": "2. 不良反应 ①常见畏食、恶心、呕吐、头晕等，宜小剂量开始，逐渐加量；②长期大量应用可引起子宫出血，还可导致水钠潴留；③可增加子宫癌的发生率。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-005",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）孕激素"
+      ],
+      "heading": "（二）孕激素",
+      "content": "孕激素主要是卵巢黄体分泌的黄体酮，临床应用的是人工合成品及其衍生物。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-006",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）孕激素"
+      ],
+      "heading": "临床应用",
+      "content": "1. 临床应用 ①功能性子宫出血；②痛经和子宫内膜异位症；③子宫内膜腺癌、前列腺增生和前列腺癌；④先兆性及习惯性流产；⑤闭经的诊断和治疗。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-007",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）孕激素"
+      ],
+      "heading": "不良反应",
+      "content": "2. 不良反应 偶见恶心、呕吐、头痛、乳房胀痛等。大剂量黄体酮可引起胎儿生殖器畸形。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-008",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "二、子宫平滑肌兴奋药"
+      ],
+      "heading": "子宫平滑肌兴奋药",
+      "content": "根据子宫的状态不同，所用的子宫兴奋药制剂和剂量不同，分别产生子宫节律性收缩和强直收缩，必须正确使用，否则会产生严重后果。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        27,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-009",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（一）缩宫素（催产素）"
+      ],
+      "heading": "体内过程",
+      "content": "1. 体内过程 口服易被消化酶破坏,应经肠道外给药;作用时间短, $t_{1/2}$ 为5~12分钟。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-010",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "2. 药理作用"
+      ],
+      "heading": "药理作用",
+      "content": "（1）兴奋子宫：直接兴奋子宫平滑肌，加强子宫收缩力。其收缩强度取决于药物剂量和子宫生理状态（发育阶段和体内激素水平）和子宫部位。①小剂量（2～5U）：引起子宫的节律性收缩，其收缩性质和正常分娩相似，宫底部平滑肌收缩，宫颈平滑肌产生松弛作用，从而促进胎儿顺利娩出；②大剂量（增至5～10U及以上）：引起子宫持续性强直收缩-宫底体和宫颈均收缩。特点：子宫平滑肌的敏感性受性激素的影响，雌激素可提高敏感性，而孕激素可降低该敏感性。妊娠早期，孕激素水平高，子宫平滑肌收缩较弱，可保证胎儿安全发育；妊娠后期，雌激素水平高，临产子宫对缩宫素的反应更敏感，有利于胎儿娩出，此时仅需小剂量缩宫素即可达到催产、引产目的。\n(2) 其他作用: ①直接扩张血管, 血压下降; ②促进排乳。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        35,
+        37
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-011",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "2. 药理作用"
+      ],
+      "heading": "临床应用",
+      "content": "3. 临床应用 ①催产和引产: 必须严格掌握适应证（胎位正常、头盆相称、无产道障碍，仅用于宫缩乏力而引起的难产），必须严格掌握剂量（2～5 U）；②产后止血：较大剂量（5～10 U）引起子宫强直性收缩而止血。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        39,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-012",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "2. 药理作用"
+      ],
+      "heading": "不良反应",
+      "content": "4. 不良反应 ①胎儿宫内窘迫和子宫破裂；②其他：过敏反应；抗利尿作用。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        41,
+        41
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-013",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）前列腺素"
+      ],
+      "heading": "药理作用",
+      "content": "1. 药理作用 兴奋子宫平滑肌。特点：①对妊娠各期子宫均有兴奋作用，对妊娠初期和中期作用较缩宫素强，分娩前子宫最敏感；②引起子宫收缩的特性与生理性阵痛相似。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-014",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）前列腺素"
+      ],
+      "heading": "临床应用",
+      "content": "2. 临床应用 ①抗早孕；②中期引产；③足月引产，用于引产时的注意事项与缩宫素相同。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-015",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（二）前列腺素"
+      ],
+      "heading": "不良反应",
+      "content": "3. 不良反应 ①消化道症状: 兴奋胃肠平滑肌; ②收缩支气管平滑; ③升高眼压。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-016",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（三）麦角生物碱"
+      ],
+      "heading": "分类",
+      "content": "1. 分类 麦角中含有多种生物碱,均为麦角酸的衍生物,可分为两类:①肽生物碱类:包括麦角胺和麦角毒,难溶于水,对血管作用显著,起效慢,作用时间长;②胺生物碱类:代表药物为麦角新碱,易溶于水,对子宫兴奋作用显著,起效快,作用强,维持时间短。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        53,
+        53
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-017",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（三）麦角生物碱"
+      ],
+      "heading": "药理作用",
+      "content": "2. 药理作用 ①兴奋子宫:以麦角新碱作用最强。作用强度取决于子宫的生理状态,妊娠子宫较未孕子宫敏感,刚产后比临产前更敏感。与缩宫素相比,作用强而持久,剂量稍大即引起子宫强直性收缩,且对子宫体和子宫颈作用无明显差异。②收缩血管:氨基酸生物碱类可收缩末梢血管,大剂量可损伤血管内皮细胞。③阻断肾上腺素 $\\alpha$ 受体，翻转肾上腺素的升压作用：氨基酸生物碱类。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        55,
+        55
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-018",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（三）麦角生物碱"
+      ],
+      "heading": "临床应用",
+      "content": "3. 临床应用 不同制剂用途不同。①子宫出血止血及子宫复旧：麦角新碱可有效治疗产后、刮宫后和其他原因引起的子宫出血和子宫复旧不良，还可促进子宫收缩，可加速子宫复旧；②偏头痛：麦角胺可收缩脑血管，减少脑动脉搏动幅度，可用于偏头痛的诊断和治疗，与咖啡因合用，疗效增强；③中枢抑制：麦角毒的氢化物二氢麦角毒具有中枢抑制和扩张血管、降低血压的作用，可与异丙嗪、哌替啶组成冬眠合剂。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-019",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "（三）麦角生物碱"
+      ],
+      "heading": "不良反应",
+      "content": "4. 不良反应 ①注射麦角新碱可致恶心、呕吐和血压升高，妊娠高血压综合征患者慎用；②麦角胺、麦角毒大剂量长期应用可致血栓和肢端坏疽，肝病和雷诺综合征患者慎用；③麦角新碱偶致过敏反应；④麦角生物碱类禁用于催产和引产。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        59,
+        59
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-020",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "三、子宫平滑肌抑制药"
+      ],
+      "heading": "子宫平滑肌抑制药",
+      "content": "子宫平滑肌抑制药又称抗分娩药，通过抑制子宫平滑肌收缩，使其收缩力减弱，收缩节律减慢，临床主要用于通经和防治早产。主要包括 $\\beta_{2}$ 肾上腺素受体激动药（如利托君、沙丁胺醇等），硫酸镁，钙拮抗药，前列腺素合成酶抑制药（如吲哚美辛），催产素拮抗药、乙醇等。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        63,
+        63
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-021",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "四、雄激素类药和同化激素类药"
+      ],
+      "heading": "雄激素类药和同化激素类药",
+      "content": "天然雄激素主要为睾酮。临床多用人工合成的睾酮衍生物，也称同化激素。临床应用：①替代疗法：无睾症或类无睾症和男子性功能低下者；②功能性子宫出血；③晚期乳腺癌及卵巢癌；④贫血；⑤其他：各种消耗性疾病、术后恢复期、肌萎缩、老年性骨质疏松等。不良反应：女性患者久用可致男性化现象，如痤疮、多毛、声音变粗、乳腺退化等；男性患者久用可致睾丸萎缩、精子生成受抑制。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        67,
+        67
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch26-kp-022",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "section_path": [
+        "内容提要",
+        "五、避孕药"
+      ],
+      "heading": "避孕药",
+      "content": "避孕药是指阻碍受孕或者防止妊娠的一类药物。现有的避孕药大多为女用避孕药，男用避孕药较少。",
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        71,
+        71
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch26-sc-001",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "下面关于雌激素的临床用途描述，正确的是（）",
+      "options": {
+        "A": "先兆性流产",
+        "B": "功能性子宫出血",
+        "C": "再生障碍性贫血",
+        "D": "习惯性流产",
+        "E": "消耗性疾病"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "雌激素的临床用途包括围绝经期综合征、卵巢功能低下及闭经、功能性子宫出血、乳房胀痛及回乳、乳腺癌、前列腺癌、避孕、痤疮、放射性引起的白细胞降低症及与雄激素合用治疗老年性骨质疏松。",
+      "related_kp_ids": [
+        "ch26-kp-021",
+        "ch26-kp-006",
+        "ch26-kp-003"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        77,
+        79
+      ],
+      "answer_source_lines": [
+        168,
+        168
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-002",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "治疗再生障碍性贫血的药物是（）",
+      "options": {
+        "A": "雌激素类药物",
+        "B": "雄激素类药物",
+        "C": "孕激素类药物",
+        "D": "子宫平滑肌兴奋药",
+        "E": "避孕药"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "丙酸睾酮或甲睾酮可显著改善骨髓造血功能，故可用于再生障碍性贫血。",
+      "related_kp_ids": [
+        "ch26-kp-008",
+        "ch26-kp-022",
+        "ch26-kp-002"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        81,
+        84
+      ],
+      "answer_source_lines": [
+        170,
+        170
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-003",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "有关麦角生物碱不正确的叙述是（）",
+      "options": {
+        "A": "治疗子宫出血",
+        "B": "产后子宫复原",
+        "C": "催产、引产",
+        "D": "偏头痛",
+        "E": "长期应用可损害血管内皮细胞"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "麦角生物碱兴奋子宫平滑肌的作用比较强而持久，剂量稍大即引起子宫强直收缩，对子宫体和子宫颈的作用没有明显差别，因此不宜用于催产、引产。",
+      "related_kp_ids": [
+        "ch26-kp-017",
+        "ch26-kp-018",
+        "ch26-kp-019"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        86,
+        89
+      ],
+      "answer_source_lines": [
+        172,
+        172
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-004",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "下面关于缩宫素对子宫平滑肌作用的描述中，错误的是（）",
+      "options": {
+        "A": "妊娠分娩早期子宫对缩宫素的敏感性较低",
+        "B": "妊娠分娩后期子宫对缩宫素的敏感性增强",
+        "C": "临产时子宫对缩宫素的敏感性最高",
+        "D": "小量缩宫素对宫底和宫颈平滑肌均收缩",
+        "E": "大量缩宫素可引起子宫强直性收缩"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "小剂量的缩宫素加强子宫的节律性收缩，其收缩性质与正常分娩相似，即使子宫底部肌肉发生节律性收缩，又使子宫颈平滑肌松弛。",
+      "related_kp_ids": [
+        "ch26-kp-010",
+        "ch26-kp-017",
+        "ch26-kp-020"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        91,
+        96
+      ],
+      "answer_source_lines": [
+        174,
+        174
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-005",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "麦角生物碱与缩宫素均可用于（）",
+      "options": {
+        "A": "产后子宫复旧",
+        "B": "催产",
+        "C": "产后止血",
+        "D": "催乳",
+        "E": "引产"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "缩宫素用于催产和引产，产后止血；麦角生物碱用于治疗子宫出血、产后子宫复原、治疗偏头痛、用于冬眠合剂。",
+      "related_kp_ids": [
+        "ch26-kp-017",
+        "ch26-kp-018",
+        "ch26-kp-011"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        98,
+        100
+      ],
+      "answer_source_lines": [
+        176,
+        176
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-006",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "下列不是缩宫素的作用的选项是（）",
+      "options": {
+        "A": "小剂量使宫底平滑肌收缩，宫颈平滑肌松弛",
+        "B": "可伤害血管内皮细胞",
+        "C": "使乳腺泡周围的肌上皮细胞收缩，引起泌乳",
+        "D": "大剂量可引起子宫强直性收缩",
+        "E": "可用于产后止血"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "缩宫素小剂量使宫底平滑肌收缩，宫颈平滑肌松弛，大剂量可引起子宫强直性收缩，可用于产后止血，使乳腺泡周围的肌上皮细胞收缩，引起泌乳。",
+      "related_kp_ids": [
+        "ch26-kp-017",
+        "ch26-kp-010",
+        "ch26-kp-008"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        102,
+        107
+      ],
+      "answer_source_lines": [
+        178,
+        178
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-007",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "缩宫素和麦角新碱的共同点是（）",
+      "options": {
+        "A": "均可用于催产",
+        "B": "均可用于引产",
+        "C": "均可用于产后子宫出血",
+        "D": "均可促进泌乳",
+        "E": "均有抗利尿作用"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "缩宫素用于催产和引产，产后止血，使乳腺泡周围的肌上皮细胞收缩，引起泌乳，大剂量还能短暂松弛血管平滑肌，引起血压下降，并有抗利尿作用；麦角生物碱用于治疗子宫出血、产后子宫复原、治疗偏头痛、用于冬眠合剂。",
+      "related_kp_ids": [
+        "ch26-kp-018",
+        "ch26-kp-017",
+        "ch26-kp-010"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        109,
+        110
+      ],
+      "answer_source_lines": [
+        180,
+        180
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-008",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "对缩宫素叙述错误的是（）",
+      "options": {
+        "A": "为垂体前叶分泌的激素",
+        "B": "对怀孕末期的子宫作用最强",
+        "C": "对宫体作用强于宫颈",
+        "D": "能促进乳汁分泌",
+        "E": "为垂体后叶分泌的激素"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "缩宫素为垂体后叶分泌的激素。",
+      "related_kp_ids": [
+        "ch26-kp-001",
+        "ch26-kp-017",
+        "ch26-kp-010"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        112,
+        117
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-009",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "麦角制剂的禁忌证是（）",
+      "options": {
+        "A": "产后子宫出血",
+        "B": "产后子宫复归",
+        "C": "催产和引产",
+        "D": "偏头痛",
+        "E": "人工冬眠"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "麦角制剂对子宫作用强而持久，易引起子宫强直性收缩，对子宫体、子宫颈无选择性，故不宜用于催产和引产，临产时或新产后子宫最敏感，主要用于产后子宫出血和子宫复原。同时具有收缩脑血管的作用，用于治疗偏头痛。",
+      "related_kp_ids": [
+        "ch26-kp-018",
+        "ch26-kp-011",
+        "ch26-kp-019"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        119,
+        121
+      ],
+      "answer_source_lines": [
+        182,
+        182
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-010",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A2",
+      "number": 10,
+      "stem": "最宜选用的药物是（）",
+      "options": {
+        "A": "麦角生物碱",
+        "B": "生长抑素",
+        "C": "缩宫素",
+        "D": "普鲁卡因",
+        "E": "糖皮质激素"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "小量缩宫素对子宫底产生节律性收缩，对子宫颈则产生松弛作用，利于胎儿娩出，大量缩宫素引起子宫强直性收缩，不利于产程。妊娠早期，孕激素水平高，子宫对其敏感性低，妊娠后期，雌激素水平高，敏感性高，临产时子宫对缩宫素的最敏感。临床主要用于催产和引产。",
+      "related_kp_ids": [
+        "ch26-kp-005",
+        "ch26-kp-017",
+        "ch26-kp-001"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        128,
+        129
+      ],
+      "answer_source_lines": [
+        186,
+        186
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-011",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A2",
+      "number": 11,
+      "stem": "该药物的主要作用点是（）",
+      "options": {
+        "A": "使子宫底和宫颈均收缩",
+        "B": "子宫底扩张和宫颈收缩",
+        "C": "子宫底和宫颈均扩张",
+        "D": "小剂量节律性收缩，大剂量强直性收缩",
+        "E": "强直性收缩"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "小量缩宫素对子宫底产生节律性收缩，对子宫颈则产生松弛作用，利于胎儿娩出，大量缩宫素引起子宫强直性收缩，不利于产程。妊娠早期，孕激素水平高，子宫对其敏感性低，妊娠后期，雌激素水平高，敏感性高，临产时子宫对缩宫素的最敏感。临床主要用于催产和引产。",
+      "related_kp_ids": [
+        "ch26-kp-010",
+        "ch26-kp-008",
+        "ch26-kp-017"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        131,
+        136
+      ],
+      "answer_source_lines": [
+        186,
+        186
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-012",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 12,
+      "stem": "缩宫素的临床应用是（）",
+      "options": null,
+      "shared_options": {
+        "A": "催产和引产",
+        "B": "产后子宫复原",
+        "C": "肺出血和尿崩症",
+        "D": "偏头痛",
+        "E": "妊娠早期中止妊娠"
+      },
+      "answer": "A",
+      "explanation": "缩宫素的临床应用是催产和引产，麦角新碱的临床应用是产后子宫出血和产后子宫复原，麦角胺的临床应用是偏头痛。",
+      "related_kp_ids": [
+        "ch26-kp-018",
+        "ch26-kp-011",
+        "ch26-kp-014"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        144,
+        144
+      ],
+      "answer_source_lines": [
+        190,
+        190
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-013",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 13,
+      "stem": "麦角新碱的临床应用是（）",
+      "options": null,
+      "shared_options": {
+        "A": "催产和引产",
+        "B": "产后子宫复原",
+        "C": "肺出血和尿崩症",
+        "D": "偏头痛",
+        "E": "妊娠早期中止妊娠"
+      },
+      "answer": "B",
+      "explanation": "缩宫素的临床应用是催产和引产，麦角新碱的临床应用是产后子宫出血和产后子宫复原，麦角胺的临床应用是偏头痛。",
+      "related_kp_ids": [
+        "ch26-kp-018",
+        "ch26-kp-011",
+        "ch26-kp-003"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        146,
+        146
+      ],
+      "answer_source_lines": [
+        190,
+        190
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-sc-014",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "B",
+      "number": 14,
+      "stem": "麦角胺的临床应用是（）",
+      "options": null,
+      "shared_options": {
+        "A": "催产和引产",
+        "B": "产后子宫复原",
+        "C": "肺出血和尿崩症",
+        "D": "偏头痛",
+        "E": "妊娠早期中止妊娠"
+      },
+      "answer": "D",
+      "explanation": "缩宫素的临床应用是催产和引产，麦角新碱的临床应用是产后子宫出血和产后子宫复原，麦角胺的临床应用是偏头痛。",
+      "related_kp_ids": [
+        "ch26-kp-018",
+        "ch26-kp-011",
+        "ch26-kp-003"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        148,
+        148
+      ],
+      "answer_source_lines": [
+        190,
+        190
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-fb-001",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "治疗产后子宫出血首选____；催产和引产首选____；偏头痛首选____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "麦角新碱 缩宫素 麦角胺",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch26-kp-018",
+        "ch26-kp-011",
+        "ch26-kp-019"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        152,
+        152
+      ],
+      "answer_source_lines": [
+        194,
+        194
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-fb-002",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "小剂量缩宫素使子宫平滑肌产生____，大剂量使子宫平滑肌产生____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "节律性收缩 强制性收缩",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch26-kp-020",
+        "ch26-kp-010",
+        "ch26-kp-008"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        154,
+        154
+      ],
+      "answer_source_lines": [
+        196,
+        196
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-es-001",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "比较缩宫素和麦角新碱对子宫的作用和应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "缩宫素小剂量时引起子宫平滑肌节律性收缩，大剂量时引起子宫无节律的强直性收缩；缩宫素对宫底平滑肌作用强，其收缩力度和振幅大，缩宫素可使宫颈松弛变软，有利于胎儿排出；孕激素能降低子宫对其敏感性，雌激素可增加子宫对其敏感性；缩宫素用于催产引产、产后止血。麦角新碱兴奋子宫作用强大持久；妊娠子宫对麦角新碱的敏感性强于未妊娠子宫，临产和产后子宫对其最敏感；麦角新碱对宫体和宫颈作用无选择，都一样敏感；麦角新碱还可以直接收缩血管；麦角新碱在临床上用于治疗子宫出血、产后子宫复旧、偏头痛。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch26-kp-017",
+        "ch26-kp-016",
+        "ch26-kp-018"
+      ],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        158,
+        158
+      ],
+      "answer_source_lines": [
+        200,
+        200
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch26-es-002",
+      "chapter_num": 26,
+      "chapter_title": "第二十六章 性激素与作用于生殖系统的药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "用于对抗孕早期的宫缩而保胎的药物种类有哪些?",
+      "options": null,
+      "shared_options": null,
+      "answer": "主要包括 $\\beta_{2}$ 肾上腺素受体激动药（如利托君、沙丁胺醇等），硫酸镁，钙拮抗药，前列腺素合成酶抑制药（如吲哚美辛），催产素拮抗药、乙醇等。",
+      "explanation": null,
+      "related_kp_ids": [],
+      "source_file": "chapters/26_第二十六章_性激素与作用于生殖系统的药物.md",
+      "source_lines": [
+        160,
+        160
+      ],
+      "answer_source_lines": [
+        201,
+        201
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": []
+}

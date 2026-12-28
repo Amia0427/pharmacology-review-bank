@@ -1,0 +1,1038 @@
+{
+  "chapter": {
+    "chapter_num": 11,
+    "code": "11",
+    "title": "第十一章 抗癫痫药及抗惊厥药",
+    "short_title": "抗癫痫药及抗惊厥药",
+    "page": 51,
+    "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+    "line_count": 200,
+    "kp_count": 6,
+    "question_count": 26,
+    "answered_count": 26,
+    "needs_review_count": 1,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 19,
+      "multiple_choice": 1,
+      "fill_blank": 4,
+      "essay": 2
+    },
+    "notes": null
+  },
+  "knowledge_points": [
+    {
+      "id": "ch11-kp-001",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "苯妥英钠",
+      "content": "1. 苯妥英钠 作用机制主要是与其膜稳定作用有关，降低细胞膜对 $Na^{+}$ 和 $Ca^{2+}$ 的通透性，抑制 $Na^{+}$ 和 $Ca^{2+}$ 的内流，导致动作电位不易产生。不能抑制癫痫病灶异常放电，但可阻止异常放电向正常脑组织的扩散。临床应用：①治疗全面强直-阵挛发作（大发作）和局限性发作的首选药，缓慢静脉注射可有效缓解癫痫持续状态，对小发作（失神发作）无效。②治疗外周神经痛。③抗心律失常。不良反应及防治：①急性毒性：治疗量胃肠刺激，随剂量增大或静脉滴注过快可致心律失常，眩晕、共济失调和眼球震颤，精神错乱，昏睡、昏迷。②慢性毒性：齿龈增生，外周神经炎，低钙血症，巨幼细胞贫血，男女性征变化，致畸反应。③过敏反应。",
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        5,
+        5
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch11-kp-002",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "卡马西平",
+      "content": "2. 卡马西平 又称酰胺咪嗪，广谱抗癫痫药，是治疗单纯性局限性发作和大发作的首选药之一，同时还有抗复合性局限性发作和小发作作用。",
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch11-kp-003",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "苯巴比妥（鲁米那）",
+      "content": "3. 苯巴比妥（鲁米那） 广谱抗癫痫药，主要用于癫痫大发作及持续状态，对单纯局限性发作和精神运动性发作也有效，但对小发作效果差。但因其中枢抑制作用明显，均不作首选药。",
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch11-kp-004",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "乙琥胺",
+      "content": "4. 乙琥胺 是防治小发作的首选药。",
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch11-kp-005",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "丙戊酸钠",
+      "content": "5. 丙戊酸钠 为广谱抗癫痫药，临床上对各类型癫痫都有一定疗效，对大发作疗效不及苯妥英钠、苯巴比妥，对小发作优于乙琥胺，但可出现肝脏毒性。对复杂部分性发作疗效近似卡马西平，对非典型的小发作疗效不及氯硝西泮。它是大发作合并小发作的首选药物，对其他药物未能控制的顽固性癫痫可能奏效。",
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        13,
+        13
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch11-kp-006",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "section_path": [
+        "内容提要"
+      ],
+      "heading": "苯二氮䓬类",
+      "content": "6. 苯二氮䓬类 地西泮用于癫痫持续状态，硝西泮和氯硝西泮用于小发作，特别是一些肌阵挛性发作及婴儿痉挛等。",
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch11-sc-001",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "苯巴比妥钠与苯妥英钠的共同点不包括（）",
+      "options": {
+        "A": "均可用于癫痫大发作",
+        "B": "均可用于癫痫持续状态的治疗",
+        "C": "均为肝药酶诱导剂",
+        "D": "均可致耐受性、依赖性和成瘾性",
+        "E": "均对癫痫局限性发作有效"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "苯巴比妥钠作为镇静催眠药长期使用可产生耐受性、依赖性及成瘾性。但苯妥英钠无此不良反应。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-003",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        21,
+        27
+      ],
+      "answer_source_lines": [
+        142,
+        142
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-002",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "下列药物长期使用齿龈增生的发生率很高的是（）",
+      "options": {
+        "A": "苯妥英钠",
+        "B": "苯巴比妥钠",
+        "C": "丙戊酸钠",
+        "D": "碳酸氢钠",
+        "E": "卡马西平"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "约 20% 的患者在服用苯妥英钠后可出现齿龈增生，多见于青少年，与部分药物从唾液排出刺激胶原组织增生有关。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-001",
+        "ch11-kp-002"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        29,
+        32
+      ],
+      "answer_source_lines": [
+        144,
+        144
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-003",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "具有最窄抗癫痫谱的药物是（）",
+      "options": {
+        "A": "丙戊酸钠",
+        "B": "苯妥英钠",
+        "C": "乙琥胺",
+        "D": "卡马西平",
+        "E": "扑米酮"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "苯妥英钠是治疗大发作和局限性发作的首选药，对小发作无效。苯巴比妥钠主要用于治疗癫痫大发作及癫痫持续状态，对单纯的局限性发作及精神运动性发作也有效。卡马西平（酰胺咪嗪）是治疗单纯性局限性发作和大发作的首选药物之一，同时还有抗复合性局限性发作和小发作作用。乙琥胺主要用于小发作（失神性发作），是防治小发作的首选药，对其他癫痫无效。丙戊酸钠为广谱抗癫痫药，临床上对各类型癫痫都有一定疗效，对大发作疗效不及苯妥英钠、苯巴比妥，对小发作优于乙琥胺，对复杂部分性发作疗效近似卡马西平，对非典型的小发作疗效不及氯硝西泮。它是大发作合并小发作的首选药物，对其他药物未能控制的顽固性癫痫可能奏效。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-002",
+        "ch11-kp-001"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        34,
+        37
+      ],
+      "answer_source_lines": [
+        146,
+        146
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-004",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "乙琥胺主要用于治疗（）",
+      "options": {
+        "A": "癫痫大发作",
+        "B": "癫痫小发作",
+        "C": "精神运动性发作",
+        "D": "局灶性癫痫",
+        "E": "癫痫持续状态"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "乙琥胺主要用于小发作（失神性发作），是其首选药，对其他癫痫无效。",
+      "related_kp_ids": [
+        "ch11-kp-003",
+        "ch11-kp-004",
+        "ch11-kp-001"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        39,
+        42
+      ],
+      "answer_source_lines": [
+        148,
+        148
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-005",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "对癫痫大发作无效的药物是（）",
+      "options": {
+        "A": "卡马西平",
+        "B": "苯巴比妥",
+        "C": "乙琥胺",
+        "D": "丙戊酸钠",
+        "E": "苯妥英钠"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "卡马西平（酰胺咪嗪）是治疗单纯性局限性发作和大发作的首选药物之一，同时还有抗复合性局限性发作和小发作作用。苯巴比妥钠主要用于治疗癫痫大发作及癫痫持续状态，对单纯的局限性发作及精神运动性发作也有效。乙琥胺主要用于小发作（失神性发作），是防治小发作的首选药，对其他癫痫无效。丙戊酸钠为广谱抗癫痫药，临床上对各类型癫痫都有一定疗效。苯妥英钠是治疗大发作和局限性发作的首选药，对小发作无效。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-001",
+        "ch11-kp-002"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        44,
+        47
+      ],
+      "answer_source_lines": [
+        150,
+        150
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-006",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "苯妥英钠治疗无效的癫痫病类型是（）",
+      "options": {
+        "A": "大发作",
+        "B": "小发作",
+        "C": "局限性发作",
+        "D": "精神运动性发作",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "苯妥英钠是治疗大发作和局限性发作的首选药，对小发作无效。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-003",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        49,
+        51
+      ],
+      "answer_source_lines": [
+        152,
+        152
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-007",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "治疗癫痫小发作首选（）",
+      "options": {
+        "A": "丙戊酸钠",
+        "B": "苯妥英钠",
+        "C": "乙琥胺",
+        "D": "卡马西平",
+        "E": "扑米酮"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "乙琥胺主要用于小发作（失神性发作），是 防治小发作的首选药，对其他癫痫无效。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-001",
+        "ch11-kp-002"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        53,
+        54
+      ],
+      "answer_source_lines": [
+        154,
+        156
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-008",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "最常用于抗癫痫的巴比妥类药物是（）",
+      "options": {
+        "A": "苯巴比妥",
+        "B": "异戊巴比妥",
+        "C": "司可巴比妥",
+        "D": "硫喷妥钠",
+        "E": "导眠能"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "苯巴比妥（鲁米那）是1921年即用于抗癫痫的第一个有机化合物，至今仍以其起效快、疗效好、毒性小和价廉而广泛用于临床。",
+      "related_kp_ids": [
+        "ch11-kp-003",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        56,
+        59
+      ],
+      "answer_source_lines": [
+        158,
+        158
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-009",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "下述药物治疗癫痫局限性发作无效的是( )",
+      "options": {
+        "A": "丙戊酸",
+        "B": "苯妥英",
+        "C": "乙琥胺",
+        "D": "苯巴比妥",
+        "E": "扑痫酮"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "乙琥胺主要用于小发作（失神性发作），是防治小发作的首选药，对其他癫痫无效。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-003",
+        "ch11-kp-004"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        61,
+        63
+      ],
+      "answer_source_lines": [
+        160,
+        160
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-010",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "下列说法错误的是（）",
+      "options": {
+        "A": "苯妥英钠是肝药酶诱导剂",
+        "B": "苯妥英钠对癫痫持续状态有效",
+        "C": "苯妥英钠可引起牙龈增生",
+        "D": "苯妥英钠是治疗大发作的首选",
+        "E": "苯妥英钠对失神发作（小发作）有效"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "苯妥英钠是治疗大发作和局限性发作的首选药，缓慢静脉注射可有效缓解癫痫持续状态，对小发作（失神发作）无效。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-005",
+        "ch11-kp-003"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        65,
+        70
+      ],
+      "answer_source_lines": [
+        162,
+        162
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-011",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "治疗癫痫持续状态的首选药是（）",
+      "options": {
+        "A": "静脉注射地西泮",
+        "B": "静脉注射苯巴比妥",
+        "C": "口服水合氯醛",
+        "D": "静脉注射硫喷妥钠",
+        "E": "静脉注射苯妥英钠"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "地西泮注射是治疗癫痫持续状态的首选药物，静脉注射显效快且较其他药安全。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-003",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        72,
+        75
+      ],
+      "answer_source_lines": [
+        164,
+        164
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-012",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "可用于治疗外周神经痛的抗癫痫药是（）",
+      "options": {
+        "A": "丙戊酸钠",
+        "B": "卡马西平",
+        "C": "扑米酮",
+        "D": "苯巴比妥",
+        "E": "氯硝西泮"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "卡马西平治疗浓度能阻滞钠通道，阻断痛觉信号的传递，可用于治疗三叉神经痛。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-002",
+        "ch11-kp-003"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        77,
+        79
+      ],
+      "answer_source_lines": [
+        166,
+        166
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-013",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "治疗癫痫大发作或局限性发作最有效的药物是（）",
+      "options": {
+        "A": "氯丙嗪",
+        "B": "苯妥英钠",
+        "C": "地西泮",
+        "D": "乙琥胺",
+        "E": "卡马西平"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "苯妥英钠是治疗大发作和局限性发作的首选药，缓慢静脉注射可有效缓解癫痫持续状态，对小发作（失神发作）无效。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-002",
+        "ch11-kp-004"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        81,
+        82
+      ],
+      "answer_source_lines": [
+        168,
+        168
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-014",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 14,
+      "stem": "对癫痫大发作和小发作都有效的药物是( )",
+      "options": {
+        "A": "乙琥胺",
+        "B": "氯硝西泮",
+        "C": "丙戊酸钠",
+        "D": "卡马西平",
+        "E": "苯巴比妥"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "丙戊酸钠为广谱抗癫痫药，临床上对各类型癫痫都有一定疗效，对大发作疗效不及苯妥英钠、苯巴比妥，对小发作优于乙琥胺，对复杂部分性发作疗效近似卡马西平，对非典型的小发作疗效不及氯硝西泮。它是大发作合并小发作的首选药物，对其他药物未能控制的顽固性癫痫可能奏效。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-002",
+        "ch11-kp-003"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        84,
+        86
+      ],
+      "answer_source_lines": [
+        170,
+        170
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-015",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "卡马西平治疗无效的疾病是（）",
+      "options": {
+        "A": "三叉神经痛",
+        "B": "发热",
+        "C": "癫痫小发作",
+        "D": "癫痫精神运动性发作",
+        "E": "癫痫大发作"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "卡马西平（酰胺咪嗪）是治疗单纯性局限性发作和大发作的首选药物之一，同时还有抗复合性局限性发作和小发作作用。还可治疗中枢疼痛综合征，无明显解热作用。",
+      "related_kp_ids": [
+        "ch11-kp-002",
+        "ch11-kp-003",
+        "ch11-kp-001"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        88,
+        90
+      ],
+      "answer_source_lines": [
+        172,
+        172
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-016",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "可治疗癫痫大发作和快速型心律失常的药物是（）",
+      "options": {
+        "A": "苯巴比妥",
+        "B": "地西泮",
+        "C": "卡马西平",
+        "D": "苯妥英钠",
+        "E": "丙戊酸钠"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "苯妥英钠是治疗大发作和局限性发作的首选药，缓慢静脉注射可有效缓解癫痫持续状态，对小发作（失神发作）无效。另外苯妥英钠可阻断电压依赖性钠通道和钙通道，具有膜稳定作用，可用于快速型心律失常。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-001",
+        "ch11-kp-002"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        92,
+        93
+      ],
+      "answer_source_lines": [
+        174,
+        174
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-017",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "对癫痫大发作可作首选，且无催眠作用的药物是（）",
+      "options": {
+        "A": "苯巴比妥",
+        "B": "苯妥英钠",
+        "C": "地西泮",
+        "D": "乙琥胺",
+        "E": "丙戊酸钠"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "苯妥英钠和卡马西平是治疗癫痫大发作和局限性发作的首选药，小发作首选乙琥胺，丙戊酸钠对大发作和小发作均有效，但因其肝脏毒性不作首选，苯妥英钠和地西泮有催眠作用。",
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-001",
+        "ch11-kp-003"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        95,
+        96
+      ],
+      "answer_source_lines": [
+        176,
+        176
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-018",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A2",
+      "number": 18,
+      "stem": "此类型癫痫不宜选用的药物是（）",
+      "options": {
+        "A": "苯妥英钠",
+        "B": "苯巴比妥",
+        "C": "卡马西平",
+        "D": "乙琥胺",
+        "E": "扑痫酮"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "乙琥胺只对小发作有效，对其他癫痫无效。精神运动性癫痫属局限性发作，首选苯妥英钠和卡马西平。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-002",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        103,
+        105
+      ],
+      "answer_source_lines": [
+        180,
+        180
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-sc-019",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A2",
+      "number": 19,
+      "stem": "针对此癫痫类型宜首选（）",
+      "options": {
+        "A": "氯丙嗪",
+        "B": "卡马西平",
+        "C": "丙米嗪",
+        "D": "碳酸锂",
+        "E": "普萘洛尔"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "乙琥胺只对小发作有效，对其他癫痫无效。精神运动性癫痫属局限性发作，首选苯妥英钠和卡马西平。",
+      "related_kp_ids": [
+        "ch11-kp-002",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        107,
+        109
+      ],
+      "answer_source_lines": [
+        180,
+        180
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-mc-001",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "苯妥英钠的不良反应包括（）",
+      "options": {
+        "A": "齿龈增生",
+        "B": "巨幼细胞贫血",
+        "C": "给药部位的局部刺激",
+        "D": "粒细胞减少",
+        "E": "低血钙症"
+      },
+      "shared_options": null,
+      "answer": "ABCDE",
+      "explanation": "苯妥英为一种弱酸，其钠盐制品呈强碱性，刺激性大，故不宜做肌内注射。其不良反应除对胃肠道刺激外，静脉注射过快可引起心律失常、血压下降。口服过量引起急性中毒时可表现有眩晕、共济失调和眼球震颤等，严重者可出现小脑萎缩。血药浓度大于40μg/ml，可导致精神错乱，大于50μg/ml以上出现昏睡、昏迷。约20%患者可出现齿龈增生。本品可加速维生素D代谢，出现低钙血症、软骨病和佝偻病等。久服可致叶酸吸收和代谢障碍，可发生巨幼细胞贫血。可出现过敏反应：皮肤瘙痒、皮疹、粒细胞缺乏、血小板减少、再生障碍性贫血等，偶见肝脏损害，还可出现致畸反应。",
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        113,
+        116
+      ],
+      "answer_source_lines": [
+        184,
+        184
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch11-fb-001",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "苯妥英钠对癫痫 发作无效。",
+      "options": null,
+      "shared_options": null,
+      "answer": "小发作",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        120,
+        120
+      ],
+      "answer_source_lines": [
+        188,
+        188
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-fb-002",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "卡马西平对癫痫 发作和 发 作首选。",
+      "options": null,
+      "shared_options": null,
+      "answer": "大 单纯局限性",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch11-kp-002",
+        "ch11-kp-005",
+        "ch11-kp-003"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        122,
+        124
+      ],
+      "answer_source_lines": [
+        190,
+        190
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-fb-003",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "丙戊酸钠首选于癫痫 ____ 发作合并 ____ 发作。",
+      "options": null,
+      "shared_options": null,
+      "answer": "大 小",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch11-kp-005",
+        "ch11-kp-003",
+        "ch11-kp-006"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        126,
+        126
+      ],
+      "answer_source_lines": [
+        192,
+        192
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-fb-004",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "乙琥胺首选于癫痫 发作。",
+      "options": null,
+      "shared_options": null,
+      "answer": "小",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch11-kp-004",
+        "ch11-kp-005",
+        "ch11-kp-003"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        128,
+        128
+      ],
+      "answer_source_lines": [
+        194,
+        194
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-es-001",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述苯妥英钠的临床应用。",
+      "options": null,
+      "shared_options": null,
+      "answer": "苯妥英钠的临床应用: ①治疗大发作和局限性发作的首选药物, 但对小发作 (失神发作) 无效, 有时甚至使病情恶化。②治疗三叉神经痛和舌咽神经痛等中枢疼痛综合征。③抗心律失常: 主要用于治疗室性心律失常, 特别对强心苷中毒引起的室性心律失常有用。亦用于心肌梗死、心脏手术、心导管术所引发的心律失常。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        132,
+        132
+      ],
+      "answer_source_lines": [
+        198,
+        198
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch11-es-002",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述苯妥英钠的不良反应。",
+      "options": null,
+      "shared_options": null,
+      "answer": "苯妥英钠不良反应是胃肠道刺激，静脉注射过快可引起心律失常、血压下降。口服过量引起急性中毒时可表现有眩晕、共济失调和眼球震颤等，严重者可出现小脑萎缩。血药浓度大于40μg/ml，可导致精神错乱，大于50μg/ml以上出现昏睡、昏迷。约20%患者可出现齿龈增生。本品可加速维生素D代谢，出现低钙血症、软骨病和佝偻病等。久服可致叶酸吸收和代谢障碍，可发生巨幼细胞贫血。可出现过敏反应：皮肤瘙痒、皮疹、粒细胞缺乏、血小板减少、再生障碍性贫血等，偶见肝脏损害，还可出现致畸反应。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch11-kp-001",
+        "ch11-kp-005"
+      ],
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        134,
+        134
+      ],
+      "answer_source_lines": [
+        200,
+        200
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 11,
+      "chapter_title": "第十一章 抗癫痫药及抗惊厥药",
+      "question_id": "ch11-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/11_第十一章_抗癫痫药及抗惊厥药.md",
+      "source_lines": [
+        113,
+        116
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "苯妥英钠的不良反应包括（）"
+    }
+  ]
+}

@@ -1,0 +1,1348 @@
+{
+  "chapter": {
+    "chapter_num": 41,
+    "code": "41",
+    "title": "第四十一章 抗寄生虫药物",
+    "short_title": "抗寄生虫药物",
+    "page": 152,
+    "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+    "line_count": 404,
+    "kp_count": 20,
+    "question_count": 28,
+    "answered_count": 28,
+    "needs_review_count": 1,
+    "dedup_removed_count": 52,
+    "question_type_counts": {
+      "single_choice": 19,
+      "judge": 1,
+      "fill_blank": 6,
+      "essay": 2
+    },
+    "notes": "line 3: normalized header '# 内容提要' -> '## 内容提要'"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch41-kp-001",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（一）疟原虫的生活史"
+      ],
+      "heading": "人体内的无性生殖阶段",
+      "content": "1. 人体内的无性生殖阶段 ①原发性红细胞外期：为疟疾的潜伏期。对此期有杀灭作用的药物，可起病因预防作用。②红细胞内期：与症状发作有关。对此期疟原虫有杀灭作用的药物，可控制症状发作和作症状抑制性预防用。③继发性红细胞外期：间日疟原虫才有此期，能杀灭此期原虫的药物，对间日疟有根治作用。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-002",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（一）疟原虫的生活史"
+      ],
+      "heading": "雌按蚊体内的有性生殖阶段",
+      "content": "2. 雌按蚊体内的有性生殖阶段 能抑制雌雄配子体在蚊体内发育的药物，有控制疟疾传播和流行的作用。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-003",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（二）抗疟药分类"
+      ],
+      "heading": "（二）抗疟药分类",
+      "content": "①控制症状发作的药物如氯喹、奎宁、青蒿素等；②控制复发和传播的药物如伯氨喹等；③病因性预防药：乙胺嘧啶。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-004",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（三）主要用于控制症状的抗疟药"
+      ],
+      "heading": "氯喹",
+      "content": "1. 氯喹 ①抗疟作用: 对各种疟原虫的红细胞内期裂殖体有杀灭作用, 可迅速控制症状。也可用于症状抑制性预防。疗效高, 生效快, 作用持久, 但对红细胞外期无效。可影响 DNA 复制和 RNA 转录并致疟原虫所必需的氨基酸缺乏而抑制其分裂繁殖。②抗肠道外阿米巴病。③抑制免疫反应: 用于类风湿关节炎、蝶形红斑狼疮等。常规剂量不良反应少且轻微, 大剂量可引起视力障碍及肝肾损害。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-005",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（三）主要用于控制症状的抗疟药"
+      ],
+      "heading": "奎宁",
+      "content": "2. 奎宁 对各种疟原虫的红细胞内期滋养体有杀灭作用，能控制临床症状。主要用于耐氯喹或耐多药的恶性疟，尤其是脑型疟疾的救治。不良反应有金鸡纳反应、心肌抑制作用、特异质反应、子宫兴奋作用和中枢抑制作用。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-006",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（三）主要用于控制症状的抗疟药"
+      ],
+      "heading": "甲氟喹",
+      "content": "3. 甲氟喹 对红细胞内期滋养体有杀灭作用，生效慢但半衰期长，用于耐药感染株的防治。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-007",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（三）主要用于控制症状的抗疟药"
+      ],
+      "heading": "青蒿素和蒿甲醚",
+      "content": "4. 青蒿素和蒿甲醚 青蒿素的过氧基团可产生自由基，对红细胞内期滋养体有杀灭作用，用于治疗间日疟、恶性疟，对脑型疟和耐氯喹虫株感染仍有良好疗效，但复燃率高。不良反应少见，但大剂量对动物胚胎有毒性作用，孕妇禁用。\n蒿甲醚抗疟活性比青蒿素强，近期复发率较低，不良反应较轻。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        25,
+        27
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-008",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（三）主要用于控制症状的抗疟药"
+      ],
+      "heading": "木芴醇",
+      "content": "5. 木芴醇 对间日疟、恶性疟有效，杀虫彻底、作用持久，但控制症状慢，与蒿甲醚配伍。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-009",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（三）主要用于控制症状的抗疟药"
+      ],
+      "heading": "磺胺类或砜类",
+      "content": "6. 磺胺类或砜类 抑制红细胞内期疟原虫的二氢叶酸合成酶，用于控制耐氯喹的恶性疟症状发作。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-010",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（四）主要用于控制复发和传播的药物"
+      ],
+      "heading": "（四）主要用于控制复发和传播的药物",
+      "content": "伯氨喹主要对间日疟继发性红细胞外期和各种疟原虫的配子体有较强的杀灭作用，是根治间日疟和控制疟疾传播的最有效的药物。此药毒性大，G-6-PD 缺乏症的患者易发生急性溶血性贫血和高铁血红蛋白血症。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        35,
+        35
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-011",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "（五）主要用于病因性预防的抗疟药"
+      ],
+      "heading": "（五）主要用于病因性预防的抗疟药",
+      "content": "乙胺嘧啶对恶性疟和间日疟的原发性红细胞外期有抑制作用，是病因性预防的首选药；又能阻止疟原虫在蚊体内的孢子增殖，起控制传播的作用；还抑制对红细胞内期的未成熟裂殖体，用于控制耐氯喹的恶性疟症状发作，但生效较慢。抑制疟原虫的二氢叶酸还原酶，阻碍核酸的合成。常与二氢叶酸合成酶抑制剂磺胺类或砜类合用以增强疗效，用于耐氯喹的恶性疟。不良反应少，大剂量可引起巨幼细胞贫血。儿童误服可引起惊厥、死亡。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        39,
+        39
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-012",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "二、抗阿米巴病药及抗滴虫病药"
+      ],
+      "heading": "抗阿米巴病药及抗滴虫病药",
+      "content": "溶组织阿米巴原虫的生活史存在滋养体和包囊两个时期。其中滋养体是引起疾病的原因，而包囊是传播因子。通常根据发病部位的不同分为肠道内阿米巴病（滋养体作用于肠黏膜引起急、慢性阿米巴痢疾）和肠道外阿米巴病（滋养体通过静脉血循环依次到达肝、肺、脑、肾、皮肤等处引起疾病）。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        43,
+        43
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-013",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "二、抗阿米巴病药及抗滴虫病药"
+      ],
+      "heading": "甲硝唑",
+      "content": "1. 甲硝唑 口服吸收良好，生物利用度95%，能迅速分布于全身组织，药物在肝代谢，70%以原形经过肾排泄。作用机制是药物在虫体内产生的还原性中间产物被氧化，进而产生超氧阴离子和氧自由基等杀灭滋养体，其抗阿米巴原虫作用对肠内、外的大、小滋养体均有强大的杀灭作用。此外还具有抗阴道滴虫、抗贾第鞭毛虫、抗厌氧菌作用。上述病原微生物引起的感染都可以作为首选药物。常见不良反应为胃肠道反应（恶心、呕吐、食欲缺乏），神经系统反应（头痛、眩晕、肢体麻木等），致畸，醉酒反应（干扰乙醛代谢，引起乙醛中毒），还可引起过敏，导致荨麻疹、红斑、白细胞减少、口腔金属味等。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        45,
+        45
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-014",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "二、抗阿米巴病药及抗滴虫病药"
+      ],
+      "heading": "卤化喹啉类",
+      "content": "2. 卤化喹啉类 口服吸收少，肠道浓度高。主要发挥杀包囊作用。主要用于慢性阿米巴痢疾和无症状排包囊者。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        47,
+        47
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-015",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "二、抗阿米巴病药及抗滴虫病药"
+      ],
+      "heading": "二氯尼特",
+      "content": "3. 二氯尼特 是目前最有效的杀包囊药，口服后大部分在肠腔或肠黏膜内水解，对肠外阿米巴病无效。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        49,
+        49
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-016",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "二、抗阿米巴病药及抗滴虫病药"
+      ],
+      "heading": "依米丁（土根碱）",
+      "content": "4. 依米丁（土根碱） 对组织中阿米巴原虫有直接杀灭作用，但对心肌有较强的抑制作用，所以仅用于阿米巴病病情严重但是甲硝唑无效时。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        51,
+        51
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-017",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "二、抗阿米巴病药及抗滴虫病药"
+      ],
+      "heading": "氯喹",
+      "content": "5. 氯喹 口服吸收好,具有抗肠外阿米巴病作用,可作为治疗阿米巴肝脓肿的次选。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        53,
+        53
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-018",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "三、抗血吸虫病药和抗丝虫病药"
+      ],
+      "heading": "吡喹酮",
+      "content": "1. 吡喹酮 对单一血吸虫感染或混合感染都有良好的效果，可用于治疗各型血吸虫病，适用于慢性、急性、晚期及有合并症的血吸虫病患者。不良反应少且短暂。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        57,
+        57
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-019",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "三、抗血吸虫病药和抗丝虫病药"
+      ],
+      "heading": "乙胺嗪",
+      "content": "2. 乙胺嗪 口服吸收迅速,均匀分布于各组织,肝代谢、肾排泄,酸化尿液可促进其排泄。对班氏丝虫和马来丝虫的成虫和微丝蚴均有杀灭作用。对淋巴系统中的成虫有杀灭作用,但需要较大剂量和较长疗程。\n药物本身不良反应轻微，但虫体和微丝蚴死亡后释放的异体蛋白质引起的过敏反应比较明显。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        59,
+        61
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch41-kp-020",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "section_path": [
+        "内容提要",
+        "四、抗蠕虫病"
+      ],
+      "heading": "抗蠕虫病",
+      "content": "甲苯咪唑与阿苯达唑：广谱驱肠虫药，对多种肠道蠕虫均有效，可以作为蛔虫、钩虫、蛲虫、鞭虫、绦虫的首选药物，副作用小，但是孕妇及小于2岁以下儿童禁用。",
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        65,
+        65
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch41-sc-001",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "下列药物可治疗抗药恶性疟原虫引起的脑型疟的是（）",
+      "options": {
+        "A": "伯氨喹",
+        "B": "青蒿素",
+        "C": "氯喹",
+        "D": "乙氨嘧啶",
+        "E": "以上均不可"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "青蒿素对抗药恶性疟原虫有效，且可透过血脑屏障，可治疗抗药恶性疟原虫引起的脑型疟。",
+      "related_kp_ids": [
+        "ch41-kp-004",
+        "ch41-kp-007",
+        "ch41-kp-017"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        71,
+        73
+      ],
+      "answer_source_lines": [
+        262,
+        262
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-002",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "控制良性疟疾首选药是（）",
+      "options": {
+        "A": "氯喹",
+        "B": "甲氟喹",
+        "C": "伯氨喹",
+        "D": "奎宁",
+        "E": "乙氨嘧啶"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "氯喹红细胞内期裂殖体有杀灭作用，能迅速地控制疟疾发作，是控制良性疟疾首选药。",
+      "related_kp_ids": [
+        "ch41-kp-005",
+        "ch41-kp-006",
+        "ch41-kp-004"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        75,
+        77
+      ],
+      "answer_source_lines": [
+        264,
+        264
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-003",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 3,
+      "stem": "用于病因性预防的抗疟药是（）",
+      "options": {
+        "A": "乙胺嘧啶",
+        "B": "氯喹",
+        "C": "伯氨喹",
+        "D": "甲硝唑",
+        "E": "红霉素"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "乙胺嘧啶能杀灭原发性红细胞外期速发型子孢子发育、繁殖而成的裂殖体，用于病因性预防。",
+      "related_kp_ids": [
+        "ch41-kp-011",
+        "ch41-kp-003",
+        "ch41-kp-004"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        79,
+        81
+      ],
+      "answer_source_lines": [
+        266,
+        266
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-004",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 4,
+      "stem": "根治间日疟最好选用（）",
+      "options": {
+        "A": "伯氨喹+氯喹",
+        "B": "伯氨喹+乙胺嘧啶",
+        "C": "氯喹+乙胺嘧啶",
+        "D": "奎宁+伯氨喹",
+        "E": "青蒿素+乙胺嘧啶"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "氯喹能迅速地控制疟疾发作，伯氨喹可消灭间日疟迟发性子孢子和雌雄配子体，而消除复发和传播的原因，因此根治间日疟最好选用伯氨喹+氯喹。",
+      "related_kp_ids": [
+        "ch41-kp-005",
+        "ch41-kp-003",
+        "ch41-kp-004"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        83,
+        86
+      ],
+      "answer_source_lines": [
+        267,
+        267
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-005",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 5,
+      "stem": "控制疟疾复发和传播的药物是（）",
+      "options": {
+        "A": "氯喹",
+        "B": "奎宁",
+        "C": "伯氨喹",
+        "D": "乙胺嘧啶",
+        "E": "青蒿素"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "迟发性子孢子和雌雄配子体是复发和传播的原因，伯氨喹可消灭两者，控制疟疾复发和传播。",
+      "related_kp_ids": [
+        "ch41-kp-010",
+        "ch41-kp-003",
+        "ch41-kp-005"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        88,
+        89
+      ],
+      "answer_source_lines": [
+        269,
+        269
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-006",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 6,
+      "stem": "主要作用于疟原虫原发性红细胞外期的药物是（）",
+      "options": {
+        "A": "氯喹",
+        "B": "伯氨喹",
+        "C": "乙胺嘧啶",
+        "D": "奎宁",
+        "E": "青蒿素"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "解析见第3题。",
+      "related_kp_ids": [
+        "ch41-kp-004",
+        "ch41-kp-005",
+        "ch41-kp-011"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        91,
+        92
+      ],
+      "answer_source_lines": [
+        271,
+        271
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-007",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 7,
+      "stem": "能杀灭继发性红细胞外期疟原虫及雌雄配子体的药物是（）",
+      "options": {
+        "A": "氯喹",
+        "B": "伯氨喹",
+        "C": "乙胺嘧啶",
+        "D": "奎宁",
+        "E": "青蒿素"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "解析见第 5 题。",
+      "related_kp_ids": [
+        "ch41-kp-010",
+        "ch41-kp-004",
+        "ch41-kp-005"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        94,
+        95
+      ],
+      "answer_source_lines": [
+        366,
+        366
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-008",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 8,
+      "stem": "同时兼有免疫抑制作用的抗疟药物是（）",
+      "options": {
+        "A": "伯氨喹",
+        "B": "氯喹",
+        "C": "奎宁",
+        "D": "乙胺嘧啶",
+        "E": "青蒿素"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "大剂量氯喹抑制免疫反应，用于治疗类风湿关节炎、系统性红斑狼疮等免疫功能紊乱性疾病。",
+      "related_kp_ids": [
+        "ch41-kp-003",
+        "ch41-kp-004",
+        "ch41-kp-005"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        97,
+        99
+      ],
+      "answer_source_lines": [
+        275,
+        275
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-009",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 9,
+      "stem": "为二氢叶酸还原酶抑制剂的抗疟药物是（）",
+      "options": {
+        "A": "伯氨喹",
+        "B": "氯喹",
+        "C": "奎宁",
+        "D": "乙胺嘧啶",
+        "E": "青蒿素"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "乙胺嘧啶抑制二氢叶酸还原酶，阻止二氢叶酸转变为四氢叶酸，阻碍核酸的合成，从而抑制疟原虫繁殖，用于病因性预防。",
+      "related_kp_ids": [
+        "ch41-kp-011",
+        "ch41-kp-003",
+        "ch41-kp-004"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        101,
+        103
+      ],
+      "answer_source_lines": [
+        277,
+        277
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-010",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 10,
+      "stem": "治疗阿米巴肝脓肿的首选药物是（）",
+      "options": {
+        "A": "二氯尼特",
+        "B": "氯喹",
+        "C": "甲硝唑",
+        "D": "土霉素",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "甲硝唑是治疗阿米巴肝脓肿的首选药物。",
+      "related_kp_ids": [
+        "ch41-kp-015",
+        "ch41-kp-017",
+        "ch41-kp-013"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        105,
+        106
+      ],
+      "answer_source_lines": [
+        278,
+        278
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-011",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 11,
+      "stem": "metronidazole 可用于（）",
+      "options": {
+        "A": "抗阿米巴原虫",
+        "B": "抗疟原虫",
+        "C": "抗厌氧菌",
+        "D": "A+B",
+        "E": "A+C、"
+      },
+      "shared_options": null,
+      "answer": "E",
+      "explanation": "metronidazole 即甲硝唑，用于治疗阿米巴、滴虫、厌氧菌、贾第鞭毛虫引起的感染且均可作为首选。",
+      "related_kp_ids": [
+        "ch41-kp-012",
+        "ch41-kp-013",
+        "ch41-kp-004"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        108,
+        113
+      ],
+      "answer_source_lines": [
+        280,
+        280
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-012",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 12,
+      "stem": "控制急性阿米巴痢疾的首选药是（）",
+      "options": {
+        "A": "氯喹",
+        "B": "甲硝唑",
+        "C": "喹碘方",
+        "D": "依米丁",
+        "E": "二氯尼特"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "解析见第 11 题。",
+      "related_kp_ids": [
+        "ch41-kp-015",
+        "ch41-kp-013",
+        "ch41-kp-004"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        115,
+        117
+      ],
+      "answer_source_lines": [
+        282,
+        282
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-013",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 13,
+      "stem": "下列药物服用时饮酒可导致乙醛中毒的是（）",
+      "options": {
+        "A": "氯霉素",
+        "B": "甲硝唑",
+        "C": "两性霉素 B",
+        "D": "异烟肼",
+        "E": "诺氟沙星"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "服用甲硝唑时饮酒，可干扰乙醛代谢使乙醛在体内堆积，导致乙醛中毒。",
+      "related_kp_ids": [
+        "ch41-kp-013"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        119,
+        121
+      ],
+      "answer_source_lines": [
+        284,
+        284
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-014",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 15,
+      "stem": "甲硝唑治疗有效的感染是（）",
+      "options": {
+        "A": "立克次体",
+        "B": "淋球菌",
+        "C": "厌氧菌",
+        "D": "血吸虫",
+        "E": "螺旋体 引起的感染都可以作为首选药物。常见不良反应为胃肠道反应（恶心、呕吐、食欲缺乏），神经系统反应（头痛、眩晕、肢体麻木等），致畸，醉酒反应（干扰乙醛代谢，引起乙醛中毒），还可引起过敏，导致荨麻疹、红斑、白细胞减少、口腔金属味等。"
+      },
+      "shared_options": null,
+      "answer": "C",
+      "explanation": "解析见第 11 题。",
+      "related_kp_ids": [
+        "ch41-kp-013",
+        "ch41-kp-004",
+        "ch41-kp-018"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        126,
+        129
+      ],
+      "answer_source_lines": [
+        379,
+        379
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-015",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 16,
+      "stem": "甲硝唑的作用包括（）",
+      "options": {
+        "A": "抗滴虫",
+        "B": "抗厌氧菌",
+        "C": "抗阿米巴",
+        "D": "A+B+C",
+        "E": "A+C"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "解析见第 11 题。",
+      "related_kp_ids": [
+        "ch41-kp-013",
+        "ch41-kp-012",
+        "ch41-kp-016"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        213,
+        215
+      ],
+      "answer_source_lines": [
+        380,
+        380
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-016",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 17,
+      "stem": "对滴虫、阿米巴和某些厌氧菌感染均有效的药物是（）",
+      "options": {
+        "A": "依米丁",
+        "B": "甲硝唑",
+        "C": "氯喹",
+        "D": "卡巴肿",
+        "E": "以上均不是"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "解析见第 11 题。",
+      "related_kp_ids": [
+        "ch41-kp-013",
+        "ch41-kp-004",
+        "ch41-kp-017"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        217,
+        219
+      ],
+      "answer_source_lines": [
+        381,
+        381
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-017",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 18,
+      "stem": "甲硝唑治疗无效的是（）",
+      "options": {
+        "A": "厌氧菌",
+        "B": "滴虫",
+        "C": "肠内外阿米巴",
+        "D": "血丝虫",
+        "E": "鞭毛虫病"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "甲硝唑对血丝虫感染治疗无效。",
+      "related_kp_ids": [
+        "ch41-kp-013",
+        "ch41-kp-012",
+        "ch41-kp-015"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        221,
+        223
+      ],
+      "answer_source_lines": [
+        289,
+        289
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-018",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 19,
+      "stem": "血吸虫感染宜用的药物是（）",
+      "options": {
+        "A": "乙胺嗪",
+        "B": "吡喹酮",
+        "C": "乙胺嘧啶",
+        "D": "噻嘧啶",
+        "E": "甲硝唑"
+      },
+      "shared_options": null,
+      "answer": "B",
+      "explanation": "血吸虫感染宜用吡喹酮治疗。",
+      "related_kp_ids": [
+        "ch41-kp-018",
+        "ch41-kp-013",
+        "ch41-kp-019"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        225,
+        226
+      ],
+      "answer_source_lines": [
+        290,
+        290
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-sc-019",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 20,
+      "stem": "对钩虫、蛔虫、蛲虫、鞭虫和绦虫均有效的药物是（）",
+      "options": {
+        "A": "左旋咪唑",
+        "B": "哌嗪",
+        "C": "噻嘧啶",
+        "D": "甲苯咪唑",
+        "E": "甲硝唑"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "甲苯咪唑对钩虫、蛔虫、蛲虫、鞭虫和绦虫均有效。",
+      "related_kp_ids": [
+        "ch41-kp-013",
+        "ch41-kp-020",
+        "ch41-kp-010"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        228,
+        229
+      ],
+      "answer_source_lines": [
+        292,
+        292
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-jg-001",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "judge",
+      "question_type_label": "判断题",
+      "subtype": null,
+      "number": 1,
+      "stem": "青蒿素可用于耐药恶性疟疾和脑型疟疾治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "√",
+      "explanation": "青蒿素对抗药恶性疟原虫有效，且可透过血脑屏障，可治疗抗药恶性疟原虫引起的脑型疟。",
+      "related_kp_ids": [
+        "ch41-kp-007",
+        "ch41-kp-005",
+        "ch41-kp-011"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        247,
+        248
+      ],
+      "answer_source_lines": [
+        398,
+        398
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch41-fb-001",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "氯喹作用于____期疟原虫，主要用于____；乙胺嘧啶作用于____期，主要用于____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "氯喹作用于____期疟原虫，主要用于____；乙胺嘧啶作用于____期，主要用于____。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-004",
+        "ch41-kp-017",
+        "ch41-kp-011"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        233,
+        233
+      ],
+      "answer_source_lines": [
+        326,
+        326
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-fb-002",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 2,
+      "stem": "控制疟疾症状发作首选____，控制疟疾症状复发和传播首选____，用于疟疾病因性预防的药物首选____。要根治间日疟宜采用治疗方案是选用____和____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "控制疟疾症状发作首选____，控制疟疾症状复发和传播首选____，用于疟疾病因性预防的药物首选____。要根治间日疟宜采用治疗方案是选用____和____。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-011",
+        "ch41-kp-010",
+        "ch41-kp-003"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        235,
+        235
+      ],
+      "answer_source_lines": [
+        328,
+        328
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-fb-003",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 3,
+      "stem": "甲硝唑为治疗____、____、____、感染的首选。",
+      "options": null,
+      "shared_options": null,
+      "answer": "甲硝唑为治疗____、____、____、感染的首选。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-013"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        237,
+        237
+      ],
+      "answer_source_lines": [
+        330,
+        330
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-fb-004",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 4,
+      "stem": "控制急性阿米巴痢疾症状应首选____治疗，并用____肃清肠腔内____来控制复发。",
+      "options": null,
+      "shared_options": null,
+      "answer": "控制急性阿米巴痢疾症状应首选____治疗，并用____肃清肠腔内____来控制复发。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-012",
+        "ch41-kp-010",
+        "ch41-kp-014"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        239,
+        239
+      ],
+      "answer_source_lines": [
+        332,
+        332
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-fb-005",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 5,
+      "stem": "阿米巴肝脓肿可选用 ____ 和 ____ 治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "阿米巴肝脓肿可选用 ____ 和 ____ 治疗。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-012",
+        "ch41-kp-017"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        241,
+        241
+      ],
+      "answer_source_lines": [
+        334,
+        334
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-fb-006",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 6,
+      "stem": "治疗肠外阿米巴病宜选用 ____ 和 ____ 治疗。",
+      "options": null,
+      "shared_options": null,
+      "answer": "治疗肠外阿米巴病宜选用 ____ 和 ____ 治疗。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-012",
+        "ch41-kp-015",
+        "ch41-kp-017"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        243,
+        243
+      ],
+      "answer_source_lines": [
+        336,
+        336
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-es-001",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "简述伯氨喹的抗疟作用、临床应用和可能引起的特异质反应。",
+      "options": null,
+      "shared_options": null,
+      "answer": "抗疟作用: 对间日疟和三日疟以及敏感的恶性疟的红细胞内期裂殖体有杀灭作用, 能迅速地控制疟疾发作。特点是起效快、疗效高、作用持久。24～48 小时症状消退, 48～72 小时血中疟原虫消失。还具有预防性抑制疟疾症状发作的作用。临床应用: 抗疟原虫作用, 可作为控制症状发作的首选药物。抗肠道外阿米巴病作用。免疫抑制作用。特异质反应: 少数 G-6-PD 缺乏的患者在应用该药后易产生溶血、精神症状等。表现为寒战、高热、背痛、血红蛋白尿等。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-011",
+        "ch41-kp-003",
+        "ch41-kp-005"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        252,
+        252
+      ],
+      "answer_source_lines": [
+        402,
+        402
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch41-es-002",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 2,
+      "stem": "简述甲硝唑的临床应用和主要不良反应。",
+      "options": null,
+      "shared_options": null,
+      "answer": "临床应用：抗阿米巴作用，可作为治疗肠道内外阿米巴疾病的首选；抗滴虫作用，可作为治疗阴道毛滴虫病的首选；抗厌氧菌作用，可作为厌氧菌感染治疗首选；抗贾第鞭毛虫作用。不良反应：消化系统症状：出现恶心、呕吐、口干、口腔金属味。过敏反应：出现荨麻疹、红斑、白细胞减少等。神经系统症状：出现头晕、眩晕、共济失调和肢体感觉异常等。干扰乙醛代谢，服药期间饮酒易导致急性乙醛中毒。肝、肾损害长期大量食用有致癌、致突变作用。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch41-kp-013"
+      ],
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        254,
+        254
+      ],
+      "answer_source_lines": [
+        404,
+        404
+      ],
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "unmatched_answer",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_type": "single_choice",
+      "number": 14,
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        378,
+        378
+      ],
+      "answer_preview": "C。解析见第 11 题。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 41,
+      "chapter_title": "第四十一章 抗寄生虫药物",
+      "question_id": "ch41-jg-001",
+      "question_type": "judge",
+      "number": 1,
+      "source_file": "chapters/41_第四十一章_抗寄生虫药物.md",
+      "source_lines": [
+        247,
+        248
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "青蒿素可用于耐药恶性疟疾和脑型疟疾治疗。"
+    }
+  ]
+}

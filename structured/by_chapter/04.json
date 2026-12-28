@@ -1,0 +1,544 @@
+{
+  "chapter": {
+    "chapter_num": 4,
+    "code": "04",
+    "title": "第四章 影响药物效应的因素",
+    "short_title": "影响药物效应的因素",
+    "page": 17,
+    "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+    "line_count": 99,
+    "kp_count": 14,
+    "question_count": 7,
+    "answered_count": 7,
+    "needs_review_count": 3,
+    "dedup_removed_count": 0,
+    "question_type_counts": {
+      "single_choice": 2,
+      "multiple_choice": 1,
+      "fill_blank": 1,
+      "term": 2,
+      "essay": 1
+    },
+    "notes": "patched from structured/reports/pdf_gap_audit.json"
+  },
+  "knowledge_points": [
+    {
+      "id": "ch04-kp-001",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "一、药物方面因素"
+      ],
+      "heading": "药物的化学结构",
+      "content": "1. 药物的化学结构 决定药物作用的性质和毒性。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        7,
+        7
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-002",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "一、药物方面因素"
+      ],
+      "heading": "药物的理化性质",
+      "content": "2. 药物的理化性质 是影响药物跨膜转运的重要因素，决定药物作用性质。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        9,
+        9
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-003",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "一、药物方面因素"
+      ],
+      "heading": "药物的剂型与制剂",
+      "content": "3. 药物的剂型与制剂 药物的剂型不同,采用的给药途径也不同,因而影响药物吸收的速度和程度。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        11,
+        11
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-004",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "二、机体方面因素"
+      ],
+      "heading": "年龄",
+      "content": "1. 年龄 儿童各组织器官发育尚未健全,对药物的消除能力较低; 老年人(65岁以上)各组织器官处于退化之中, 对药物的消除能力降低。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        15,
+        15
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-005",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "二、机体方面因素"
+      ],
+      "heading": "性别",
+      "content": "2. 性别 女性因体重、肌肉含量和脂肪含量的差异导致药物的分布不同。女性在特殊生理期对药物的反应明显不同于男性。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        17,
+        17
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-006",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "二、机体方面因素"
+      ],
+      "heading": "遗传因素",
+      "content": "3. 遗传因素 遗传因素决定药物作用的种属差异、量的差异（高敏性和耐受性）、质的差异（变态反应和特异质反应）。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        19,
+        19
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-007",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "二、机体方面因素"
+      ],
+      "heading": "病理因素",
+      "content": "4. 病理因素 不同疾病的病理状态影响机体的内环境和组织器官的功能，导致药物的药动学和药效学出现差异。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        21,
+        21
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-008",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "二、机体方面因素"
+      ],
+      "heading": "心理状态",
+      "content": "5. 心理状态 安慰剂为不具有药理活性物质的空制剂，对疼痛、神经官能症等病症的疗效可达20%～40%。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        23,
+        23
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-009",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "二、机体方面因素"
+      ],
+      "heading": "生活习惯与环境因素",
+      "content": "6. 生活习惯与环境因素 吸烟、饮酒影响药物疗效。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-010",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "三、用药方面的因素"
+      ],
+      "heading": "给药剂量与疗程",
+      "content": "1. 给药剂量与疗程 给药剂量影响血药浓度和药物在靶位的浓度。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        29,
+        29
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-011",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "三、用药方面的因素"
+      ],
+      "heading": "给药途径",
+      "content": "2. 给药途径 影响药物作用的强度、时间和性质。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        31,
+        31
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-012",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "三、用药方面的因素"
+      ],
+      "heading": "给药时间",
+      "content": "3. 给药时间 时辰药理学研究显示,药物效应和毒性受生物节律的影响。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        33,
+        33
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-013",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "三、用药方面的因素"
+      ],
+      "heading": "给药间隔时间",
+      "content": "4. 给药间隔时间 由半衰期、药物安全范围、患者的病情和依从性决定。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        35,
+        35
+      ],
+      "dedup_note": null
+    },
+    {
+      "id": "ch04-kp-014",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "section_path": [
+        "内容提要",
+        "三、用药方面的因素"
+      ],
+      "heading": "联合用药及药物相互作用",
+      "content": "5. 联合用药及药物相互作用 药物相互作用指联合用药时，因药物与药物间的相互影响或药物与机体的相互影响使药物的药效或毒性发生改变的情况。①体外的药物相互作用：配伍禁忌指药物在体外配伍直接发生物理或化学反应而影响药物疗效或毒性反应。②体内的药物相互作用：药动学方面的相互作用包括影响吸收、血浆蛋白结合、肝脏生物转化和肾脏排泄；药效学方面的相互作用包括作用部位的相互作用，在药理效应上的相互作用。",
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        37,
+        37
+      ],
+      "dedup_note": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch04-sc-001",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 1,
+      "stem": "决定每日给药次数的主要因素是（）",
+      "options": {
+        "A": "吸收快慢",
+        "B": "分布速度",
+        "C": "转化速度",
+        "D": "消除速度",
+        "E": "作用强弱"
+      },
+      "shared_options": null,
+      "answer": "D",
+      "explanation": "每日给药次数主要由半衰期决定，半衰期与药物消除相关。",
+      "related_kp_ids": [
+        "ch04-kp-006",
+        "ch04-kp-013",
+        "ch04-kp-002"
+      ],
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        43,
+        46
+      ],
+      "answer_source_lines": [
+        77,
+        77
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch04-sc-002",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "single_choice",
+      "question_type_label": "单项选择题",
+      "subtype": "A1",
+      "number": 2,
+      "stem": "安慰剂是（）",
+      "options": {
+        "A": "不具有药理活性的制剂",
+        "B": "使患者得到安慰的药物",
+        "C": "增效制剂",
+        "D": "阳性对照药",
+        "E": "口服制剂"
+      },
+      "shared_options": null,
+      "answer": "A",
+      "explanation": "安慰剂是不具有药理活性物质的空制剂。",
+      "related_kp_ids": [
+        "ch04-kp-008",
+        "ch04-kp-003"
+      ],
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        48,
+        53
+      ],
+      "answer_source_lines": [
+        79,
+        79
+      ],
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch04-mc-001",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "multiple_choice",
+      "question_type_label": "多项选择题",
+      "subtype": null,
+      "number": 1,
+      "stem": "联合应用两种以上药物的目的在于（）",
+      "options": {
+        "A": "减少单味药的用量",
+        "B": "增强疗效",
+        "C": "减少不良反应",
+        "D": "改变遗传异常表现的快及慢代谢型",
+        "E": "延缓耐药性发生"
+      },
+      "shared_options": null,
+      "answer": "ABCE",
+      "explanation": "联合应用两种以上药物的目的在于：减少单味药的用量、增强疗效、减少不良反应、延缓耐药性发生。",
+      "related_kp_ids": [
+        "ch04-kp-014",
+        "ch04-kp-001",
+        "ch04-kp-002"
+      ],
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        57,
+        62
+      ],
+      "answer_source_lines": [
+        83,
+        83
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch04-fb-001",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "fill_blank",
+      "question_type_label": "填空题",
+      "subtype": null,
+      "number": 1,
+      "stem": "影响药物效应的药物方面的因素有____、____、____。",
+      "options": null,
+      "shared_options": null,
+      "answer": "药物的化学结构 药物的理化性质 药物的剂",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch04-kp-014",
+        "ch04-kp-007",
+        "ch04-kp-009"
+      ],
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        66,
+        66
+      ],
+      "answer_source_lines": [
+        87,
+        87
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch04-es-001",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "essay",
+      "question_type_label": "问答题",
+      "subtype": null,
+      "number": 1,
+      "stem": "影响药物效应的机体方面因素有哪些？",
+      "options": null,
+      "shared_options": null,
+      "answer": "影响药物效应的机体方面因素有年龄、性别、遗传因素、病理因素、心理状态和生活习惯与环境因素。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch04-kp-007",
+        "ch04-kp-009",
+        "ch04-kp-014"
+      ],
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        71,
+        71
+      ],
+      "answer_source_lines": [
+        99,
+        99
+      ],
+      "status": "needs_review",
+      "anomalies": [
+        "unnumbered_question"
+      ]
+    },
+    {
+      "id": "ch04-tm-001",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "term",
+      "question_type_label": "名词解释",
+      "subtype": null,
+      "number": 1,
+      "stem": "配伍禁忌",
+      "options": null,
+      "shared_options": null,
+      "answer": "配伍禁忌指药物在体外配伍直接发生物理或化学反应而影响药物疗效或毒性反应。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch04-kp-014"
+      ],
+      "source_file": "pdf:p.17-18",
+      "source_lines": [
+        0,
+        0
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    },
+    {
+      "id": "ch04-tm-002",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_type": "term",
+      "question_type_label": "名词解释",
+      "subtype": null,
+      "number": 2,
+      "stem": "药物的相互作用",
+      "options": null,
+      "shared_options": null,
+      "answer": "药物的相互作用指联合用药时，因药物与药物间的相互影响或药物与机体的相互影响使药物的药效或毒性发生改变的情况。",
+      "explanation": null,
+      "related_kp_ids": [
+        "ch04-kp-014",
+        "ch04-kp-001",
+        "ch04-kp-002"
+      ],
+      "source_file": "pdf:p.17-18",
+      "source_lines": [
+        0,
+        0
+      ],
+      "answer_source_lines": null,
+      "status": "ok",
+      "anomalies": []
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_id": "ch04-mc-001",
+      "question_type": "multiple_choice",
+      "number": 1,
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        57,
+        62
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "联合应用两种以上药物的目的在于（）"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_id": "ch04-fb-001",
+      "question_type": "fill_blank",
+      "number": 1,
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        66,
+        66
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "影响药物效应的药物方面的因素有____、____、____。"
+    },
+    {
+      "kind": "question_needs_review",
+      "chapter_num": 4,
+      "chapter_title": "第四章 影响药物效应的因素",
+      "question_id": "ch04-es-001",
+      "question_type": "essay",
+      "number": 1,
+      "source_file": "chapters/04_第四章_影响药物效应的因素.md",
+      "source_lines": [
+        71,
+        71
+      ],
+      "issues": [
+        "unnumbered_question"
+      ],
+      "stem_preview": "影响药物效应的机体方面因素有哪些？"
+    }
+  ]
+}
