@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-- Cloudflare Pages：部署完成后以项目域名为准
+- Cloudflare Pages：<https://pharmacology-review-bank.pages.dev/>
 - GitHub：<https://github.com/Amia0427/pharmacology-review-bank>
 
 ## 本地运行
