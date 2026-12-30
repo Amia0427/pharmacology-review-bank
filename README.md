@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> 本仓库的最终复习资料已整合迁移至统一仓库：**[Amia0427/medical-exam-review](https://github.com/Amia0427/medical-exam-review)**（对应目录：[$subpath](https://github.com/Amia0427/medical-exam-review/tree/main/pharmacology/review-bank)）。
+> 本仓库已归档为只读状态，仅作历史备份与原始素材留存。
+
+---
+
 # 药理学本科期末复习题库
 
 药理学本科期末复习系统，包含 43 章精讲、580 道复习题、508 个知识点、错题本、章节速查和离线缓存。网页入口位于 [`web/index.html`](web/index.html)。
